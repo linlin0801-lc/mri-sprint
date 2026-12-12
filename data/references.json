@@ -170,5 +170,65 @@
   "cinematic": {
     "title": "AJR · CT 的 Cinematic Rendering 三维可视化",
     "url": "https://doi.org/10.2214/ajr.17.17850"
+  },
+  "pathology": {
+    "title": "Merck Manual Professional · 病理生理与临床疾病参考",
+    "url": "https://www.merckmanuals.com/professional"
+  },
+  "sanji-pharm": {
+    "title": "OpenStax · Pharmacology",
+    "url": "https://openstax.org/books/pharmacology/pages/1-introduction"
+  },
+  "sanji-rad": {
+    "title": "ACR · Appropriateness Criteria 影像检查专题",
+    "url": "https://acsearch.acr.org/list"
+  },
+  "sanji-acr": {
+    "title": "ACR · Manual on Contrast Media 2026",
+    "url": "https://www.acr.org/clinical-resources/clinical-tools-and-reference/contrast-manual"
+  },
+  "sanji-aha": {
+    "title": "AHA · 2025 心肺复苏与急诊心血管救治算法",
+    "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/algorithms"
+  },
+  "sanji-wao": {
+    "title": "世界过敏组织 · World Allergy Organization Anaphylaxis Guidance 2020",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7607509/"
+  },
+  "sanji-hand": {
+    "title": "CDC · 医务人员手卫生；五时刻参照 WHO 手卫生指南",
+    "url": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html"
+  },
+  "sanji-cdc-spaulding": {
+    "title": "CDC · 医疗机构消毒灭菌指南 · 实践建议",
+    "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/summary-recommendations.html"
+  },
+  "sanji-cdc-isolation": {
+    "title": "CDC · 隔离预防指南 · 实践建议",
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/summary-recommendations.html"
+  },
+  "sanji-core": {
+    "title": "国家卫生健康委 · 医疗质量安全核心制度要点（国卫医发〔2018〕8号）",
+    "url": "https://www.nhc.gov.cn/yzygj/s3586/201804/aeaf350b4179414d86e2244c95f8f9d2.shtml"
+  },
+  "sanji-lab": {
+    "title": "MedlinePlus · 动脉血气与成人示例参考值",
+    "url": "https://medlineplus.gov/ency/article/003855.htm"
+  },
+  "sanji-cmp": {
+    "title": "MedlinePlus · 综合代谢检查参考范围",
+    "url": "https://medlineplus.gov/ency/article/003468.htm"
+  },
+  "sanji-cbc": {
+    "title": "MedlinePlus · 血常规参考范围",
+    "url": "https://medlineplus.gov/ency/article/003642.htm"
+  },
+  "sanji-patient": {
+    "title": "世界卫生组织 · Patient safety",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety"
+  },
+  "sanji-ethics": {
+    "title": "世界医学会 · International Code of Medical Ethics",
+    "url": "https://www.wma.net/policies-post/wma-international-code-of-medical-ethics/"
   }
 }

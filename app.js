@@ -1,8 +1,8 @@
-import {chapters,types,sources,isWritten,validate,shuffle,stemKey,parseTable,chapterStats} from './model.js';
+import {chapters,types,sources,examModes,isWritten,validate,shuffle,stemKey,parseTable,chapterStats} from './model.js?v=20261212-sanji-1';
 import {historyCoverage,normalizeHistory,priorities,suggestHistory} from './history.js';
 import {createStudyStore} from './study-store.js';
-import {encodeBackup,parseBackup,mergeBackup} from './backup.js';
-import {monitorOffline,downloadOffline} from './offline.js';
+import {encodeBackup,parseBackup,mergeBackup} from './backup.js?v=20261212-sanji-1';
+import {monitorOffline,downloadOffline} from './offline.js?v=20261212-sanji-1';
 const view = document.querySelector('#view');
 const nav = document.querySelector('#nav');
 const esc = x => String(x ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -23,6 +23,7 @@ const icons={
 const icon = k => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${icons[k] || icons.book}"/></svg>`;
 const sessions=[
  {id:'all',title:'中级技师专项题库',icon:'book',desc:'376 复习主线',filter:q=>!q.historyId && q.difficulty!=='基础'},
+ {id:'sanji',title:'三基三严专项题库',icon:'cross',desc:'基本理论、基本知识、基本技能',filter:q=>!!q.sanji},
  {id:'mri',title:'MRI专项训练',icon:'mr',desc:'原理、临床与安全',filter:q=>q.chapter<2},
  {id:'pdf',title:'PDF资料专项训练',icon:'file',desc:'按文件和页码复习',filter:q=>q.source.label==='PDF改编题'},
  {id:'history',title:'我的历史提问',icon:'target',desc:'逐题训练与个人薄弱点',filter:q=>!!q.historyId},
@@ -42,7 +43,7 @@ const plans=[
  {day:'2026-12-14',name:'模拟笔试、错题复刷与高频背诵',goal:'交卷 1 次，复刷待巩固错题并浏览对照表',href:'#exam',count:1},
  {day:'2026-12-15',name:'考试前快速浏览个人易错知识点',goal:'打开考前速记，重点看个人易错点',href:'#review',count:1}
 ];
-const examModes=['核磁科技师专项卷','放射医学技术综合卷','中级主管技师难度卷','考前高频考点冲刺卷','个人薄弱知识点卷'];
+const sanjiExamMode=5;
 const weights=[35,25,15,10,10,5];
 let state = {records:{},stars:{},topics:{},custom:[],daily:{},practice:null,exam:null,exams:[]};
 let storageError = '';
@@ -56,6 +57,8 @@ let historyFilters={search:'',group:'',status:'',priority:''};
 let historyDraft=null;
 let offlineState={phase:'pending',done:0,total:0};
 let knowledgeFilters={search:'',chapter:'',page:1};
+let sanjiSections=[];
+let selectedExamMode=0;
 const dateCN = (now=Date.now()) => new Date(now+8*3600*1000).toISOString().slice(0,10);
 const get = url => fetch(url).then(r=>{if(!r.ok) throw Error(url); return r.json();});
 const query = (selector,root=view) => root.querySelector(selector);
@@ -78,7 +81,7 @@ const navItems=[['home','复习首页','home'],['all','刷题题库','book'],['e
 const route = () => location.hash.slice(1) || 'home';
 function render(focus=false) {
   const r=route();
-  const active=navItems.some(x=>x[0]===r)?r:(r==='quiz' || r.startsWith('history') || r.startsWith('knowledge') || sessions.some(s=>s.id===r))?'all':'home';
+  const active=navItems.some(x=>x[0]===r)?r:(r==='quiz' || r.startsWith('history') || r.startsWith('knowledge') || r==='sanji-review' || sessions.some(s=>s.id===r))?'all':'home';
   nav.innerHTML=navItems.map(([id,label,glyph])=>`<a class="nav-link" href="#${id}" ${active===id?'aria-current="page"':''}>${icon(glyph)}${label}</a>`).join('');
   let content;
   if(r==='home') content=home();
@@ -90,6 +93,7 @@ function render(focus=false) {
   else if(r==='stats') content=stats();
   else if(r==='manage') content=manage();
   else if(r==='review') content=quickReview();
+  else if(r==='sanji-review') content=sanjiReview();
   else if(r==='knowledge') content=knowledgeLibrary();
   else if(r.startsWith('knowledge/')) content=knowledgeDetail(r.slice(10));
   else if(sessions.some(s=>s.id===r) || ['day12','day13'].includes(r)) content=browse(r);
@@ -154,9 +158,11 @@ function browse(id) {
   if(id==='pdf') for(const q of items) fileCounts.set(q.source.file,(fileCounts.get(q.source.file)||0)+1);
   const pdfSource=id==='pdf' && pdfDocuments.length ? `${pdfDocuments.length} 份资料 · ${pdfDocuments.reduce((total,d)=>total+d.pages,0)} 页已核对` : '';
   return heading(title,`${items.length} 题 · ${s?.desc || '当天复习范围'}`) +
+  (id==='sanji'?`<div class="actions">${link('三基考前必背','#sanji-review',true)}${btn('三基专项模拟卷','sanji-exam')}</div>`:'')+
   (items.length?`<section class="panel"><form id="practice-form" class="form" data-pool="${id}">
     ${fileCounts.size?`<label>来源文件<select name="sourceFile"><option value="">全部 PDF</option>${[...fileCounts].map(([file,count])=>`<option value="${esc(file)}">${esc(file)}（${count} 题）</option>`).join('')}</select></label>`:''}
-    <label>选择章节<select name="chapter"><option value="">全部章节</option>${chapters.map((c,i)=>items.some(q=>q.chapter===i)?`<option value="${i}">${c}（${items.filter(q=>q.chapter===i).length}）</option>`:'').join('')}</select></label>
+    ${id==='sanji'? `<label>选择专题<select name="sanji"><option value="">全部专题</option>${sanjiSections.map(s=>`<option value="${esc(s.key)}">${esc(s.name)}（${items.filter(q=>q.sanji===s.key).length} 题）</option>`).join('')}</select></label>`:
+    `<label>选择章节<select name="chapter"><option value="">全部章节</option>${chapters.map((c,i)=>items.some(q=>q.chapter===i)?`<option value="${i}">${c}（${items.filter(q=>q.chapter===i).length}）</option>`:'').join('')}</select></label>`}
     <label>题型<select name="type"><option value="">全部题型</option>${types.filter(t=>items.some(q=>q.type===t)).map(t=>`<option>${t}</option>`).join('')}</select></label>
     <label>抽题数量<select name="count"><option value="15">15 题</option><option value="30">30 题</option><option value="50">50 题</option><option value="10000">全部</option></select></label>
     <div class="actions"><button class="btn primary" type="submit" name="order" value="random">随机抽题</button><button class="btn" type="submit" name="order" value="ordered">顺序练习</button></div></form></section>`
@@ -259,7 +265,8 @@ function answers(q,selected,graded,enabled=true){
   }).join('')}</div>`;
 }
 function questionContent(q,hideSource=false){
-  return `<div class="meta">${tag(q.type)}${tag(q.difficulty)}${tag(chapters[q.chapter])}${hideSource?'':tag(q.source.label)}</div>${q.context?`<p class="context">${esc(q.context)}</p>`:''}<h2 class="prompt">${esc(q.stem)}</h2>`;
+  const chapter=sanjiSections.find(s=>s.key===q.sanji)?.name || chapters[q.chapter];
+  return `<div class="meta">${tag(q.type)}${tag(q.difficulty)}${tag(esc(chapter))}${hideSource?'':tag(q.source.label)}</div>${q.context?`<p class="context">${esc(q.context)}</p>`:''}<h2 class="prompt">${esc(q.stem)}</h2>`;
 }
 const guideRanges=[
   [8,'自旋、进动与章动'],[13,'磁化与射频'],[19,'弛豫'],[20,'T1WI、T2WI 与 PDWI'],
@@ -314,7 +321,7 @@ function feedback(q,correct){
   ${guide?`<details open><summary>易混淆对照</summary>${rows(['概念','区别与用法'],guide.rows,'compare')}</details>`:''}
   ${diagram?`<details><summary>查看原理示意图</summary><img class="diagram" src="./diagrams/${diagram}.png" alt="${esc(diagramAlt[diagram])}" width="900" height="345"></details>`:''}
   ${caseText?`<h4>临床实例</h4><p>${esc(caseText)}</p>`:''}
-  <h4>记忆方法</h4><p>${esc(q.memory)}</p><p><strong>知识点</strong>　${esc(q.topic)}</p>
+  <h4>${q.sanji?'考点总结':'记忆方法'}</h4><p>${esc(q.memory)}</p><p><strong>知识点</strong>　${esc(q.topic)}</p>
   <p><strong>来源</strong>　${esc(q.source.label)} · ${esc(q.source.title)}${q.source.file?` · ${esc(q.source.file)} 第 ${esc(q.source.page)} 页`:''}${q.source.note?` · ${esc(q.source.note)}`:''}${sourceLink}${referenceLink?`<br><strong>参考资料</strong>${referenceLink}`:''}</p>${related}</div>`;
 }
 function knowledgeLibrary(){
@@ -366,9 +373,15 @@ function variantFor(q) {
 }
 function quickReview(){
   const weak=weakTopics().slice(0,10);
-  return heading('考前必背知识点','优先查看个人易错点，再用对照表快速回顾。') + link('直接查看全部题目解析','#knowledge',true)+
+  return heading('考前必背知识点','优先查看个人易错点，再用对照表快速回顾。') + `<div class="actions">${link('直接查看全部题目解析','#knowledge',true)}${link('三基考前必背','#sanji-review')}</div>`+
     `<section class="panel"><h2>个人易错点</h2>${weak.length?weak.map(([topic,x])=>`<details><summary>${esc(topic)} · 错 ${x.wrong} 次</summary>${questions().filter(q=>q.topic===topic&&state.records[q.id]?.wrong).slice(0,3).map(q=>`<p>${esc(q.memory)} ${btn('练习','single:'+q.id)}</p>`).join('')}</details>`).join(''):'<p class="muted">完成练习后，易错知识点会自动汇总。</p>'}
     ${btn('标记今日已浏览','reviewed')}</section><div class="review-list">${review.map(x=>`<section class="panel"><h3>${esc(x.title)}</h3>${rows(['概念','理解要点'],x.rows,'compare')}</section>`).join('')}</div>`;
+}
+function sanjiReview(){
+  return heading('三基考前必背','按专题浏览重点。点开条目可直接看完整解析。')+
+    `<div class="actions">${link('返回三基题库','#sanji',true)}${btn('三基专项模拟卷','sanji-exam')}</div>`+
+    sanjiSections.map(section=>`<details class="panel"><summary>${esc(section.name)} · ${section.highlights.length} 个重点</summary>
+    ${section.highlights.map(id=>byId(id)).map(q=>`<a class="history-row" href="#knowledge/${q.id}"><span><strong>${esc(q.topic)}</strong><small>${esc(q.memory)}</small></span>${icon('arrow')}</a>`).join('')}</details>`).join('');
 }
 function stats(){
   const items=questions();
@@ -385,12 +398,14 @@ function stats(){
 }
 
 function examPool(mode) {
+  if(mode===sanjiExamMode) return bank.filter(q=>q.sanji);
   const items=questions().filter(q=>!isWritten(q) && (!q.historyId || mode===4) && q.source.title!=='个人新增练习 · 已手动核对');
-  if(mode===0) return items.filter(q=>q.chapter<2);
-  if(mode===2) return items.filter(q=>q.difficulty!=='基础');
-  if(mode===3) return items.filter(q=>q.high || state.records[q.id]?.wrong);
   if(mode===4) return items.filter(q=>topicStat(q).wrong);
-  return items;
+  const regular=items.filter(q=>!q.sanji);
+  if(mode===0) return regular.filter(q=>q.chapter<2);
+  if(mode===2) return regular.filter(q=>q.difficulty!=='基础');
+  if(mode===3) return regular.filter(q=>q.high || state.records[q.id]?.wrong);
+  return regular;
 }
 function buildExam(mode,count) {
   const items=examPool(mode);
@@ -410,6 +425,13 @@ function buildExam(mode,count) {
     picked.push(...shuffle(bins.flat()).slice(0,count-picked.length));
   } else if(mode===4) {
     picked=weakTopics().flatMap(([topic])=>shuffle(items.filter(q=>q.topic===topic))).slice(0,count);
+  } else if(mode===sanjiExamMode) {
+    const bins=shuffle(sanjiSections.map(s=>shuffle(items.filter(q=>q.sanji===s.key))));
+    picked=[];
+    const rounds=Math.max(...bins.map(bin=>bin.length));
+    for(let round=0;round<rounds && picked.length<count;round++){
+      for(const bin of bins) if(bin[round] && picked.length<count) picked.push(bin[round]);
+    }
   } else picked=shuffle(items).slice(0,count);
   const ungrouped=shuffle(picked);
   const ordered=[];
@@ -425,7 +447,7 @@ function buildExam(mode,count) {
 function exam(){
   const current=state.exam;
   if(!current || current.finished && !examReview) return heading('模拟笔试','作答时隐藏答案，交卷后按客观题统一评分。个人薄弱卷的题量以可用题目为上限。')+
-    `<form id="exam-form" class="panel form"><label>模拟卷<select name="mode">${examModes.map((m,i)=>`<option value="${i}">${m}（${examPool(i).length} 题可抽）</option>`).join('')}</select></label>
+    `<form id="exam-form" class="panel form"><label>模拟卷<select name="mode">${examModes.map((m,i)=>`<option value="${i}" ${i===selectedExamMode?'selected':''}>${m}（${examPool(i).length} 题可抽）</option>`).join('')}</select></label>
     <label>题量<select name="count"><option>30</option><option>50</option><option>100</option></select></label>
     <div class="actions"><button class="btn primary" type="submit">开始模拟笔试</button>${current?.finished?btn('查看最近交卷','last-exam'):''}</div></form>
     ${state.exams.length?`<section class="panel"><h2>考试记录</h2>${rows(['模拟卷','日期','得分'],state.exams.slice(-8).reverse().map(x=>[examModes[x.mode],dateCN(x.finished),`${x.right}/${x.count}`]))}</section>`:''}`;
@@ -632,11 +654,12 @@ view.addEventListener('submit',e=>{
       historyDraft=null;
       go('history/'+historyId);
     }else if(form.id==='practice-form'){
-      const list=pool(form.dataset.pool).filter(q=>(!data.chapter||q.chapter===Number(data.chapter))&&(!data.type||q.type===data.type)&&(!data.sourceFile||q.source.file===data.sourceFile));
+      const list=pool(form.dataset.pool).filter(q=>(!data.chapter||q.chapter===Number(data.chapter))&&(!data.type||q.type===data.type)&&(!data.sourceFile||q.source.file===data.sourceFile)&&(!data.sanji||q.sanji===data.sanji));
       if(!list.length) throw Error('这些筛选条件没有匹配题目。');
       startQuiz((e.submitter?.value==='ordered'?list:shuffle(list)).slice(0,Number(data.count)),form.dataset.pool);
     }else if(form.id==='exam-form'){
       state.exam=buildExam(Number(data.mode),Number(data.count));
+      selectedExamMode=state.exam.mode;
       examReview=false;examSheet=false;save();render(true);
     }else if(form.id==='import-form') void handleImport(form);
     else if(form.id==='manual-form'){
@@ -678,6 +701,8 @@ view.addEventListener('click',e=>{
   const q=quiz&&byId(quiz.ids[quiz.i]);
   switch(action){
     case 'offline-download': void downloadOffline();break;
+    case 'sanji-exam':
+      selectedExamMode=sanjiExamMode;examReview=false;go('exam');break;
     case 'knowledge-page': knowledgeFilters.page=Number(arg);render(true);query('#knowledge-results')?.scrollIntoView();break;
     case 'history-focus':
       historyFilters={search:'',group:'',status:'',priority:priorities[Number(arg)]};
@@ -766,13 +791,15 @@ view.addEventListener('click',e=>{
 
 async function setup(){
   try{
-    const [core,pdf,historical,references,tables,knowledge,steps,saved]=await Promise.all([
+    const [core,pdf,historical,sanji,references,tables,knowledge,steps,saved]=await Promise.all([
       get('./data/questions.json'),get('./data/pdf-bank.json'),get('./data/history-bank.json'),
+      get('./data/sanji-bank.json'),
       get('./data/references.json'),get('./data/review.json'),get('./data/knowledge.json'),
       get('./data/calculation-steps.json'),studyStore.load(state)
     ]);
     state=saved;
-    bank=[...core,...pdf.questions,...historical.questions];
+    bank=[...core,...pdf.questions,...historical.questions,...sanji.questions];
+    sanjiSections=sanji.sections;
     historyTopics=historical.topics;pdfDocuments=pdf.documents;refs=references;review=tables;
     guides=knowledge;calculationSteps=steps;
     historyCases=new Map(historical.questions.filter(q=>q.historyMode==='临床应用'&&isWritten(q)).map(q=>[q.historyId,q]));

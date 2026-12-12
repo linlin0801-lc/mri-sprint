@@ -7,8 +7,9 @@ const read = file => JSON.parse(readFileSync(new URL(file,path),'utf8'));
 const core = read('data/questions.json');
 const pdf = read('data/pdf-bank.json');
 const historical = read('data/history-bank.json');
+const sanji = read('data/sanji-bank.json');
 const pdfDocuments = new Map(pdf.documents.map(d=>[d.file,d.pages]));
-const bank = [...core,...pdf.questions,...historical.questions];
+const bank = [...core,...pdf.questions,...historical.questions,...sanji.questions];
 const references = read('data/references.json');
 const manifest = read('manifest.json');
 const knowledge = read('data/knowledge.json');
@@ -23,7 +24,7 @@ for (const q of bank) {
   assert.ok(!stems.has(stemKey(q)),`重复题干 ${q.id}`);
   assert.ok(!q.ref || Object.hasOwn(references,q.ref),`无法解析的参考键 ${q.id}`);
   if(q.type==='计算')assert.ok(steps[q.id]?.length>=3,`缺少计算步骤 ${q.id}`);
-  if(!q.historyId)assert.ok(knowledge[q.topic]?.principle&&knowledge[q.topic]?.example&&
+  if(!q.historyId&&!q.sanji)assert.ok(knowledge[q.topic]?.principle&&knowledge[q.topic]?.example&&
     knowledge[q.topic]?.rows?.length>=2,`缺少原理、临床实例或对照 ${q.id}`);
   ids.add(q.id);
   stems.add(stemKey(q));
@@ -52,7 +53,22 @@ for (const q of historical.questions) {
   assert.ok(historicalIds.has(q.historyId),q.id);
   for (const p of q.source.relatedPdf) assert.ok(p.page<=pdfDocuments.get(p.file),`关联 PDF 页码超出范围 ${q.id}`);
 }
+assert.ok(sanji.questions.length>=300 && sanji.questions.length<=500,'三基专项题量超出目标范围');
+assert.equal(sanji.sections.length,12);
+const sanjiKeys = new Set(sanji.sections.map(s=>s.key));
+assert.equal(sanjiKeys.size,sanji.sections.length);
+for (const q of sanji.questions) {
+  assert.ok(sanjiKeys.has(q.sanji) && q.id.startsWith('sanji-'+q.sanji+'-'),q.id);
+  assert.equal(q.source.label,'原创模拟题',q.id);
+  assert.ok(q.ref && q.options.length===4 && q.explanation.length>=18 && q.memory.length>=9,q.id);
+}
+for (const section of sanji.sections) {
+  const items=sanji.questions.filter(q=>q.sanji===section.key);
+  assert.ok(items.length>=10 && section.highlights.length>=2,section.name);
+  assert.deepEqual(section.highlights,items.filter(q=>q.high).map(q=>q.id),section.name);
+}
 const files = read('offline-files.json');
+assert.ok(files.includes('./data/sanji-bank.json'),'三基题库未纳入离线清单');
 assert.equal(new Set(files).size,files.length);
 for (const file of files) assert.ok(existsSync(new URL(file,path)),`缺少离线文件 ${file}`);
 for (const icon of manifest.icons) assert.ok(files.includes(icon.src),`图标未缓存 ${icon.src}`);
@@ -71,6 +87,9 @@ console.log(JSON.stringify({
   historicalTopics:historical.topics.length,
   historicalQuestions:historical.questions.length,
   historicalWithPDF:historical.topics.filter(t=>t.relatedPdf.length).length,
+  sanjiQuestions:sanji.questions.length,
+  sanjiHighlights:sanji.sections.reduce((count,s)=>count+s.highlights.length,0),
+  sanjiSections:sanji.sections.map(s=>({name:s.name,count:sanji.questions.filter(q=>q.sanji===s.key).length})),
   chapters: chapterCounts,
   types: Object.fromEntries(types.map(t=>[t,bank.filter(q=>q.type===t).length])),
   sources: Object.fromEntries(sources.map(s=>[s,bank.filter(q=>q.source.label===s).length])),
