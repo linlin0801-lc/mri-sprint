@@ -1,5 +1,5 @@
 const PREFIX='mri-sprint-';
-const RELEASE='20261212-9';
+const RELEASE='20261212-sanji-1';
 const CACHE=PREFIX+RELEASE;
 const root=new URL('./',self.location.href);
 const indexURL=new URL('offline-files.json',root);

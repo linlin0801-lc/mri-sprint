@@ -23,8 +23,8 @@ for(const path of paths){
   if(path==='sw.js'||path==='offline.js'){
     content=content.toString('utf8').replace(/const RELEASE='[^']+';/,`const RELEASE='${release}';`);
   }
-  if(path==='index.html'||path==='offline-files.json'){
-    content=content.toString('utf8').replace(/app\.js\?v=[a-zA-Z0-9-]+/g,`app.js?v=${release}`);
+  if(['index.html','offline-files.json','app.js','backup.js'].includes(path)){
+    content=content.toString('utf8').replace(/(app|offline|model|backup)\.js\?v=[a-zA-Z0-9-]+/g,`$1.js?v=${release}`);
   }
   const file=join(target,path);
   mkdirSync(dirname(file),{recursive:true});

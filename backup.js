@@ -1,4 +1,4 @@
-import {validate,stemKey,isWritten} from './model.js';
+import {validate,stemKey,isWritten,examModes} from './model.js?v=20261212-sanji-1';
 
 const isObject = value => value && typeof value==='object' && !Array.isArray(value);
 const count = n => Number.isSafeInteger(n) && n>=0 ? n : 0;
@@ -24,7 +24,7 @@ function reviewedRecord(record){
 }
 
 function finishedExam(exam){
-  return isObject(exam) && Number.isInteger(exam.mode) && exam.mode>=0 && exam.mode<=4
+  return isObject(exam) && Number.isInteger(exam.mode) && Boolean(examModes[exam.mode])
     && count(exam.count)>0 && Number.isInteger(exam.right) && exam.right>=0 && exam.right<=exam.count
     && count(exam.finished)>0;
 }
@@ -35,7 +35,7 @@ function pickSession(session, known, exam=false){
   const ids=[...session.ids];
   if(exam && (
     new Set(ids).size!==ids.length || session.count!==ids.length || session.i>=ids.length ||
-    !Number.isInteger(session.mode) || session.mode<0 || session.mode>4 ||
+    !Number.isInteger(session.mode) || !examModes[session.mode] ||
     !isObject(session.answers) || ids.some(id=>isWritten(known.get(id))))) return null;
   if(exam) {
     const answers=Object.fromEntries(Object.entries(session.answers).filter(([id,value])=>
