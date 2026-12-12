@@ -1,0 +1,3972 @@
+[
+  {
+    "id": "junior-104-1-01",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "细胞和组织",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "粗面内质网",
+    "stem": "粗面内质网在电镜下呈粗面，主要因表面附着什么？",
+    "options": [
+      "中心粒",
+      "核糖体",
+      "过氧化物酶体",
+      "染色质"
+    ],
+    "answer": 1,
+    "explanation": "膜的胞质面结合核糖体，可合成分泌蛋白与膜蛋白。",
+    "distractors": [
+      "参与细胞分裂，非内质网附着颗粒。",
+      "",
+      "是独立的细胞器。",
+      "主要存在于细胞核内。"
+    ],
+    "memory": "附核糖体是粗面，脂质合成常涉及滑面。",
+    "high": true,
+    "ref": "junior-cells",
+    "source": {
+      "label": "公开练习题",
+      "title": "OpenStax · Anatomy and Physiology 2e 中文改写",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-review-questions",
+      "note": "第 3 章复习题：粗面内质网 · CC BY-NC-SA 4.0（中文改写）"
+    }
+  },
+  {
+    "id": "junior-104-1-02",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "细胞和组织",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "氧化磷酸化",
+    "stem": "葡萄糖与氧供应充足时，产生大部分 ATP 的细胞器是哪一项？",
+    "options": [
+      "高尔基体",
+      "溶酶体",
+      "线粒体",
+      "核仁"
+    ],
+    "answer": 2,
+    "explanation": "电子传递链及 ATP 合酶位于线粒体内膜，与氧化磷酸化相关。",
+    "distractors": [
+      "主要修饰和分选蛋白与脂质。",
+      "利用水解酶降解成分。",
+      "",
+      "参与核糖体亚基合成。"
+    ],
+    "memory": "有氧产 ATP 重点看线粒体内膜。",
+    "high": false,
+    "ref": "junior-cells",
+    "source": {
+      "label": "公开练习题",
+      "title": "OpenStax · Anatomy and Physiology 2e 中文改写",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-review-questions",
+      "note": "第 3 章复习题：有氧 ATP 生成 · CC BY-NC-SA 4.0（中文改写）"
+    }
+  },
+  {
+    "id": "junior-104-1-03",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "细胞和组织",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "血管内皮",
+    "stem": "正常血管腔面直接接触血液的组织是哪一种？",
+    "options": [
+      "复层鳞状上皮",
+      "单层扁平上皮",
+      "假复层纤毛柱状上皮",
+      "致密结缔组织"
+    ],
+    "answer": 1,
+    "explanation": "血管内表面的单层扁平上皮称内皮，有屏障、交换和调节作用。",
+    "distractors": [
+      "典型见表皮或食管等部位。",
+      "",
+      "主要见于较大气道。",
+      "可构成血管壁部分支持结构，非最内腔面。"
+    ],
+    "memory": "血管腔面是内皮，归为单层扁平上皮。",
+    "high": true,
+    "ref": "junior-tissue",
+    "source": {
+      "label": "公开练习题",
+      "title": "OpenStax · Anatomy and Physiology 2e 中文改写",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-review-questions",
+      "note": "第 4 章复习题：血管内衬上皮 · CC BY-NC-SA 4.0（中文改写）"
+    }
+  },
+  {
+    "id": "junior-104-1-04",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "骨骼、呼吸与消化",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "骨干与骨骺",
+    "stem": "长骨两端参与关节的骨性膨大部称为什么？",
+    "options": [
+      "骨骺",
+      "骨干",
+      "骨外膜",
+      "骨小梁"
+    ],
+    "answer": 0,
+    "explanation": "长骨两端为骨骺，未成熟骨与骨干之间有骺板或干骺端相关区域。",
+    "distractors": [
+      "",
+      "指长骨的中段。",
+      "包于骨表面，关节面处另有软骨。",
+      "是海绵骨的内部支架。"
+    ],
+    "memory": "长骨两端骨骺，中部骨干。",
+    "high": true,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-05",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "骨骼、呼吸与消化",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "胸骨组成",
+    "stem": "胸骨从上向下分为哪三部分？",
+    "options": [
+      "锁骨、肩峰和喙突",
+      "胸骨柄、胸骨体和剑突",
+      "胸椎、肋骨和肋软骨",
+      "柄、体和齿突"
+    ],
+    "answer": 1,
+    "explanation": "三者位于胸前正中，柄体结合处形成胸骨角。",
+    "distractors": [
+      "属肩带骨性标志。",
+      "",
+      "都参与胸廓但不构成胸骨三部分。",
+      "齿突属于枢椎。"
+    ],
+    "memory": "胸骨由柄、体、剑突组成。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-06",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "骨骼、呼吸与消化",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "关节软骨",
+    "stem": "典型滑膜关节面的软骨属于哪类？",
+    "options": [
+      "弹性软骨",
+      "致密不规则结缔组织",
+      "透明软骨",
+      "成熟皮质骨直接摩擦"
+    ],
+    "answer": 2,
+    "explanation": "多数关节面覆透明软骨，可降低摩擦并分散压力；个别关节例外。",
+    "distractors": [
+      "常见于耳廓等需要弹性的部位。",
+      "不是多数滑膜关节面的直接覆盖。",
+      "",
+      "正常关节面一般由软骨覆盖。"
+    ],
+    "memory": "多数滑膜关节面为透明软骨。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-07",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "骨骼、呼吸与消化",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "髌骨功能",
+    "stem": "屈伸膝时，髌骨为何可提高股四头肌伸膝效率？",
+    "options": [
+      "切断股四头肌力的传递",
+      "替代前交叉韧带",
+      "使膝关节变成球窝关节",
+      "增大伸膝装置的力臂"
+    ],
+    "answer": 3,
+    "explanation": "髌骨位于股四头肌腱内，使牵引线离旋转轴更远。",
+    "distractors": [
+      "髌骨参与而非阻断传力。",
+      "二者职责不同。",
+      "髌骨不改变这一结构类型。",
+      ""
+    ],
+    "memory": "髌骨是籽骨，可增伸膝力臂。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-08",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "骨骼、呼吸与消化",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "膈肌吸气",
+    "stem": "安静吸气时，膈肌收缩后的主要位移是什么？",
+    "options": [
+      "膈顶下降",
+      "膈顶主动上升",
+      "膈肌完全不动",
+      "纵隔被固定在肺尖"
+    ],
+    "answer": 0,
+    "explanation": "胸腔纵径增加，胸内及肺泡压力相应改变，有利空气入肺。",
+    "distractors": [
+      "",
+      "更接近呼气时的复位。",
+      "膈肌是平静吸气主要驱动结构。",
+      "不是膈收缩的直接结果。"
+    ],
+    "memory": "吸气膈降，呼气膈升。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-09",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "骨骼、呼吸与消化",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "喉软骨",
+    "stem": "哪一喉软骨形成完整的软骨环？",
+    "options": [
+      "甲状软骨",
+      "会厌软骨",
+      "杓状软骨",
+      "环状软骨"
+    ],
+    "answer": 3,
+    "explanation": "位于甲状软骨下方，呈前窄后宽的环形，维持喉腔支架。",
+    "distractors": [
+      "前外侧形成大盾形骨架，后方并非闭环。",
+      "呈叶形。",
+      "为成对的小软骨。",
+      ""
+    ],
+    "memory": "完整软骨环是环状软骨。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-10",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "骨骼、呼吸与消化",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "食管肌层概念",
+    "stem": "吞咽后食团从咽至胃，推进它的主要运动是哪种？",
+    "options": [
+      "食管蠕动",
+      "气管纤毛摆动",
+      "全程仅靠重力",
+      "主动脉搏动"
+    ],
+    "answer": 0,
+    "explanation": "环形与纵行肌协调活动，传播性收缩将食团推进胃。",
+    "distractors": [
+      "",
+      "其作用在呼吸道。",
+      "卧位也能吞咽并推进食团。",
+      "不能替代食管蠕动。"
+    ],
+    "memory": "吞咽后食团靠食管蠕动前进。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-11",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "循环、神经、泌尿与内分泌",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "肺循环起点",
+    "stem": "肺动脉干由哪个心腔发出？",
+    "options": [
+      "左心室",
+      "左心房",
+      "右心房",
+      "右心室"
+    ],
+    "answer": 3,
+    "explanation": "右室将静脉血经肺动脉瓣射入肺动脉干，随后去两肺。",
+    "distractors": [
+      "经主动脉瓣射入主动脉。",
+      "接收肺静脉，不射入肺动脉。",
+      "经三尖瓣流入右室。",
+      ""
+    ],
+    "memory": "右室出肺动脉，左室出主动脉。",
+    "high": true,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-12",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "循环、神经、泌尿与内分泌",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "二尖瓣开闭",
+    "stem": "心室开始收缩时，左室压力超过左房压力，二尖瓣通常怎样变化？",
+    "options": [
+      "在左室压力更高时继续扩大开放",
+      "其瓣口转移到右室",
+      "只能等到肺动脉瓣关闭才关",
+      "关闭以减少向左房反流"
+    ],
+    "answer": 3,
+    "explanation": "房室瓣开闭依两侧压力差，二尖瓣关闭与第一心音相关。",
+    "distractors": [
+      "这样会出现方向相反的血流。",
+      "瓣膜位置不因收缩而转移。",
+      "房室瓣通常在心室收缩早期关闭。",
+      ""
+    ],
+    "memory": "室压高过房压，房室瓣关闭。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-13",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "循环、神经、泌尿与内分泌",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "尿生成部位",
+    "stem": "尿液生成的基本功能单位是什么？",
+    "options": [
+      "输尿管",
+      "膀胱三角",
+      "肾单位",
+      "髓质静脉"
+    ],
+    "answer": 2,
+    "explanation": "肾小体滤过，肾小管重吸收及分泌，后续集合管处理影响终尿。",
+    "distractors": [
+      "负责尿液输送。",
+      "是膀胱底部解剖区。",
+      "",
+      "负责血液回流。"
+    ],
+    "memory": "滤过加小管处理发生在肾单位。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-14",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "循环、神经、泌尿与内分泌",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "皮肤附属结构",
+    "stem": "哪一层含乳头层和网状层，常有血管和毛囊？",
+    "options": [
+      "表皮角质层",
+      "真皮",
+      "肌内膜",
+      "心包"
+    ],
+    "answer": 1,
+    "explanation": "表皮下方的真皮为结缔组织，有血管和附属器。",
+    "distractors": [
+      "由角化细胞构成，无真皮血管。",
+      "",
+      "围绕单根骨骼肌纤维。",
+      "包绕心脏及近端大血管。"
+    ],
+    "memory": "表皮无血管，真皮含血管及附属器。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-15",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "循环、神经、泌尿与内分泌",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "脑与小脑",
+    "stem": "小脑的典型功能之一是什么？",
+    "options": [
+      "主要完成尿液滤过",
+      "产生胃酸",
+      "单独支配言语理解",
+      "协调运动和维持平衡"
+    ],
+    "answer": 3,
+    "explanation": "小脑整合传入信息以校正动作，本身不负责产生全部自主运动指令。",
+    "distractors": [
+      "为肾功能。",
+      "是胃壁细胞功能。",
+      "言语理解涉及大脑皮层网络。",
+      ""
+    ],
+    "memory": "小脑重在运动协调和平衡。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-16",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "神经与血液生理",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "白质组成",
+    "stem": "大脑白质中哪种结构占优势？",
+    "options": [
+      "大量神经元胞体为主",
+      "脑脊液",
+      "成束的有髓轴突",
+      "骨髓腔"
+    ],
+    "answer": 2,
+    "explanation": "脂质丰富的髓鞘与白质外观和信号特点有关，白质还含各种胶质细胞。",
+    "distractors": [
+      "更符合灰质。",
+      "脑室及蛛网膜下腔主要含脑脊液。",
+      "",
+      "属于骨组织相关结构。"
+    ],
+    "memory": "灰质重胞体，白质重纤维通路。",
+    "high": false,
+    "ref": "junior-nerve",
+    "source": {
+      "label": "公开练习题",
+      "title": "OpenStax · Anatomy and Physiology 2e 中文改写",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-review-questions",
+      "note": "第 12 章复习题：白质 · CC BY-NC-SA 4.0（中文改写）"
+    }
+  },
+  {
+    "id": "junior-104-1-17",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "神经与血液生理",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "成熟红细胞结构",
+    "stem": "正常成人循环红细胞的结构特点是什么？",
+    "options": [
+      "成熟后无细胞核",
+      "有明显细胞核",
+      "能独立进行有丝分裂",
+      "最大作用是吞噬病原"
+    ],
+    "answer": 0,
+    "explanation": "双面凹形和缺少细胞核使其具备良好变形性和携氧容量。",
+    "distractors": [
+      "",
+      "多见于其他类型细胞或骨髓幼稚红细胞。",
+      "成熟红细胞缺乏完成该过程的结构。",
+      "主要由中性粒与巨噬细胞完成。"
+    ],
+    "memory": "无核双凹，便于变形与携氧。",
+    "high": false,
+    "ref": "junior-blood",
+    "source": {
+      "label": "公开练习题",
+      "title": "OpenStax · Anatomy and Physiology 2e 中文改写",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-review-questions",
+      "note": "第 18 章复习题：成熟红细胞 · CC BY-NC-SA 4.0（中文改写）"
+    }
+  },
+  {
+    "id": "junior-104-1-18",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "生理与基础病理补充",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "体温维持",
+    "stem": "安静状态下皮肤血管扩张主要有利于什么？",
+    "options": [
+      "阻止所有热量流出",
+      "提高体表脂肪厚度",
+      "增加散热",
+      "停止体温调节"
+    ],
+    "answer": 2,
+    "explanation": "皮肤血流增加使体热更易传向体表，由辐射、传导或对流等散出。",
+    "distractors": [
+      "缩窄体表血管时才倾向减少散热。",
+      "不会即时改变脂肪厚度。",
+      "",
+      "血管扩张本身是调节动作。"
+    ],
+    "memory": "皮肤血管开放利散热，收缩利保温。",
+    "high": false,
+    "ref": "pathology",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-19",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "physics",
+    "focus": "原子、光学与电磁基础",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "电子能级",
+    "stem": "电子从高能级向较低能级跃迁时，可能发生什么？",
+    "options": [
+      "必吸收等额能量",
+      "质子数必改变",
+      "原子核立即裂变",
+      "以光子等形式释放能量"
+    ],
+    "answer": 3,
+    "explanation": "能量差可对应特征辐射，跃迁能量与能级差有关。",
+    "distractors": [
+      "升到较高能级才需吸能。",
+      "核外跃迁不改变元素种类。",
+      "电子跃迁不等于核反应。",
+      ""
+    ],
+    "memory": "高到低放能，低到高吸能。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-20",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "physics",
+    "focus": "原子、光学与电磁基础",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "电荷单位",
+    "stem": "电荷量的 SI 单位是哪一项？",
+    "options": [
+      "库仑",
+      "安培",
+      "伏特",
+      "瓦特"
+    ],
+    "answer": 0,
+    "explanation": "电流强度是单位时间通过电荷量，1 A·s＝1 C。",
+    "distractors": [
+      "",
+      "是电流强度单位。",
+      "是电势差单位。",
+      "是功率单位。"
+    ],
+    "memory": "电量 C、电流 A、电压 V、功率 W。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-21",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "radiation",
+    "focus": "X 线作用、发生与剂量",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "吸收剂量单位",
+    "stem": "每千克组织吸收 1 焦耳能量对应哪一个单位？",
+    "options": [
+      "1 Gy",
+      "1 Bq",
+      "1 Sv 作为吸收剂量的名称",
+      "1 C/kg"
+    ],
+    "answer": 0,
+    "explanation": "戈瑞为吸收剂量单位，即 1 J/kg，量化单位质量吸收的能量。",
+    "distractors": [
+      "",
+      "每秒一次核衰变的活度。",
+      "Sv 用于当量或有效剂量等辐射防护量。",
+      "为照射量单位，基于空气电离。"
+    ],
+    "memory": "Gy 吸能，Sv 用作防护量，Bq 表活度。",
+    "high": true,
+    "ref": "junior-iaea",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-22",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "radiation",
+    "focus": "X 线作用、发生与剂量",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "有效剂量认识",
+    "stem": "有效剂量引入组织权重主要反映哪种防护用途？",
+    "options": [
+      "直接测得每个患者的确定癌变风险",
+      "等于机器显示 mAs",
+      "是 X 射线光子最大能量",
+      "估计不同器官受照对总随机性损害的相对贡献"
+    ],
+    "answer": 3,
+    "explanation": "它是参考人群防护指标，不用于精确估计某患者个体癌症概率。",
+    "distractors": [
+      "其权重来自参考模型。",
+      "单位和物理意义均不同。",
+      "最大能量由 kVp 等决定。",
+      ""
+    ],
+    "memory": "有效剂量用于防护比较，不能当个人精确风险。",
+    "high": false,
+    "ref": "junior-iaea",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-23",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "radiation",
+    "focus": "X 线作用、发生与剂量",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "随机性效应",
+    "stem": "放射防护中常将肿瘤风险归为哪类效应？",
+    "options": [
+      "随机性效应",
+      "典型组织反应",
+      "设备热效应",
+      "可由矩阵大小完全决定"
+    ],
+    "answer": 0,
+    "explanation": "防护模型中剂量增加主要使发生概率增高，严重程度不以是否超过阈值来描述。",
+    "distractors": [
+      "",
+      "组织反应常有阈值并随后严重度随剂量增。",
+      "是工程负载，不是生物风险分类。",
+      "矩阵不决定生物效应类别。"
+    ],
+    "memory": "随机性看概率，组织反应关注阈值与程度。",
+    "high": false,
+    "ref": "junior-iaea",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-24",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "radiation",
+    "focus": "X 线作用、发生与剂量",
+    "chapter": 4,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "患者剂量限值",
+    "stem": "医用诊断曝光的患者剂量管理，应如何理解与职业限值的区别？",
+    "options": [
+      "患者套用工作人员年度限值",
+      "患者曝光一概无需优化",
+      "仅贴警示牌即完成",
+      "患者按正当性和最优化管理"
+    ],
+    "answer": 3,
+    "explanation": "医疗照射不套用于职业人员的剂量限值，应保证临床任务所需质量。",
+    "distractors": [
+      "二者防护场景不同。",
+      "必要检查也需优化。",
+      "还应有方案和操作优化。",
+      ""
+    ],
+    "memory": "患者看正当性和优化，人员按相应限值。",
+    "high": false,
+    "ref": "junior-iaea",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-25",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "radiation",
+    "focus": "X 线作用、发生与剂量",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "X 线阴极",
+    "stem": "普通诊断 X 线管内，电子从哪个部位经加热逸出？",
+    "options": [
+      "阳极钨靶",
+      "阴极灯丝",
+      "定位灯",
+      "电离室"
+    ],
+    "answer": 1,
+    "explanation": "对灯丝加热产生热电子，管电压使电子向阳极靶加速。",
+    "distractors": [
+      "主要接受电子轰击。",
+      "",
+      "发可见光用于照射野指示。",
+      "用于曝光测量等，不提供灯丝电子。"
+    ],
+    "memory": "阴极灯丝热发射，阳极靶接受电子撞击。",
+    "high": false,
+    "ref": "junior-iaea",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-26",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "digital",
+    "focus": "采样、量化、动态范围",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "位深灰阶",
+    "stem": "8 位灰度图在无保留编码的理想情况下可编码多少级？",
+    "options": [
+      "256",
+      "8",
+      "128",
+      "255"
+    ],
+    "answer": 0,
+    "explanation": "每位有两种状态，2⁸＝256，包括 0 到 255。",
+    "distractors": [
+      "",
+      "位数不等于等级数。",
+      "对应 7 位。",
+      "是最大无符号编码，不是等级个数。"
+    ],
+    "memory": "n 位有 2ⁿ 种编码。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-27",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "digital",
+    "focus": "采样、量化、动态范围",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "窗变换与原始数据",
+    "stem": "将诊断工作站显示窗调窄后，原始影像数值是否随之改变？",
+    "options": [
+      "每个原始值均减半",
+      "探测器获得更多光子",
+      "扫描步进变化",
+      "通常不改原始像素值"
+    ],
+    "answer": 3,
+    "explanation": "窗变换改变灰阶映射，定量测量应使用有效原始数值及转换。",
+    "distractors": [
+      "显示非原始数据重写。",
+      "刚才采集已经结束。",
+      "显示不控制既往采集。",
+      ""
+    ],
+    "memory": "调窗改显示，不改原始定量值。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-28",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "ethics",
+    "focus": "伦理、从业规范和医师法",
+    "chapter": 5,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "医师法与职责边界",
+    "stem": "影像技师发现可能危及患者的影像异常时，符合分工的首选做法是什么？",
+    "options": [
+      "按危急值及科室流程通知有职责人员",
+      "擅自以主诊医师名义出具诊断",
+      "默认无人需要结果",
+      "公开发布供网友确认"
+    ],
+    "answer": 0,
+    "explanation": "及时报告与记录，正式诊断或治疗须按执业范围及机构授权处理。",
+    "distractors": [
+      "",
+      "超越职责且造成追溯风险。",
+      "可能延误处置。",
+      "泄露隐私，无法替代本院流程。"
+    ],
+    "memory": "观察风险需报告，诊断和处置按权限执行。",
+    "high": true,
+    "ref": "policy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-29",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "ethics",
+    "focus": "伦理、从业规范和医疗法规",
+    "chapter": 5,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "检查前说明对象",
+    "stem": "对能表达意愿的成人解释常规影像检查时，沟通首先面向谁？",
+    "options": [
+      "只面向陪同人",
+      "患者本人",
+      "只向候诊人员广播",
+      "不用解释以节省时间"
+    ],
+    "answer": 1,
+    "explanation": "本人有权理解流程及风险，亲属可在其同意及适宜条件下参与。",
+    "distractors": [
+      "不能替代对有能力患者本人告知。",
+      "",
+      "不适用于个人诊疗信息。",
+      "影响配合和知情。"
+    ],
+    "memory": "先向本人清楚说明，再按需要请家属参与。",
+    "high": false,
+    "ref": "policy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-1-30",
+    "junior": "104",
+    "subject": "基础知识",
+    "unit": "ethics",
+    "focus": "伦理、从业规范和医疗法规",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "诊疗文书保存",
+    "stem": "检查过程中发现身份登记错误，哪项记录方式正确？",
+    "options": [
+      "覆盖原始数据且删除痕迹",
+      "只在私人本子记一下",
+      "等患者离院后忘掉",
+      "按规定更正且使原记录、修改者和时间可追溯"
+    ],
+    "answer": 3,
+    "explanation": "变更及通知要防止错误身份信息继续使用。",
+    "distractors": [
+      "违反可追溯原则。",
+      "不能纠正正式记录。",
+      "风险持续。",
+      ""
+    ],
+    "memory": "错误先拦截，合规更正并留痕。",
+    "high": false,
+    "ref": "policy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-01",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "头颈部断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "半卵圆中心定位",
+    "stem": "在侧脑室体部上方的横断面，半卵圆中心主要由什么组成？",
+    "options": [
+      "第四脑室腔",
+      "半球深部白质",
+      "头皮脂肪",
+      "幕下小脑皮层"
+    ],
+    "answer": 1,
+    "explanation": "半卵圆中心是侧脑室上方的大脑白质区，冠状和矢状图可帮助确认高度。",
+    "distractors": [
+      "位在后颅窝。",
+      "",
+      "在颅骨外。",
+      "位置低于大脑幕。"
+    ],
+    "memory": "侧脑室体部上方的深部白质是半卵圆中心。",
+    "high": true,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-02",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "头颈部断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "胼胝体压部辨认",
+    "stem": "沿正中矢状面找胼胝体最靠后的膨大部，应选哪一名称？",
+    "options": [
+      "膝部",
+      "嘴部",
+      "内囊后肢",
+      "压部"
+    ],
+    "answer": 3,
+    "explanation": "压部为其后端增厚，膝部位于前端，体部在两者之间。",
+    "distractors": [
+      "在前方形成弯曲。",
+      "在前下方。",
+      "为左右侧深部投射纤维，非胼胝体分段。",
+      ""
+    ],
+    "memory": "胼胝体前端是膝部，后端增厚是压部。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-03",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "头颈部断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "大脑镰断层位置",
+    "stem": "大脑顶部轴位，正中纵裂内的线样硬膜结构叫什么？",
+    "options": [
+      "小脑幕",
+      "脉络丛",
+      "胼胝体",
+      "大脑镰"
+    ],
+    "answer": 3,
+    "explanation": "沿纵裂分隔左右半球，和分隔大、小脑的幕状结构不同。",
+    "distractors": [
+      "主要横向分隔幕上和幕下。",
+      "在脑室内。",
+      "为连合白质纤维，非硬膜反折。",
+      ""
+    ],
+    "memory": "大脑镰在中线，小脑幕分上下。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-04",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "头颈部断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "视交叉显示",
+    "stem": "鞍区图像中，典型视交叉相对于垂体在哪里？",
+    "options": [
+      "蝶窦最底部",
+      "垂体上方的鞍上池",
+      "第三颈椎椎管内",
+      "第四脑室正中孔"
+    ],
+    "answer": 1,
+    "explanation": "与垂体柄和邻近血管同处鞍上区，个体前后关系可变。",
+    "distractors": [
+      "位于鞍下方。",
+      "",
+      "属颈髓水平。",
+      "位于后颅窝。"
+    ],
+    "memory": "认鞍上池，视交叉在垂体上方。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-05",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "胸部与纵隔断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "主动脉弓位置",
+    "stem": "在主动脉弓层面，弓跨越哪侧主支气管后下降？",
+    "options": [
+      "右主支气管",
+      "左主支气管",
+      "左右共同跨过同一部位",
+      "食管下端贲门"
+    ],
+    "answer": 1,
+    "explanation": "主动脉弓典型向左后跨过左主支气管，向降主动脉延续。",
+    "distractors": [
+      "更典型有奇静脉弓跨近端。",
+      "",
+      "两大结构方向和关系不同。",
+      "不是此胸部高度。"
+    ],
+    "memory": "主动脉弓跨左，奇静脉弓跨右。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-06",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "胸部与纵隔断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "肺动脉分叉",
+    "stem": "轴位示主肺动脉连续分出左右两支，其位置与起源的正确关系是？",
+    "options": [
+      "左室流出道延续至主肺动脉",
+      "上腔静脉分为左右肺动脉",
+      "肺静脉汇合形成主肺动脉",
+      "右心室流出道延续至主肺动脉"
+    ],
+    "answer": 3,
+    "explanation": "两个分支在左右肺门方向分开，追踪与右室的连通可区别相邻主动脉。",
+    "distractors": [
+      "正常左室连主动脉。",
+      "静脉不是肺动脉干的起源。",
+      "肺静脉回左房。",
+      ""
+    ],
+    "memory": "肺动脉连右室，肺静脉归左房。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-07",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "胸部与纵隔断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "胸部降主动脉识别",
+    "stem": "中胸椎层面轴位上，正常胸降主动脉相对椎体通常在哪侧？",
+    "options": [
+      "右胸壁最外缘",
+      "椎管中央",
+      "胸骨正前方",
+      "椎体左前外侧"
+    ],
+    "answer": 3,
+    "explanation": "胸降主动脉居后纵隔，随后近膈处走向中线，存在解剖变异。",
+    "distractors": [
+      "不符典型后纵隔走行。",
+      "椎管内为神经结构。",
+      "在胸廓后部。",
+      ""
+    ],
+    "memory": "降主动脉看后纵隔椎体左侧。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-08",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "diagnosis",
+    "focus": "颅脑与胸部 CT",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "硬膜外血肿形态",
+    "stem": "头外伤后平扫 CT 见颅骨内板下面双凸透镜状高密度，最典型的初步判断是什么？",
+    "options": [
+      "急性硬膜外血肿",
+      "典型硬膜下血肿",
+      "基底池出血",
+      "脑室内出血"
+    ],
+    "answer": 0,
+    "explanation": "积血位于硬膜与颅骨之间，常受颅缝限制；最终结合伤情和完整影像。",
+    "distractors": [
+      "",
+      "常呈沿半球曲面展开的新月形。",
+      "分布于脑池而非贴颅骨透镜状。",
+      "在脑室腔中。"
+    ],
+    "memory": "双凸提示硬膜外，新月多见硬膜下。",
+    "high": true,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-09",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "diagnosis",
+    "focus": "颅脑与胸部 CT",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "脑室扩大解读",
+    "stem": "平扫见脑室较以往扩大，鉴别脑积水与脑萎缩时，还应观察什么？",
+    "options": [
+      "脑沟、室周改变和脑室形态",
+      "仅按年龄排除脑积水",
+      "只比较头皮厚度",
+      "发现扩大就确定类型"
+    ],
+    "answer": 0,
+    "explanation": "脑萎缩常脑沟同步宽，脑积水可有不相称扩大及室周改变，需临床对照。",
+    "distractors": [
+      "",
+      "年龄不能排除。",
+      "不能鉴别脑室扩大原因。",
+      "还须找梗阻和相关征象。"
+    ],
+    "memory": "脑室宽要同比脑沟并查室周和梗阻。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-10",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "diagnosis",
+    "focus": "颅脑与胸部 CT",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "胸部 CT 空洞基础",
+    "stem": "肺实变中出现可见壁的含气腔，最准确的影像描述是什么？",
+    "options": [
+      "空洞",
+      "无壁肺气肿区",
+      "一定为肺结核",
+      "实性密度均匀结节"
+    ],
+    "answer": 0,
+    "explanation": "可有气液面，病因可能包括感染或肿瘤等，不能仅凭空洞等同某一疾病。",
+    "distractors": [
+      "",
+      "题干所见有壁且位于原病灶内。",
+      "空洞缺乏唯一病因特异性。",
+      "题干描述内部含气。"
+    ],
+    "memory": "洞是形态描述，病因看壁、背景和临床。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-11",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "diagnosis",
+    "focus": "颅脑与胸部 CT",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "肺结节基线对比",
+    "stem": "报告小肺结节时，哪项资料有助避免把长期稳定灶误判为新发？",
+    "options": [
+      "其他患者同年龄的图像",
+      "同部位既往影像",
+      "辐射告知标识",
+      "患者眼镜型号"
+    ],
+    "answer": 1,
+    "explanation": "比较时需考虑薄层厚度、重建核、呼吸及测量方法差异。",
+    "distractors": [
+      "不能提供此结节时间变化。",
+      "",
+      "不记录灶大小。",
+      "无诊断价值。"
+    ],
+    "memory": "肺结节测量对齐技术和既往片。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-12",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "DR、CR、乳腺摄影与 DSA 原理",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "衰减投影形成",
+    "stem": "普通 X 线照片为什么能显示骨与周围软组织的对比？",
+    "options": [
+      "不同组织衰减不同，导致到达探测器的光子量不同",
+      "因为骨主动发射可见光",
+      "所有结构等衰减",
+      "探测器固定为同一输出"
+    ],
+    "answer": 0,
+    "explanation": "曝光和处理将透过射线空间分布转为图像。",
+    "distractors": [
+      "",
+      "诊断摄影主要接收透过射线。",
+      "则缺乏这种主体对比。",
+      "不能产生空间信号差。"
+    ],
+    "memory": "X 线投影以衰减差形成主体对比。",
+    "high": true,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-13",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "DR、CR、乳腺摄影与 DSA 原理",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CR 潜影读取",
+    "stem": "CR 成像板曝光形成潜影，读取时最关键的激发方式是什么？",
+    "options": [
+      "用 MRI 接收线圈接收",
+      "浸化学显影液",
+      "激光扫描产生光激励发光",
+      "由人体热传导触发"
+    ],
+    "answer": 2,
+    "explanation": "成像板储存潜影，激光刺激后出光，光被转换为数字信号。",
+    "distractors": [
+      "CR 板不靠核磁信号。",
+      "与传统胶片显影方式不同。",
+      "",
+      "非潜影读取机制。"
+    ],
+    "memory": "CR 是成像板储存、激光扫描读取。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-14",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "DR、CR、乳腺摄影与 DSA 原理",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "间接型 DR 转换",
+    "stem": "间接转换平板探测器从 X 线到电信号的典型链路是什么？",
+    "options": [
+      "X 线经非晶硒直接生电荷",
+      "先让激光触发发光板",
+      "用显影液冲出潜影",
+      "先经闪烁体成光，再由光电二极管变成电信号"
+    ],
+    "answer": 3,
+    "explanation": "闪烁体承担第一步转换，读出电路再数字化。",
+    "distractors": [
+      "是直接转换型。",
+      "对应 CR 读出。",
+      "属胶片体系。",
+      ""
+    ],
+    "memory": "间接型经可见光中转，直接型不经此步。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-15",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "DR、CR、乳腺摄影与 DSA 原理",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "曝光自动控制",
+    "stem": "摄影 AEC 用于何种控制？",
+    "options": [
+      "自动诊断图像疾病",
+      "自动选择正确患者",
+      "达到设定探测器曝光时终止曝光",
+      "取代所有人工备用曝光条件"
+    ],
+    "answer": 2,
+    "explanation": "选错电离室或病灶遮挡可改变曝光结果，仍须人工核对。",
+    "distractors": [
+      "该系统仅控制曝光相关量。",
+      "与身份核对不同。",
+      "",
+      "错误或失效时仍需安全上限与流程。"
+    ],
+    "memory": "AEC 控制曝光终止，选对感测区域。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-16",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "DR、CR、乳腺摄影与 DSA 原理",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "乳腺软组织对比",
+    "stem": "乳腺摄影采用适配的较低能谱主要为了什么？",
+    "options": [
+      "使所有组织衰减完全相同",
+      "与一般骨摄影使用同一固定能谱",
+      "单纯增加系统处理速度",
+      "提高细微软组织衰减差的可显示性"
+    ],
+    "answer": 3,
+    "explanation": "乳腺成分差异小，选能谱需综合体厚、剂量和诊断任务。",
+    "distractors": [
+      "会丧失主体对比。",
+      "不同部位任务不同。",
+      "不是主要物理目的。",
+      ""
+    ],
+    "memory": "乳腺选专用谱，兼顾对比和剂量。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-17",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "DR、CR、乳腺摄影与 DSA 原理",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "DSA 掩模",
+    "stem": "为什么 DSA 中对比剂进入前需要采集掩模图？",
+    "options": [
+      "用来增加受照对象的碘浓度",
+      "用其减去固定背景使增强血管突出",
+      "用它替代后续增强采集",
+      "只用于测患者体重"
+    ],
+    "answer": 1,
+    "explanation": "理想情况下骨和软组织背景相互抵消，运动会妨碍匹配。",
+    "distractors": [
+      "掩模图不改变生理。",
+      "",
+      "没有血管充盈图无法常规减影。",
+      "并非称量图像。"
+    ],
+    "memory": "先有掩模、后有充盈，配准良好才能有效减影。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-18",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 与 MRI 成像基础",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 主磁场与磁矩",
+    "stem": "常规 MRI 主磁场建立后，参与信号的氢核绕哪一方向进动？",
+    "options": [
+      "永远绕检查床机械轴且与磁场无关",
+      "绕 X 射线管阳极",
+      "完全静止不进动",
+      "主磁场方向"
+    ],
+    "answer": 3,
+    "explanation": "主场为进动轴，频率与场强和旋磁比相关。",
+    "distractors": [
+      "进动由磁场决定。",
+      "MRI 无此成像球管。",
+      "与氢核磁矩行为不符。",
+      ""
+    ],
+    "memory": "进动轴是 B0 方向。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-19",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 与 MRI 成像基础",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 接收信号",
+    "stem": "接收线圈感应到的普通 MR 信号直接来自什么？",
+    "options": [
+      "静态纵向磁化本身",
+      "X 线屏幕发光",
+      "血流速度单独产生所有信号",
+      "进动横向磁化产生的变化磁通"
+    ],
+    "answer": 3,
+    "explanation": "RF 激发后横向磁化相干旋转，在线圈内产生感应电压。",
+    "distractors": [
+      "不产生同样的时变磁通信号。",
+      "属于放射探测。",
+      "各种静态及运动组织均可有信号。",
+      ""
+    ],
+    "memory": "接收线圈检测时变信号，重点是横向磁化。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-20",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 与 MRI 成像基础",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 等体积矩阵",
+    "stem": "频率编码与相位编码处理的是哪类信息？",
+    "options": [
+      "实验室血糖单位",
+      "平面内位置的空间编码",
+      "全部组织的病理分类",
+      "患者身份的文字标签"
+    ],
+    "answer": 1,
+    "explanation": "梯度改变局部频率或相位，可由重建区分不同位置的信号。",
+    "distractors": [
+      "与图像编码无关。",
+      "",
+      "编码只提供空间信息。",
+      "身份是元数据。"
+    ],
+    "memory": "梯度给位置编码，重建分辨信号来自哪里。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-21",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 衰减测量和采集",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 空气和水标定",
+    "stem": "常规定标下，纯水 CT 值约多少？",
+    "options": [
+      "0 HU",
+      "−1000 HU",
+      "+1000 HU",
+      "与其所在像素颜色绑定"
+    ],
+    "answer": 0,
+    "explanation": "HU 以水线性衰减为基准，空气约为 −1000 HU，实际测量在容差内浮动。",
+    "distractors": [
+      "",
+      "更接近空气。",
+      "常接近某些致密骨的量级。",
+      "显示窗可变，HU 不随之改变。"
+    ],
+    "memory": "记住水约为 0 HU，空气约为 −1000 HU。",
+    "high": true,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-22",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 衰减测量和采集",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 投影采样",
+    "stem": "CT 物理采集为何要从多个角度获得投影？",
+    "options": [
+      "单个投影只反映路径衰减总和，多角度支持断层重建",
+      "不同角度使同一骨骼消失",
+      "只为提高患者入床速度",
+      "单个投影已可准确分层"
+    ],
+    "answer": 0,
+    "explanation": "围绕受检者旋转采样提供不同方向信息，可求各位置的衰减分布。",
+    "distractors": [
+      "",
+      "并非成像目的。",
+      "与重建原理无关。",
+      "一般不能由单一投影确定深度。"
+    ],
+    "memory": "CT 多角度采样，计算求得断层。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-23",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 衰减测量和采集",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "螺旋采集床运动",
+    "stem": "螺旋 CT 采集与逐层轴扫相比，数据采集时检查床怎样运动？",
+    "options": [
+      "始终固定且只移动探测器",
+      "仅在曝光开始前退至原位",
+      "每采一幅都退出机房",
+      "连续移动，同时旋转采集"
+    ],
+    "answer": 3,
+    "explanation": "连续床进与球管旋转形成螺旋轨迹，再重建任意相应位置图像。",
+    "distractors": [
+      "不符合螺旋轨迹。",
+      "不决定螺旋采集。",
+      "不是正确运行方式。",
+      ""
+    ],
+    "memory": "球管转加床连续走是螺旋 CT。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-24",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "informatics",
+    "focus": "PACS、DICOM 与信息工作流",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "DICOM 与 PACS 区别",
+    "stem": "能规定影像数据编码、文件及服务交换的标准是哪一项？",
+    "options": [
+      "PACS 本身就是编码标准",
+      "CTDIvol",
+      "RF",
+      "DICOM"
+    ],
+    "answer": 3,
+    "explanation": "PACS 是管理系统，DICOM 提供数据属性及通信等共用规范。",
+    "distractors": [
+      "它是实际系统。",
+      "为 CT 剂量指标。",
+      "是射频概念。",
+      ""
+    ],
+    "memory": "DICOM 是标准，PACS 是系统。",
+    "high": true,
+    "ref": "dicom",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-25",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "informatics",
+    "focus": "PACS、DICOM 与信息工作流",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "PACS 基本职责",
+    "stem": "科室完成 CT 后需要长期查询和调取图像，主要由什么系统承担？",
+    "options": [
+      "PACS",
+      "球管高压发生器",
+      "急救除颤设备",
+      "机械定位装置"
+    ],
+    "answer": 0,
+    "explanation": "医学影像归档与通信系统支持图像接收、保存、访问及转发。",
+    "distractors": [
+      "",
+      "用于供电而非归档。",
+      "用于急救。",
+      "不承担影像存档。"
+    ],
+    "memory": "PACS 管图像归档与通信。",
+    "high": false,
+    "ref": "dicom",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-26",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "informatics",
+    "focus": "PACS、DICOM 与信息工作流",
+    "chapter": 5,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "RIS 与申请排程",
+    "stem": "影像检查的患者登记、排程与报告流程通常更涉及哪个系统？",
+    "options": [
+      "平板探测器",
+      "剂量计",
+      "受检者随身装置",
+      "RIS"
+    ],
+    "answer": 3,
+    "explanation": "面向放射科工作流，常与医院系统和 PACS 集成。",
+    "distractors": [
+      "负责信号采集。",
+      "监测个人或区域剂量。",
+      "不构成机构排程系统。",
+      ""
+    ],
+    "memory": "RIS 管流程，PACS 管图像。",
+    "high": false,
+    "ref": "dicom",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-27",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "informatics",
+    "focus": "PACS、DICOM 与信息工作流",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "影像云授权",
+    "stem": "通过远程系统调阅检查前，首先核实什么？",
+    "options": [
+      "本人授权、诊疗目的和正确患者",
+      "只需知道互联网能通",
+      "无条件上传至个人存储",
+      "先禁用日志以提高速度"
+    ],
+    "answer": 0,
+    "explanation": "远程访问也必须遵循身份核对、权限和审计要求。",
+    "distractors": [
+      "",
+      "网络通不等同访问合法可靠。",
+      "不是授权医学系统。",
+      "会损害可追溯性。"
+    ],
+    "memory": "远程阅片同样要对人、对权限、留记录。",
+    "high": false,
+    "ref": "dicom",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-28",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "human",
+    "focus": "沟通、关怀和感控",
+    "chapter": 5,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "疼痛时摆位",
+    "stem": "患者因骨折疼痛不能完成计划体位，合理的沟通处理是什么？",
+    "options": [
+      "强迫完成标准体位",
+      "先确认耐受范围并与团队选择安全替代位",
+      "不解释就中断所有检查",
+      "让患者独自搬动患肢"
+    ],
+    "answer": 1,
+    "explanation": "保护损伤和尊重意愿，避免因勉强姿势造成伤害。",
+    "distractors": [
+      "易加重伤情。",
+      "",
+      "可能有安全替代方案。",
+      "不利安全。"
+    ],
+    "memory": "有痛先评估，调整体位并记录局限。",
+    "high": false,
+    "ref": "sanji-ethics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-29",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "human",
+    "focus": "沟通、关怀和感控",
+    "chapter": 5,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "沟通复述法",
+    "stem": "解释屏气指令后，怎样最直接验证患者理解？",
+    "options": [
+      "请患者用自己的话或示范复述",
+      "只问懂不懂并默认点头准确",
+      "把说明改成专业缩写",
+      "不给练习就直接曝光"
+    ],
+    "answer": 0,
+    "explanation": "复述能发现误解，也可依据呼吸能力调整扫描节奏。",
+    "distractors": [
+      "",
+      "不能可靠检验执行。",
+      "可能更难理解。",
+      "增加运动和重扫机会。"
+    ],
+    "memory": "用可理解的短指令再请患者示范。",
+    "high": false,
+    "ref": "sanji-ethics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-2-30",
+    "junior": "104",
+    "subject": "相关专业知识",
+    "unit": "human",
+    "focus": "沟通、关怀和感控",
+    "chapter": 5,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "障碍患者防护隐私",
+    "stem": "帮助患者更衣时，怎样兼顾配合和隐私？",
+    "options": [
+      "直接在公共过道更衣",
+      "先说明原因并用遮挡保护非检查区域",
+      "因有家属在场可省略同意",
+      "必须暴露全部身体"
+    ],
+    "answer": 1,
+    "explanation": "允许患者自主完成能完成的动作，按需要提供协助。",
+    "distractors": [
+      "不保护隐私。",
+      "",
+      "家属在场不代替患者意愿。",
+      "应以检查所需最少暴露。"
+    ],
+    "memory": "解释、遮挡、最少暴露。",
+    "high": false,
+    "ref": "sanji-ethics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-01",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "X 线机和高压系统",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "发生器和球管",
+    "stem": "普通 X 线机高压发生器对球管主要提供什么？",
+    "options": [
+      "胶片扫描的红光",
+      "梯度磁场",
+      "阴阳极间的加速电压",
+      "悬吊架的手动制动力"
+    ],
+    "answer": 2,
+    "explanation": "使热电子到靶获得动能，灯丝加热通常有另一电路控制。",
+    "distractors": [
+      "不负责胶片读取。",
+      "这是 MRI 梯度系统。",
+      "",
+      "属于机械系统。"
+    ],
+    "memory": "发生器给高压，灯丝电路控发射。",
+    "high": true,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-02",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "X 线机和高压系统",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "管套绝缘油",
+    "stem": "X 线管组件管套内油的常见作用是哪一组？",
+    "options": [
+      "直接形成影像灰阶",
+      "绝缘并传导部分热量",
+      "发射治疗性 γ 射线",
+      "护送淋巴回流"
+    ],
+    "answer": 1,
+    "explanation": "绝缘油提高电气绝缘并帮助将球管产生的热传向外部冷却结构。",
+    "distractors": [
+      "由接收和处理体系完成。",
+      "",
+      "无此用途。",
+      "不是医疗设备作用。"
+    ],
+    "memory": "管套油重在绝缘与传热。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-03",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "X 线机和高压系统",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "球管窗口",
+    "stem": "诊断 X 线管套的有用线束从何处射出？",
+    "options": [
+      "所有方向均设计为同强度出束",
+      "高压电缆线芯",
+      "检查床角落",
+      "管套窗口"
+    ],
+    "answer": 3,
+    "explanation": "有用主束经特定出口及滤过、准直装置射向受检者，管套其他区域限制泄漏。",
+    "distractors": [
+      "管套限制非有用辐射。",
+      "负责供电。",
+      "不是辐射源。",
+      ""
+    ],
+    "memory": "管套窗口放有用束，其他区域防护泄漏。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-04",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "X 线机和高压系统",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "限束器照明",
+    "stem": "一般限束器照明灯的目的是什么？",
+    "options": [
+      "以可见光完成 X 线摄影",
+      "实时测量患者吸收剂量",
+      "以光野模拟预计照射野",
+      "在 CT 中产生旋转 X 线"
+    ],
+    "answer": 2,
+    "explanation": "可在曝光前调整范围，光野与实际射线野一致性需质控。",
+    "distractors": [
+      "可见光不能穿透获得常规投影。",
+      "不是剂量仪。",
+      "",
+      "灯不是 X 线源。"
+    ],
+    "memory": "灯指示位置，真正照射范围需校准。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-05",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "CR、DR、乳腺、口腔和 DSA 设备",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CR 读出后的清除",
+    "stem": "CR 读取后用强光照射成像板的主要目的是什么？",
+    "options": [
+      "给患者再次曝光",
+      "擦除残留潜影，为再次使用作准备",
+      "把成像板变为永久一次性",
+      "立即打印患者报告"
+    ],
+    "answer": 1,
+    "explanation": "光刺激令剩余储能释放，若清除不足可能留存前次影像。",
+    "distractors": [
+      "只处理离体成像板。",
+      "",
+      "合规 CR 板可重复使用。",
+      "不涉及报告。"
+    ],
+    "memory": "CR 板读取后要擦除潜影。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-06",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "CR、DR、乳腺、口腔和 DSA 设备",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "乳腺压迫装置",
+    "stem": "乳腺摄影系统的压迫板主要用于什么？",
+    "options": [
+      "增厚乳腺使散射增加",
+      "完全替代物理准直",
+      "减少组织厚度与重叠及运动",
+      "把脂肪变成腺体"
+    ],
+    "answer": 2,
+    "explanation": "适当压迫可改善可见性并常有利剂量优化，要兼顾安全和耐受。",
+    "distractors": [
+      "实际相反。",
+      "压迫不控制射线野。",
+      "",
+      "不会改变组织成分。"
+    ],
+    "memory": "压迫用来薄、稳、少重叠。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-07",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "CR、DR、乳腺、口腔和 DSA 设备",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "牙科口内摄影",
+    "stem": "口内摄影与口外全景摄影的主要设备判别是什么？",
+    "options": [
+      "球管靶面位于人口内",
+      "必须使用 CT 滑环",
+      "口内摄影的接收器放在口腔内",
+      "不涉及 X 线"
+    ],
+    "answer": 2,
+    "explanation": "用小型胶片、传感器或成像板接收，常看局部牙及邻近结构。",
+    "distractors": [
+      "通常是接收器入内。",
+      "非口内摄影必要条件。",
+      "",
+      "本题是 X 线摄影。"
+    ],
+    "memory": "口内与口外，先看接收器位置。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-08",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "CR、DR、乳腺、口腔和 DSA 设备",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "C 形臂布局",
+    "stem": "介入设备采用 C 形臂时，两端最典型配置是什么？",
+    "options": [
+      "X 线球管与探测器相对",
+      "两端均装固定床垫",
+      "两端仅有 MR 梯度线圈",
+      "球管和造影导管相对固定"
+    ],
+    "answer": 0,
+    "explanation": "可围绕患者改变投照角度，同轴对置保证主束到探测器。",
+    "distractors": [
+      "",
+      "不是 C 臂成像构造。",
+      "这不是 MRI 设备。",
+      "导管进入血管，不作为探测端。"
+    ],
+    "memory": "C 臂一端源，一端探测器。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-09",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "CT 机架、探测器和软件",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 滑环作用",
+    "stem": "现代螺旋 CT 的滑环主要解决什么问题？",
+    "options": [
+      "降低患者体重",
+      "使图像像素都相同",
+      "代替准直控制",
+      "向持续旋转部分传输供电和相关信号"
+    ],
+    "answer": 3,
+    "explanation": "可避免固定电缆反复缠绕，支持连续旋转。",
+    "distractors": [
+      "滑环无此物理作用。",
+      "不是重建滤波。",
+      "准直由独立组件完成。",
+      ""
+    ],
+    "memory": "滑环支持持续旋转。",
+    "high": true,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-10",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "CT 机架、探测器和软件",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 探测器",
+    "stem": "CT 探测器阵列用于直接测量什么？",
+    "options": [
+      "患者血氧饱和度",
+      "穿过患者后到达探测器的射线信号",
+      "患者主观疼痛",
+      "MRI 质子进动"
+    ],
+    "answer": 1,
+    "explanation": "电子系统数字化多个通道测量以供影像重建。",
+    "distractors": [
+      "通常由监护仪测量。",
+      "",
+      "需直接评估。",
+      "对应射频接收。"
+    ],
+    "memory": "CT 探测的是透射主束信号。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-11",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "CT 机架、探测器和软件",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 数据采集系统",
+    "stem": "探测信号送入数据采集系统后的基本目的是什么？",
+    "options": [
+      "直接向患者输入对比剂",
+      "让球管出射 X 线",
+      "放大、采样并数字化供重建",
+      "仅完成报告排版"
+    ],
+    "answer": 2,
+    "explanation": "探测信号经放大及模数转换形成数字投影，校正后供重建算法生成切片。",
+    "distractors": [
+      "属注射设备。",
+      "球管及高压发生系统负责。",
+      "",
+      "是图像采集链路。"
+    ],
+    "memory": "探测→采集数字化→重建。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-12",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "MR 主磁体、梯度、射频与附件",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 主磁体职责",
+    "stem": "MRI 设备中负责提供稳定 B0 的部件是什么？",
+    "options": [
+      "射频接收线圈",
+      "主磁体系统",
+      "局部梯度线圈",
+      "胶片打印机"
+    ],
+    "answer": 1,
+    "explanation": "超导、永久或电阻型磁体设计不同，主磁场为核磁进动的基础。",
+    "distractors": [
+      "感应信号，不建立静态 B0。",
+      "",
+      "在空间上叠加线性场变化。",
+      "不参与成像。"
+    ],
+    "memory": "主磁体给 B0，梯度叠加空间变化。",
+    "high": true,
+    "ref": "safety",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-13",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "MR 主磁体、梯度、射频与附件",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 梯度线圈",
+    "stem": "设备运行时哪个系统主要负责在不同方向产生迅速切换的附加场？",
+    "options": [
+      "主磁体低温容器",
+      "排风管",
+      "梯度线圈系统",
+      "PACS 服务器"
+    ],
+    "answer": 2,
+    "explanation": "X、Y、Z 梯度改变局部共振频率，用于编码和选层。",
+    "distractors": [
+      "保持超导低温。",
+      "负责工程通风。",
+      "",
+      "仅用于信息系统。"
+    ],
+    "memory": "梯度线圈管位置编码。",
+    "high": false,
+    "ref": "safety",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-14",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "MR 主磁体、梯度、射频与附件",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 射频屏蔽室",
+    "stem": "MRI 扫描间的射频屏蔽壳主要阻止什么？",
+    "options": [
+      "完全阻止铁磁性物体被吸引",
+      "保证 SAR 永远为零",
+      "外部射频进入并干扰微弱信号",
+      "替代听力防护"
+    ],
+    "answer": 2,
+    "explanation": "屏蔽门、波导及穿墙连接的完整性关系信号质量。",
+    "distractors": [
+      "那需安全分区和筛查。",
+      "RF 激励仍沉积能量。",
+      "",
+      "射频屏蔽非降噪耳塞。"
+    ],
+    "memory": "屏蔽室控射频干扰，不代替 MR 安全。",
+    "high": false,
+    "ref": "safety",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-15",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "printing",
+    "focus": "介质、激光、热敏与喷墨",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "数字影像输出边界",
+    "stem": "数字图像打印前选择查阅窗和格式，主要影响什么？",
+    "options": [
+      "患者一次曝光的射线数",
+      "介质上呈现的灰度与版式",
+      "体素厚度",
+      "骨骼真实密度"
+    ],
+    "answer": 1,
+    "explanation": "打印是输出环节，通常不改变 PACS 内原始像素数据。",
+    "distractors": [
+      "采集已经结束。",
+      "",
+      "版式不决定采集厚度。",
+      "输出不会影响人体。"
+    ],
+    "memory": "打印改变展示，原始数据另存。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-16",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "printing",
+    "focus": "介质、激光、热敏与喷墨",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "热敏打印基本方法",
+    "stem": "热敏打印的核心物理作用是什么？",
+    "options": [
+      "用球管照射患者而直接显影",
+      "用受控局部加热使热敏介质显影或转印",
+      "通过磁共振采集制造色斑",
+      "由光导读出像素时自动成纸"
+    ],
+    "answer": 1,
+    "explanation": "设备和介质需匹配，激光曝光和墨滴喷射是其他输出方式。",
+    "distractors": [
+      "属于影像采集。",
+      "",
+      "无此作用。",
+      "读取和打印不同。"
+    ],
+    "memory": "热敏打印靠热头与适配介质。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-17",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "printing",
+    "focus": "介质、激光、热敏与喷墨",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "喷墨介质",
+    "stem": "喷墨打印为何需使用与设备匹配的介质？",
+    "options": [
+      "涂层和吸墨性能影响边缘及灰阶",
+      "介质决定患者剂量",
+      "打印材质能修复采集运动伪影",
+      "任何材料干燥和成像一致"
+    ],
+    "answer": 0,
+    "explanation": "不匹配可导致墨滴扩散、色偏与密度不稳。",
+    "distractors": [
+      "",
+      "输出环节与曝光剂量不同。",
+      "不能补回丢失信号。",
+      "不同表面性质影响效果。"
+    ],
+    "memory": "选匹配的耗材以保证稳定输出。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-18",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "printing",
+    "focus": "介质、激光、热敏与喷墨",
+    "chapter": 5,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "自助打印身份",
+    "stem": "为避免将胶片或报告发给错误患者，自助打印的首要控制是什么？",
+    "options": [
+      "按取件时间排序自动全量公开",
+      "只在纸上标某个候诊区",
+      "用合规身份核对或授权凭证匹配正确检查",
+      "任何人可查全院影像后打印"
+    ],
+    "answer": 2,
+    "explanation": "设备位置便利不改变数据归属与审计要求。",
+    "distractors": [
+      "会发生错领及隐私暴露。",
+      "不能保证匹配患者。",
+      "",
+      "缺少授权限制。"
+    ],
+    "memory": "自助输出也要核对身份和检查。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-19",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "质控程序、数字影像与显示",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "分辨率与噪声",
+    "stem": "两张图中同样的细线结构，一张随机颗粒明显，颗粒表示什么？",
+    "options": [
+      "绝对空间分辨率越好",
+      "噪声较大",
+      "病灶一定更多",
+      "影像时间戳错误"
+    ],
+    "answer": 1,
+    "explanation": "噪声是信号随机波动，可影响低对比检出，但并不等于线对分辨率的定义。",
+    "distractors": [
+      "随机波动并不等同可分结构。",
+      "",
+      "噪声可模拟细节。",
+      "与随机颗粒不同。"
+    ],
+    "memory": "噪声是波动，分辨率看可分开的细节。",
+    "high": true,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-20",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "质控程序、数字影像与显示",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "线对模体",
+    "stem": "用线对卡目测刚可分开的最高频率，主要测试什么？",
+    "options": [
+      "低对比短时动态分辨率",
+      "辐射泄漏",
+      "高对比空间分辨率",
+      "床板承重"
+    ],
+    "answer": 2,
+    "explanation": "在高对比条纹条件下测细节可分辨能力，通常用 lp/mm 等表述。",
+    "distractors": [
+      "任务与线对卡不同。",
+      "应用专门辐射测量。",
+      "",
+      "属于工程安全。"
+    ],
+    "memory": "成组线对测高对比细节。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-21",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "质控程序、数字影像与显示",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "均匀图上的结构影",
+    "stem": "均匀模体图像在固定位置总有不随模体移动的阴影，优先怀疑什么？",
+    "options": [
+      "模体内每次换新的临床病灶",
+      "系统性固定图样或校准因素",
+      "随机噪声总在原位",
+      "摄影者姓名"
+    ],
+    "answer": 1,
+    "explanation": "重复同位置提示探测器、校正或显示路径，需要按流程排查。",
+    "distractors": [
+      "模体用于标准化并不含患者疾病。",
+      "",
+      "随机波动不应固定重复。",
+      "无法产生固定阴影。"
+    ],
+    "memory": "均匀靶的固定异常优先排系统。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-22",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "CT、DSA 和 MRI 质量控制",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 水模测量",
+    "stem": "日常水模测中央平均 HU 接近零，其主要说明什么？",
+    "options": [
+      "水 CT 值校准在所用条件下正常",
+      "所有 CT 性能均已确认",
+      "所有病例无需比较软组织",
+      "可取消质控频率"
+    ],
+    "answer": 0,
+    "explanation": "还需同时按规定测试噪声、均匀性及必要的其余指标。",
+    "distractors": [
+      "",
+      "单项测量不足。",
+      "水值不决定临床选择。",
+      "日常检测仍应持续。"
+    ],
+    "memory": "水值、均匀性和噪声需分别查。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-23",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "CT、DSA 和 MRI 质量控制",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 显示噪声指标",
+    "stem": "在均匀区域 ROI 内，常用什么指标量化 CT 图像噪声？",
+    "options": [
+      "ROI 的坐标总和",
+      "ROI 内最大字形",
+      "病人姓名长度",
+      "HU 的标准差"
+    ],
+    "answer": 3,
+    "explanation": "同质 ROI 的离散程度反映像素随机波动，比较需保持体模与重建条件一致。",
+    "distractors": [
+      "不能表示灰度波动。",
+      "与强度分布无关。",
+      "不属于定量指标。",
+      ""
+    ],
+    "memory": "平均 HU 看值，标准差看波动。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-24",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "CT、DSA 和 MRI 质量控制",
+    "chapter": 5,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "CT 降低噪声的代价",
+    "stem": "在固定 kVp、重建和患者条件，增加有效 mAs 主要可能出现什么？",
+    "options": [
+      "噪声与剂量同时必变零",
+      "仅把窗位移动",
+      "量子噪声通常下降、辐射剂量通常增加",
+      "空间分辨率必增数倍"
+    ],
+    "answer": 2,
+    "explanation": "更多到达探测器的光子减少相对统计波动，需按任务优化。",
+    "distractors": [
+      "物理上不可能。",
+      "实际采集光子数改变。",
+      "",
+      "相同采样和重建下非主要影响。"
+    ],
+    "memory": "mAs 增加常用剂量换降噪。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-25",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "contrast",
+    "focus": "碘、钡与钆对比剂",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "阳性与阴性对比剂",
+    "stem": "传统消化道造影中，气体对比可归为哪一类？",
+    "options": [
+      "阳性对比剂",
+      "均匀软组织等密度剂",
+      "MR 一律使用钆的同义词",
+      "阴性对比剂"
+    ],
+    "answer": 3,
+    "explanation": "气体低衰减，比组织在 X 线像上更透亮；硫酸钡等为阳性剂。",
+    "distractors": [
+      "阳性剂为较高衰减。",
+      "空气并非组织等密度。",
+      "这里是 X 线对比分类。",
+      ""
+    ],
+    "memory": "气体低衰减为阴性，钡或碘为阳性。",
+    "high": true,
+    "ref": "sanji-acr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-26",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "contrast",
+    "focus": "碘、钡与钆对比剂",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "胃肠穿孔疑虑",
+    "stem": "拟做胃肠造影且怀疑穿孔，最适当的用剂原则是什么？",
+    "options": [
+      "停下核实并让医师按部位和风险选择适当水溶性对比剂或替代检查",
+      "按常规直接大量用钡",
+      "拿不适用的静脉制剂自行配口服方案",
+      "检查不必考虑临床疑虑"
+    ],
+    "answer": 0,
+    "explanation": "钡外漏有严重后果，误吸风险也需考虑制剂类型。",
+    "distractors": [
+      "",
+      "可因外漏造成问题。",
+      "不可自行替代途径与浓度。",
+      "穿孔直接影响方案。"
+    ],
+    "memory": "疑穿孔先确认方案，防止不适宜的造影剂外漏。",
+    "high": false,
+    "ref": "sanji-acr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-27",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "contrast",
+    "focus": "碘、钡与钆对比剂",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "阳性剂信号方向",
+    "stem": "含碘液体在 X 线或 CT 中显影较明显，最直接原理是什么？",
+    "options": [
+      "将 X 线频率全部降到射频",
+      "提高所在区域对 X 线的衰减",
+      "组织自身变为放射源",
+      "球管增添新线圈"
+    ],
+    "answer": 1,
+    "explanation": "碘原子序数相对高，在诊断能区可获得有用的对比。",
+    "distractors": [
+      "不是原理。",
+      "",
+      "常规碘对比剂并非放射性示踪剂。",
+      "与碘增强无关。"
+    ],
+    "memory": "碘主要提高 X 线衰减。",
+    "high": false,
+    "ref": "sanji-acr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-28",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "contrast",
+    "focus": "碘、钡与钆对比剂",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "对比剂路线核对",
+    "stem": "进行血管内给药前，如何防止错误途径？",
+    "options": [
+      "不同剂型的同名药都可互换",
+      "凭颜色识别即可给药",
+      "核实医嘱、产品标识、给药途径和连接",
+      "确认速度即可忽略途径"
+    ],
+    "answer": 2,
+    "explanation": "非静脉剂型与静脉用不同，正确连通还关系外渗和误给药。",
+    "distractors": [
+      "剂型、用途和无菌要求各异。",
+      "相似外观可能误导。",
+      "",
+      "误途径可能比速度更危险。"
+    ],
+    "memory": "先核对剂型及途径，再核剂量和通路。",
+    "high": false,
+    "ref": "sanji-acr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-29",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "contrast",
+    "focus": "碘、钡与钆对比剂",
+    "chapter": 1,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "增强出现呼吸困难",
+    "stem": "静脉增强开始后患者突发呼吸困难，现场最合适的首要应对是什么？",
+    "options": [
+      "继续注射完成检查",
+      "停止注射、快速呼救并评估气道呼吸循环",
+      "先让患者独自离开机房",
+      "等到皮疹出现才考虑处理"
+    ],
+    "answer": 1,
+    "explanation": "立即执行院内急救流程，不等待整套扫描结束；同时记时间和药物。",
+    "distractors": [
+      "可能加重反应并延误救治。",
+      "",
+      "无法保证安全监测。",
+      "严重反应可无皮疹。"
+    ],
+    "memory": "新发呼吸或循环异常先停注、呼救、评估。",
+    "high": false,
+    "ref": "sanji-acr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-3-30",
+    "junior": "104",
+    "subject": "专业知识",
+    "unit": "contrast",
+    "focus": "碘、钡与钆对比剂",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "注射后常见轻症",
+    "stem": "注药后局部无不适，出现短时金属味且生命体征正常，通常如何认识？",
+    "options": [
+      "即为休克唯一判据",
+      "可属轻度生理反应，继续观察有无演变",
+      "明确诊断外渗",
+      "当做治疗剂量过小并重复加药"
+    ],
+    "answer": 1,
+    "explanation": "短暂无其他系统症状不能等同休克，出现呼吸或低压则重新分级。",
+    "distractors": [
+      "缺少循环与呼吸危象。",
+      "",
+      "外渗常有局部异常。",
+      "无此依据。"
+    ],
+    "memory": "短暂味觉改变多为生理性，仍看系统症状。",
+    "high": false,
+    "ref": "sanji-acr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-01",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "摄影术语、胸腹与头颅体位",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "入射方向命名",
+    "stem": "标记为 PA 投照的胸部摄影，中心线穿过人体的方向是什么？",
+    "options": [
+      "由后向前",
+      "由前向后",
+      "由上向下",
+      "左到右必称 PA"
+    ],
+    "answer": 0,
+    "explanation": "PA 是 posteroanterior，命名依据射线入射到出射的走向。",
+    "distractors": [
+      "",
+      "这是 AP。",
+      "属于另外的投射方向。",
+      "左到右为侧向投射。"
+    ],
+    "memory": "PA 后入前出，AP 前入后出。",
+    "high": true,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-02",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "摄影术语、胸腹与头颅体位",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "立位 PA 胸片吸气",
+    "stem": "配合良好的成人常规立位 PA 胸片，通常在何时曝光？",
+    "options": [
+      "刻意深呼气并继续说话",
+      "充分吸气后按指令屏气",
+      "吞咽时",
+      "正在呼吸快速变化时"
+    ],
+    "answer": 1,
+    "explanation": "充足吸气可展开肺野、避免肺底聚集及膈过高，特殊任务另有要求。",
+    "distractors": [
+      "增加运动且不符合常规目标。",
+      "",
+      "不能代替胸部呼吸指令。",
+      "运动可能降低清晰度。"
+    ],
+    "memory": "常规 PA 胸片多选深吸气屏气。",
+    "high": true,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-03",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "摄影术语、胸腹与头颅体位",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "左侧位胸片",
+    "stem": "常规左侧位胸片使左胸贴探测器的主要几何原因是什么？",
+    "options": [
+      "心脏自动转到右侧",
+      "让肋骨完全消失",
+      "让心脏更近探测器以减小放大",
+      "使全部纵隔组织毫无叠加"
+    ],
+    "answer": 2,
+    "explanation": "左侧心脏距离探测器较近，特殊病灶定位可另选侧。",
+    "distractors": [
+      "摆位不改变实际器官位置。",
+      "肋骨仍有投影。",
+      "",
+      "投影重叠仍然存在。"
+    ],
+    "memory": "通常左贴板以减小心影放大。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-04",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "摄影术语、胸腹与头颅体位",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "膈下游离气体投照",
+    "stem": "病人能站立且需查膈下游离气体，采用直立位的基本用意是什么？",
+    "options": [
+      "使游离气上升聚于膈下，高度与水平束便于分辨",
+      "把气体沉到骨盆最低处",
+      "消除人体软组织吸收",
+      "只检查股骨头"
+    ],
+    "answer": 0,
+    "explanation": "直立片需按方案包括膈顶，无法站立时可选合适的侧卧水平束等。",
+    "distractors": [
+      "",
+      "游离气泡向非依赖侧移动。",
+      "体位不改变衰减性质。",
+      "目标位于上腹。"
+    ],
+    "memory": "游离气趋上，检查范围要包括膈。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-05",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "摄影术语、胸腹与头颅体位",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "颅骨侧位观察",
+    "stem": "颅骨标准侧位中，成对同名附近标志应尽量怎样？",
+    "options": [
+      "左右始终分开最远",
+      "相互接近重合",
+      "不必包括颅底",
+      "借软件凭空重叠"
+    ],
+    "answer": 1,
+    "explanation": "真正侧位有助减少左右结构错位，需检查眶顶和颅底相关标志。",
+    "distractors": [
+      "提示旋转或非标准投射。",
+      "",
+      "诊断任务常需完整相关范围。",
+      "后处理不能替代适当投照。"
+    ],
+    "memory": "侧位看双侧标志重叠和范围覆盖。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-06",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "脊柱、骨盆、四肢及关节摄影",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "关节正侧位配对",
+    "stem": "怀疑长骨骨折时为什么通常要求近于正交的两种投影？",
+    "options": [
+      "可从两个方向显示位移及避免骨折线被重叠掩盖",
+      "可使所有骨折必然显影",
+      "是为了让两张图完全一样",
+      "只要正位模糊也不再需要第二视角"
+    ],
+    "answer": 0,
+    "explanation": "在病情允许时取正交位，创伤可用安全替代摆位。",
+    "distractors": [
+      "",
+      "隐匿骨折仍可能漏显。",
+      "两角度信息互补。",
+      "侧位可能提供关键信息。"
+    ],
+    "memory": "创伤至少看不同方向，摆位以安全为先。",
+    "high": true,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-07",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "脊柱、骨盆、四肢及关节摄影",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "肘关节侧位",
+    "stem": "非创伤的标准肘关节侧位常将肘屈曲约多少？",
+    "options": [
+      "0° 作为所有侧位固定要求",
+      "约 90°",
+      "180° 完全反屈",
+      "任何屈曲均和标准相同"
+    ],
+    "answer": 1,
+    "explanation": "在耐受条件下肩、肘、腕尽量同平面，侧位可看髁部叠合；创伤不得强屈。",
+    "distractors": [
+      "不是典型标准侧位。",
+      "",
+      "非生理体位。",
+      "角度影响投影及诊断。"
+    ],
+    "memory": "肘侧位常屈约 90°，创伤优先安全。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-08",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "脊柱、骨盆、四肢及关节摄影",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "踝关节穴位",
+    "stem": "踝关节穴位通常让足踝及下腿自正位怎样旋转？",
+    "options": [
+      "内旋约 15–20°",
+      "外旋约 90°",
+      "仅转脚尖而不顾小腿",
+      "完全不旋转一定显示三侧关节间隙"
+    ],
+    "answer": 0,
+    "explanation": "使内外踝连线趋近平行探测器，更完整显示踝穴，创伤按耐受调整。",
+    "distractors": [
+      "",
+      "更偏侧位，非踝穴。",
+      "可能扭转关节及影响投影。",
+      "正位可有外侧重叠。"
+    ],
+    "memory": "踝穴轻内旋，约 15–20°。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-09",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "脊柱、骨盆、四肢及关节摄影",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "前臂摄影覆盖",
+    "stem": "前臂骨干伤摄片，除骨折疑处外通常应覆盖哪些相邻解剖？",
+    "options": [
+      "只覆盖指尖",
+      "肘和腕两个相邻关节",
+      "只覆盖近端肱骨",
+      "不需确认橈尺骨远端"
+    ],
+    "answer": 1,
+    "explanation": "可检出联合损伤及对位异常，覆盖不够可按协议补片。",
+    "distractors": [
+      "遗漏前臂和关节。",
+      "",
+      "未包括远端结构。",
+      "可能漏联合伤。"
+    ],
+    "memory": "长骨创伤重视相邻两关节。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-10",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "脊柱、骨盆、四肢及关节摄影",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "脊柱侧位完整性",
+    "stem": "颈椎侧位片下端被肩遮挡，怎样判断是否已完整？",
+    "options": [
+      "只见 C1–C4 即视为完整",
+      "把图像纵向拉长",
+      "要求怀疑损伤患者自行强行拉肩屈颈",
+      "确认颈胸交界及任务所需节段是否清楚"
+    ],
+    "answer": 3,
+    "explanation": "不可在未见 C7–T1 时称为完整，必要时按创伤流程选择补充成像。",
+    "distractors": [
+      "漏下颈椎。",
+      "不增加采集结构。",
+      "不安全。",
+      ""
+    ],
+    "memory": "下颈椎与颈胸交界是关键覆盖。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-11",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "造影、乳腺和 DR 操作",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "侧标识别",
+    "stem": "DR 实际摄影时何时放置正确侧别标记最可靠？",
+    "options": [
+      "等到看片后根据猜测补写",
+      "影像左右均不需任何标记",
+      "曝光前按实际被摄侧设置合规标记",
+      "总用右侧标作为默认"
+    ],
+    "answer": 2,
+    "explanation": "预置可与采集绑定，位置应避免遮挡关注区域；更正需合规可追溯。",
+    "distractors": [
+      "可能发生错侧。",
+      "不利于准确识别。",
+      "",
+      "错误标记有安全风险。"
+    ],
+    "memory": "曝光前对人、对部位和对侧别。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-12",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "造影、乳腺和 DR 操作",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "乳腺 CC 位",
+    "stem": "乳腺摄影缩写 CC 表示哪类投照？",
+    "options": [
+      "头尾位",
+      "内外斜位",
+      "跖背位",
+      "正位胸片缩写"
+    ],
+    "answer": 0,
+    "explanation": "中心线大致从头侧向尾侧，常与 MLO 互补。",
+    "distractors": [
+      "",
+      "与 CC 命名不同。",
+      "用于足部。",
+      "普通胸片常用 PA 或 AP。"
+    ],
+    "memory": "乳腺标准双体位常用 CC 和 MLO。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-13",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "造影、乳腺和 DR 操作",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "子宫输卵管造影前核对",
+    "stem": "安排子宫输卵管造影时，哪项风险查对重要？",
+    "options": [
+      "是否可能妊娠及是否有活动性感染",
+      "只看身高即可",
+      "孕期总是例行做",
+      "不必问任何个人健康因素"
+    ],
+    "answer": 0,
+    "explanation": "检查涉及盆腔照射和宫腔操作，应由团队按适应证、周期及流程确认。",
+    "distractors": [
+      "",
+      "不能评价妊娠或感染。",
+      "通常应避免。",
+      "将遗漏必要筛查。"
+    ],
+    "memory": "HSG 先核妊娠和感染风险。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-14",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "ct",
+    "focus": "CT 平扫、增强、定位与部位检查",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 平扫定义",
+    "stem": "CT 平扫最基本的特征是什么？",
+    "options": [
+      "必须在静脉注碘后做",
+      "不使用为本次增强目的的血管内对比剂而采集",
+      "任何情况下都只拍定位像",
+      "一定排除本次所有其他注射历史"
+    ],
+    "answer": 1,
+    "explanation": "可建立组织本底值和显示出血、钙化等；组合检查仍以协议说明。",
+    "distractors": [
+      "该描述属于增强或延迟检查。",
+      "",
+      "定位像是规划辅助，不是完整断层平扫。",
+      "既往对比残留等需要解释，但不定义主动增强。"
+    ],
+    "memory": "平扫是本底扫描，与注药时相区分。",
+    "high": true,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-15",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "ct",
+    "focus": "CT 平扫、增强、定位与部位检查",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "低剂量胸部 CT",
+    "stem": "低剂量胸部 CT 中为什么不能机械使用最低可设 mAs？",
+    "options": [
+      "低剂量没有任何诊断质量要求",
+      "仍需达到临床任务所需的图像质量",
+      "只需把窗调亮",
+      "剂量越低所有细节自然越好"
+    ],
+    "answer": 1,
+    "explanation": "例如小结节检出与患者体型、筛查协议及重建共同相关。",
+    "distractors": [
+      "噪声过大可能漏病灶。",
+      "",
+      "不能补足采集信号。",
+      "剂量与噪声通常有取舍。"
+    ],
+    "memory": "低剂量不是最低设置，而是诊断任务下优化。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-16",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "ct",
+    "focus": "CT 平扫、增强、定位与部位检查",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "脑 CT 覆盖",
+    "stem": "急诊头颅 CT 评估创伤或出血，常规覆盖应包含哪些范围？",
+    "options": [
+      "颅底至颅顶的完整颅内结构",
+      "只扫眼眶上缘的单层",
+      "只做矢状定位像",
+      "只扫一侧半球"
+    ],
+    "answer": 0,
+    "explanation": "同时按申请保留所需骨窗、软组织窗和相关重建，避免漏查后颅窝与顶部。",
+    "distractors": [
+      "",
+      "覆盖不足。",
+      "无法替代轴位断层。",
+      "常规急诊不完整。"
+    ],
+    "memory": "头颅要含颅底和颅顶，不能只看定位像。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-17",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "ct",
+    "focus": "CT 平扫、增强、定位与部位检查",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "肺 CT 屏气准备",
+    "stem": "成人胸部 CT 一般为什么采集前需练习呼吸指令？",
+    "options": [
+      "让肺组织不再与空气混合",
+      "减少运动并使肺容积更一致",
+      "消除照射剂量",
+      "代替患者转运监测"
+    ],
+    "answer": 1,
+    "explanation": "不同任务可选吸气与呼气方案，患者耐受差需个体化。",
+    "distractors": [
+      "屏气仅固定呼吸阶段。",
+      "",
+      "并不取消曝光。",
+      "屏气训练不能完成转运风险监测。"
+    ],
+    "memory": "屏气方案由任务决定，提前练口令。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-18",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "ct",
+    "focus": "CT 平扫、增强、定位与部位检查",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "鼻窦 CT 重建",
+    "stem": "评估鼻窦引流通道与其骨壁，通常组合哪些成像操作？",
+    "options": [
+      "只用厚层软组织图",
+      "把窗调至只看空气且忽视骨壁",
+      "只需要定位像",
+      "薄层数据配合骨算法与冠状等多平面重建"
+    ],
+    "answer": 3,
+    "explanation": "复杂骨性通道的方向多样，单平面容易重叠或漏显。",
+    "distractors": [
+      "小骨结构可能受部分容积。",
+      "目标包括骨性边界。",
+      "缺少断层解剖。",
+      ""
+    ],
+    "memory": "鼻窦骨性通道：薄层、骨重建、多平面。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-19",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "ct",
+    "focus": "CT 平扫、增强、定位与部位检查",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "创伤脊柱 CT",
+    "stem": "评估椎体骨折后缘及椎管受累时，除轴位还常需何种重组？",
+    "options": [
+      "只把轴位投影成 MIP",
+      "只看患者登记照片",
+      "仅显示软组织三维透明模型",
+      "矢状和冠状 MPR"
+    ],
+    "answer": 3,
+    "explanation": "显示椎体排列、骨折线和后壁移位，联合轴位精确分析。",
+    "distractors": [
+      "高密度叠加可遮关键结构。",
+      "无诊断像。",
+      "不能代替源图。",
+      ""
+    ],
+    "memory": "脊柱 CT 用薄层多平面复核。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-20",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "ct",
+    "focus": "CT 平扫、增强、定位与部位检查",
+    "chapter": 2,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "CT 增强两次呼吸",
+    "stem": "腹部多期 CT 检查中让患者尽量采用一致屏气水平的意义是什么？",
+    "options": [
+      "使对比剂药代完全固定",
+      "令曝光期间彻底不需要观察",
+      "只影响图像文件名",
+      "改善跨期病灶定位和相同部位比较"
+    ],
+    "answer": 3,
+    "explanation": "不同呼吸位置可造成器官移动与层面错配。",
+    "distractors": [
+      "屏气不能保证药代相同。",
+      "仍需监护。",
+      "改变了解剖位置。",
+      ""
+    ],
+    "memory": "多期比较先对齐部位，再看强化差。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-21",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 检查准备与安全",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "主磁场持续",
+    "stem": "MRI 刚结束一套序列，普通铁磁输液架是否可以进入扫描间？",
+    "options": [
+      "停止序列即安全",
+      "确认输液架干燥即可",
+      "仅从机房墙边通过就一定安全",
+      "仍须按 MR 安全管理，普通铁磁架不能贸然进入"
+    ],
+    "answer": 3,
+    "explanation": "许多磁体的 B0 持续存在，停止扫描不等于失去吸引风险。",
+    "distractors": [
+      "主场通常不随序列暂停消失。",
+      "导电和铁磁性不是干湿判断。",
+      "安全取决于区域和器材条件。",
+      ""
+    ],
+    "memory": "停序列不是停主场。",
+    "high": true,
+    "ref": "safety",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-22",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 检查准备与安全",
+    "chapter": 1,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "听力防护核对",
+    "stem": "患者戴上耳塞后，开始 MRI 前应核查什么？",
+    "options": [
+      "只看耳塞包装颜色",
+      "所有序列因戴耳塞完全无声",
+      "是否正确佩戴、适合本次噪声要求并能沟通",
+      "闭塞患者呼叫途径以保安静"
+    ],
+    "answer": 2,
+    "explanation": "梯度噪声可很强，应依流程检查听力防护和呼叫装置。",
+    "distractors": [
+      "不能判断适配。",
+      "保护可降低暴露，不保证无噪声。",
+      "",
+      "妨碍安全监测。"
+    ],
+    "memory": "耳防护与紧急呼叫一并确认。",
+    "high": false,
+    "ref": "safety",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-23",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 检查准备与安全",
+    "chapter": 1,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "植入物待确认",
+    "stem": "患者说体内有旧金属装置但无法说明型号，采取什么做法最安全？",
+    "options": [
+      "自述没事即可通过",
+      "先低场试扫感受是否灼热",
+      "所有体内金属都绝对禁查",
+      "暂停并按制度核实植入物、条件和替代方案"
+    ],
+    "answer": 3,
+    "explanation": "不能仅凭材质推测，MR Conditional 要满足规定参数和条件。",
+    "distractors": [
+      "不能证实安全条件。",
+      "未经评估风险不可接受。",
+      "植入状态与条件有关。",
+      ""
+    ],
+    "memory": "型号或 MR 条件不明，先暂停、查证。",
+    "high": false,
+    "ref": "safety",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-24",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 检查准备与安全",
+    "chapter": 1,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "导电回路风险",
+    "stem": "MRI 摆位时为何用绝缘垫防止患者裸露手腿紧贴？",
+    "options": [
+      "为增加 X 线吸收",
+      "为加快 B0 建立",
+      "只有手接触床才会发热",
+      "减少皮肤闭合回路或接触造成射频灼伤"
+    ],
+    "answer": 3,
+    "explanation": "绝缘、适当间距及导线布局共同降低风险。",
+    "distractors": [
+      "MRI 不用该剂量机制。",
+      "摆位不控制磁体通电。",
+      "接触风险情境更广。",
+      ""
+    ],
+    "memory": "避免皮肤贴皮肤、线缆环绕和贴孔壁。",
+    "high": false,
+    "ref": "safety",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-25",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 应用技术和部位检查",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "水成像初识",
+    "stem": "MRCP 的常规图像希望胆汁和胰液显亮，主要依赖什么？",
+    "options": [
+      "必须使管腔充满钡剂",
+      "用骨窗显示胆总管",
+      "重 T2 加权突出长 T2 的液体",
+      "只靠高管电流"
+    ],
+    "answer": 2,
+    "explanation": "背景软组织信号较多衰减，管腔内较静止液体对比突出。",
+    "distractors": [
+      "常规 MRCP 不靠钡。",
+      "骨窗属于 CT 展示概念。",
+      "",
+      "MRI 无 X 线球管参数。"
+    ],
+    "memory": "MRCP 用重 T2 看管腔液体。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-26",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 应用技术和部位检查",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "FatSat 失效识别",
+    "stem": "压脂 MRI 同幅图像不同区域脂肪明暗不一，首先应核对什么？",
+    "options": [
+      "直接将所有未压脂区域诊断为病灶",
+      "是否为抑脂不均和场均匀性问题",
+      "只改打印比例",
+      "全幅亮脂肪越多越健康"
+    ],
+    "answer": 1,
+    "explanation": "频选压脂依赖局部共振频率，需结合非压脂及其他序列分清。",
+    "distractors": [
+      "不均一可能为技术问题。",
+      "",
+      "不纠正 B0 或射频失配。",
+      "图像信号不等同健康程度。"
+    ],
+    "memory": "先辨压脂失效，再判断实际异常。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-27",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 应用技术和部位检查",
+    "chapter": 1,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "无增强 MRA",
+    "stem": "患者问未注钆是否可能完成某些血管 MRI，正确答复是什么？",
+    "options": [
+      "可以，如 TOF 可利用流入增强",
+      "所有 MRA 必须注药",
+      "不注药可以显示所有血管不受速度影响",
+      "不注药 MRA 使用 X 射线"
+    ],
+    "answer": 0,
+    "explanation": "具体方法适应证各异，慢流与面内流动可受限。",
+    "distractors": [
+      "",
+      "TOF 等可不注药。",
+      "流动影响很重要。",
+      "MRI 不使用电离辐射。"
+    ],
+    "memory": "血流本身可造对比，仍看方法局限。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-28",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "urgent",
+    "focus": "危急值、创伤、卒中和胸痛",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "影像危急值接收",
+    "stem": "已按值班流程确认重要影像危急值，最快可靠的环节是什么？",
+    "options": [
+      "只在系统里生成报告而不通知",
+      "直接通知规定接收者并核实接收、记录时间",
+      "等常规门诊再告知",
+      "私自公开此结果"
+    ],
+    "answer": 1,
+    "explanation": "不能只把结果放进待阅系统，联系失败要走升级流程。",
+    "distractors": [
+      "可能未被及时看到。",
+      "",
+      "延误紧急处置。",
+      "违反隐私与流程。"
+    ],
+    "memory": "危急值要有人确认接收并可追踪。",
+    "high": true,
+    "ref": "stroke",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-29",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "urgent",
+    "focus": "危急值、创伤、卒中和胸痛",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "卒中影像优先问题",
+    "stem": "突发偏瘫疑卒中，非增强头颅 CT 的急诊任务之一是什么？",
+    "options": [
+      "保证看见所有极早缺血病灶",
+      "仅为了筛查眼部病变",
+      "快速识别颅内出血并提供后续决策信息",
+      "必须等发病一天后才做"
+    ],
+    "answer": 2,
+    "explanation": "早期缺血平扫可能阴性，仍须依卒中流程完成适用检查。",
+    "distractors": [
+      "不具备这种敏感性。",
+      "非此急诊任务。",
+      "",
+      "会延误。"
+    ],
+    "memory": "卒中平扫先问有无出血，早期阴性不排缺血。",
+    "high": false,
+    "ref": "stroke",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-104-4-30",
+    "junior": "104",
+    "subject": "专业实践能力",
+    "unit": "urgent",
+    "focus": "危急值、创伤、卒中和胸痛",
+    "chapter": 5,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "疑急症转运协同",
+    "stem": "胸痛患者在转往 CT 时出现不稳，应先怎样？",
+    "options": [
+      "按原时间先推去做检查",
+      "要求患者单独等待",
+      "启动医疗评估和必要抢救，并协调是否可安全转运",
+      "只补全登记表"
+    ],
+    "answer": 2,
+    "explanation": "检查不能取代生命支持，由急诊团队或相关责任人评估。",
+    "distractors": [
+      "可能不安全。",
+      "可能失去急救时机。",
+      "",
+      "行政不应优先于救治。"
+    ],
+    "memory": "不稳患者先保安全、监护和救治。",
+    "high": false,
+    "ref": "stroke",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 104 · 大纲定向练习"
+    }
+  }
+]

@@ -1,0 +1,5952 @@
+[
+  {
+    "id": "junior-206-1-01",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "细胞和组织",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "核仁",
+    "stem": "细胞核中常见的核仁主要参与哪项过程？",
+    "options": [
+      "合成膜脂",
+      "酸性水解",
+      "合成与加工 rRNA 并组装核糖体亚基",
+      "产生纺锤丝全部微管"
+    ],
+    "answer": 2,
+    "explanation": "核仁是核糖体生成中心，成熟亚基之后输出至细胞质。",
+    "distractors": [
+      "主要由内质网等承担。",
+      "主要为溶酶体功能。",
+      "",
+      "不属于核仁的主要作用。"
+    ],
+    "memory": "核仁负责核糖体亚基的形成。",
+    "high": false,
+    "ref": "junior-cells",
+    "source": {
+      "label": "公开练习题",
+      "title": "OpenStax · Anatomy and Physiology 2e 中文改写",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-review-questions",
+      "note": "第 3 章复习题：核仁内结构 · CC BY-NC-SA 4.0（中文改写）"
+    }
+  },
+  {
+    "id": "junior-206-1-02",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "骨骼、呼吸与消化",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "软骨修复",
+    "stem": "为何关节软骨损伤后修复常较慢？",
+    "options": [
+      "软骨缺乏直接血管供应",
+      "软骨血管特别丰富",
+      "软骨完全没有活细胞",
+      "软骨只由钙盐构成"
+    ],
+    "answer": 0,
+    "explanation": "营养主要靠弥散，细胞与修复成分抵达受限。",
+    "distractors": [
+      "",
+      "关节软骨通常无直接血供。",
+      "仍可见软骨细胞。",
+      "主要为细胞和含胶原、蛋白聚糖的基质。"
+    ],
+    "memory": "关节软骨无血管，修复能力受限。",
+    "high": false,
+    "ref": "junior-bones",
+    "source": {
+      "label": "公开练习题",
+      "title": "OpenStax · Anatomy and Physiology 2e 中文改写",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-review-questions",
+      "note": "第 6 章复习题：软骨修复 · CC BY-NC-SA 4.0（中文改写）"
+    }
+  },
+  {
+    "id": "junior-206-1-03",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "细胞和组织",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "韧带组织",
+    "stem": "连接骨与骨的韧带需要抵抗牵拉，通常主要由什么构成？",
+    "options": [
+      "疏松结缔组织",
+      "致密规则结缔组织",
+      "脂肪组织",
+      "单层立方上皮"
+    ],
+    "answer": 1,
+    "explanation": "胶原纤维近于平行排列，使其适应主要方向牵张。",
+    "distractors": [
+      "纤维排列相对松散，机械作用不同。",
+      "",
+      "以脂滴储存等为主。",
+      "为表面和腺体衬里组织。"
+    ],
+    "memory": "韧带连接骨，胶原多且排列有方向。",
+    "high": false,
+    "ref": "junior-tissue",
+    "source": {
+      "label": "公开练习题",
+      "title": "OpenStax · Anatomy and Physiology 2e 中文改写",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-review-questions",
+      "note": "第 4 章复习题：韧带组织 · CC BY-NC-SA 4.0（中文改写）"
+    }
+  },
+  {
+    "id": "junior-206-1-04",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "骨骼、呼吸与消化",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "肱骨标志",
+    "stem": "与尺骨滑车切迹构成肱尺关节的是肱骨哪个结构？",
+    "options": [
+      "肱骨小头",
+      "肱骨大结节",
+      "肱骨滑车",
+      "肱骨头"
+    ],
+    "answer": 2,
+    "explanation": "远端内侧的肱骨滑车与尺骨滑车切迹相合，参与屈伸。",
+    "distractors": [
+      "与桡骨头近侧关节面相接。",
+      "位于肩部近端。",
+      "",
+      "进入肩胛盂，不参与肘关节。"
+    ],
+    "memory": "肱骨滑车对尺骨，肱骨小头对桡骨。",
+    "high": true,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-05",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "骨骼、呼吸与消化",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "股骨颈与髋臼",
+    "stem": "髋关节为球窝关节，其球形关节面来自何处？",
+    "options": [
+      "股骨大转子",
+      "股骨头",
+      "髂前上棘",
+      "股骨内侧髁"
+    ],
+    "answer": 1,
+    "explanation": "股骨头与髋臼相接，多方向活动，股骨颈连接头和骨干。",
+    "distractors": [
+      "主要为肌肉附着。",
+      "",
+      "为骨盆定位和附着标志。",
+      "参与膝关节而非髋关节。"
+    ],
+    "memory": "股骨头进髋臼，大转子是肌腱附着标志。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-06",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "骨骼、呼吸与消化",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "蝶骨解剖",
+    "stem": "两侧视神经管主要位于哪块颅底骨？",
+    "options": [
+      "颞骨",
+      "枕骨",
+      "蝶骨",
+      "下颌骨"
+    ],
+    "answer": 2,
+    "explanation": "视神经管位于蝶骨小翼与体交界附近，连通颅腔与眶尖。",
+    "distractors": [
+      "含内听道等结构。",
+      "枕骨大孔和枕髁为主要标志。",
+      "",
+      "没有视神经管。"
+    ],
+    "memory": "视神经管找蝶骨，内听道找颞骨。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-07",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "骨骼、呼吸与消化",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "颞下颌关节",
+    "stem": "颞下颌关节下关节腔在张口早期主要允许什么？",
+    "options": [
+      "下颌头相对关节盘转动",
+      "牙齿松动产生平移",
+      "仅颞骨整体移动",
+      "两耳廓相对转动"
+    ],
+    "answer": 0,
+    "explanation": "早期开口以髁突在下腔旋转为主，后续平移在上关节腔更明显。",
+    "distractors": [
+      "",
+      "并非正常关节活动机制。",
+      "颞骨不随下颌完成这种移动。",
+      "不参与颞下颌关节运动。"
+    ],
+    "memory": "下腔主转动、上腔主滑动。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-08",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "骨骼、呼吸与消化",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "脊柱椎弓根",
+    "stem": "椎弓根的基本连接关系是什么？",
+    "options": [
+      "仅连接两个相邻椎体",
+      "连接前后纵韧带",
+      "只在骶骨存在",
+      "连接椎体与椎弓后部"
+    ],
+    "answer": 3,
+    "explanation": "自椎体向后连入椎弓，邻近上下切迹构成椎间孔边界。",
+    "distractors": [
+      "椎间盘等连接相邻椎体。",
+      "不是椎弓根功能。",
+      "典型椎骨普遍有该结构。",
+      ""
+    ],
+    "memory": "椎弓根在椎体与后方椎弓之间。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-09",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "骨骼、呼吸与消化",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "腹腔肠系膜血供",
+    "stem": "十二指肠远端、空回肠与右半结肠的主要共同动脉来源是哪支？",
+    "options": [
+      "腹腔干",
+      "肠系膜下动脉",
+      "髂外动脉",
+      "肠系膜上动脉"
+    ],
+    "answer": 3,
+    "explanation": "其供应中肠区域，含小肠分支、回结肠及结肠分支等。",
+    "distractors": [
+      "主要供应前肠脏器。",
+      "主要供应后肠相应区域。",
+      "主要向下肢延续。",
+      ""
+    ],
+    "memory": "前肠腹腔干，中肠肠系膜上，后肠肠系膜下。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-10",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "骨骼、呼吸与消化",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "肝动脉与门静脉",
+    "stem": "送入肝脏的营养物质丰富、来自胃肠道的静脉血主要经哪里？",
+    "options": [
+      "门静脉",
+      "肝静脉",
+      "胆总管",
+      "肝固有动脉"
+    ],
+    "answer": 0,
+    "explanation": "胃肠等器官静脉血先入肝门静脉和肝窦，再经肝静脉回流。",
+    "distractors": [
+      "",
+      "负责流出入下腔静脉。",
+      "输送胆汁而不是血液。",
+      "向肝供应动脉血，不收集胃肠静脉血。"
+    ],
+    "memory": "门静脉入肝，肝静脉出肝。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-11",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "循环、神经、泌尿与内分泌",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "冠状动脉起源",
+    "stem": "左右冠状动脉通常起源于哪里？",
+    "options": [
+      "升主动脉根部左右主动脉窦",
+      "肺动脉干分叉",
+      "上腔静脉",
+      "左心房后壁"
+    ],
+    "answer": 0,
+    "explanation": "冠脉开口在主动脉瓣邻近窦部，负责心肌动脉供血。",
+    "distractors": [
+      "",
+      "正常冠脉不由此起源。",
+      "属体静脉回流。",
+      "肺静脉汇入该区域。"
+    ],
+    "memory": "冠状动脉从主动脉窦起。",
+    "high": true,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-12",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "循环、神经、泌尿与内分泌",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "门体沟通",
+    "stem": "门静脉压力升高时，典型食管下段曲张涉及哪类通路？",
+    "options": [
+      "门静脉与体静脉侧支交通",
+      "腹主动脉与肺动脉直接交通",
+      "肝静脉血正常全部反流入胃",
+      "胃内动脉成为唯一出口"
+    ],
+    "answer": 0,
+    "explanation": "胃左静脉系统可与食管至奇静脉系统的支路相交通。",
+    "distractors": [
+      "",
+      "与本题病理性静脉交通不同。",
+      "并非侧支的定义。",
+      "曲张涉及静脉。"
+    ],
+    "memory": "食管下段可形成门体静脉侧支。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-13",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "循环、神经、泌尿与内分泌",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "甲状腺激素来源",
+    "stem": "合成并储存甲状腺激素前体的基本结构是什么？",
+    "options": [
+      "甲状旁腺主细胞",
+      "肾上腺髓质",
+      "甲状腺旁滤泡细胞",
+      "甲状腺滤泡"
+    ],
+    "answer": 3,
+    "explanation": "滤泡细胞合成甲状腺球蛋白，胶质中进行碘化及前体储存。",
+    "distractors": [
+      "分泌 PTH。",
+      "分泌儿茶酚胺。",
+      "主要分泌降钙素。",
+      ""
+    ],
+    "memory": "滤泡细胞管甲状腺激素，旁滤泡管降钙素。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-14",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "循环、神经、泌尿与内分泌",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "肾上腺表层激素",
+    "stem": "肾上腺皮质最外部球状带主要分泌哪一种？",
+    "options": [
+      "醛固酮",
+      "肾上腺素",
+      "胰高血糖素",
+      "甲状腺素"
+    ],
+    "answer": 0,
+    "explanation": "球状带合成盐皮质激素，受肾素–血管紧张素系统及血钾调节。",
+    "distractors": [
+      "",
+      "主要来自髓质。",
+      "主要由胰岛 α 细胞分泌。",
+      "来自甲状腺滤泡细胞。"
+    ],
+    "memory": "肾上腺皮质外到内常记盐、糖、性。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-15",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "循环、神经、泌尿与内分泌",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "血脑屏障基础",
+    "stem": "血脑屏障限制许多物质从血管旁通行，最直接的结构基础是什么？",
+    "options": [
+      "脑毛细血管内皮细胞间紧密连接",
+      "神经元髓鞘直接封闭全部血管",
+      "红细胞核彼此紧贴",
+      "脑脊液使脑血管无壁"
+    ],
+    "answer": 0,
+    "explanation": "内皮连接限制旁细胞通透，周细胞和星形胶质足突参与维持。",
+    "distractors": [
+      "",
+      "髓鞘包轴突，并非血管壁。",
+      "成熟红细胞无核。",
+      "毛细血管有内皮结构。"
+    ],
+    "memory": "血脑屏障的封口是内皮紧密连接。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-16",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "神经与血液生理",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "中枢髓鞘",
+    "stem": "中枢神经系统内为传导束轴突形成髓鞘的是哪类细胞？",
+    "options": [
+      "施万细胞",
+      "小胶质细胞",
+      "少突胶质细胞",
+      "室管膜细胞"
+    ],
+    "answer": 2,
+    "explanation": "一个少突胶质细胞可为多个轴突段形成髓鞘，促进跳跃式传导。",
+    "distractors": [
+      "形成周围神经髓鞘。",
+      "主要参与中枢免疫。",
+      "",
+      "衬脑室和脊髓中央管等。"
+    ],
+    "memory": "中枢少突、周围施万。",
+    "high": true,
+    "ref": "junior-nerve",
+    "source": {
+      "label": "公开练习题",
+      "title": "OpenStax · Anatomy and Physiology 2e 中文改写",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-review-questions",
+      "note": "第 12 章复习题：中枢髓鞘 · CC BY-NC-SA 4.0（中文改写）"
+    }
+  },
+  {
+    "id": "junior-206-1-17",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "神经与血液生理",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "促红细胞生成素",
+    "stem": "成人慢性低氧时，主要增加何处产生的促红细胞生成素？",
+    "options": [
+      "肺泡上皮",
+      "胆囊壁",
+      "脊髓前角细胞",
+      "肾脏"
+    ],
+    "answer": 3,
+    "explanation": "肾间质产生 EPO，促进骨髓红系增殖分化，维持氧输送能力。",
+    "distractors": [
+      "负责气体交换或表面活性物质。",
+      "其作用与胆汁储存有关。",
+      "为运动神经元。",
+      ""
+    ],
+    "memory": "肾感知缺氧、骨髓响应 EPO。",
+    "high": false,
+    "ref": "junior-blood",
+    "source": {
+      "label": "公开练习题",
+      "title": "OpenStax · Anatomy and Physiology 2e 中文改写",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-review-questions",
+      "note": "第 18 章复习题：促红细胞生成素 · CC BY-NC-SA 4.0（中文改写）"
+    }
+  },
+  {
+    "id": "junior-206-1-18",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "生理与基础病理补充",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "静脉瓣作用",
+    "stem": "下肢静脉瓣关闭时主要限制哪种情况？",
+    "options": [
+      "血液逆向流动",
+      "心室主动射血",
+      "肺泡换气",
+      "完全阻断向心回流"
+    ],
+    "answer": 0,
+    "explanation": "瓣膜结合肌肉泵有助体位改变时静脉血单向回流。",
+    "distractors": [
+      "",
+      "静脉瓣不是心脏瓣膜。",
+      "与血流瓣膜机制不同。",
+      "正常瓣膜配合压力开放，允许向心流。"
+    ],
+    "memory": "静脉瓣防回流，不是心脏动力来源。",
+    "high": false,
+    "ref": "pathology",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-19",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "生理与基础病理补充",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "肺泡换气梯度",
+    "stem": "肺泡氧进入肺毛细血管，最直接驱动力是什么？",
+    "options": [
+      "血红蛋白重量差",
+      "肺动脉血压必高于肺泡压",
+      "盐浓度差",
+      "肺泡与血液间氧分压差"
+    ],
+    "answer": 3,
+    "explanation": "氧从较高分压侧向较低侧弥散，交换受面积和膜厚影响。",
+    "distractors": [
+      "结合变化影响携氧，但扩散的直接驱动力为分压梯度。",
+      "血压并非氧跨膜扩散的直接驱动力。",
+      "主要关联水分等跨膜转运。",
+      ""
+    ],
+    "memory": "气体弥散看分压差。",
+    "high": false,
+    "ref": "pathology",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-20",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "生理与基础病理补充",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "脂肪栓塞线索",
+    "stem": "长骨骨折后释放进血流的脂滴，其主要潜在来源是哪里？",
+    "options": [
+      "胸腔正常空气",
+      "破裂骨髓血管邻近的骨髓脂肪",
+      "红细胞核",
+      "光电效应"
+    ],
+    "answer": 1,
+    "explanation": "骨折可使脂滴进入静脉，有些患者出现临床脂肪栓塞综合征。",
+    "distractors": [
+      "空气栓塞机制不同。",
+      "",
+      "成熟红细胞无核，更非脂滴来源。",
+      "是 X 射线相互作用，不形成骨髓栓子。"
+    ],
+    "memory": "长骨损伤可伴骨髓脂肪入血，临床需综合评估。",
+    "high": false,
+    "ref": "pathology",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-21",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "anatomy",
+    "focus": "生理与基础病理补充",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "出血与充血",
+    "stem": "组织被动淤血的最直接原因是什么？",
+    "options": [
+      "动脉主动扩张为唯一机制",
+      "红细胞在所有部位增生",
+      "静脉回流受阻",
+      "组织间液流出速度增加"
+    ],
+    "answer": 2,
+    "explanation": "流出减少导致局部静脉血增多，严重可伴缺氧、渗液或出血。",
+    "distractors": [
+      "更接近主动性充血。",
+      "不是淤血定义。",
+      "",
+      "不能解释静脉血聚积。"
+    ],
+    "memory": "主动充血重入流，被动淤血重流出。",
+    "high": false,
+    "ref": "pathology",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-22",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "physics",
+    "focus": "原子、光学与电磁基础",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "原子序数",
+    "stem": "同一种元素在放射物理中以哪个数值确定其元素种类？",
+    "options": [
+      "核内质子数",
+      "中子数",
+      "外层电子能级数",
+      "原子质量数"
+    ],
+    "answer": 0,
+    "explanation": "原子序数等于质子数，同位素有相同质子数而中子数不同。",
+    "distractors": [
+      "",
+      "同位素可不同。",
+      "不能唯一决定元素的核电荷。",
+      "同位素质量数可不同。"
+    ],
+    "memory": "元素认 Z，质量数 A＝质子加中子。",
+    "high": true,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-23",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "physics",
+    "focus": "原子、光学与电磁基础",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "电磁波频率与波长",
+    "stem": "同在真空中，两束电磁波相比，频率较高者有什么波长特征？",
+    "options": [
+      "波长更长",
+      "波长更短",
+      "速度无条件更低",
+      "频率与波长同比增加"
+    ],
+    "answer": 1,
+    "explanation": "同媒介真空速度恒定，c＝频率×波长，因此两者反比。",
+    "distractors": [
+      "与公式相反。",
+      "",
+      "同在真空传播速度相同。",
+      "两者乘积固定。"
+    ],
+    "memory": "同在真空，频率高则波长短。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-24",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "physics",
+    "focus": "原子、光学与电磁基础",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "光子能量",
+    "stem": "诊断束中某个 X 线光子的能量上限主要由什么限制？",
+    "options": [
+      "峰值管电压",
+      "管电流设定",
+      "显示矩阵",
+      "胶片尺寸"
+    ],
+    "answer": 0,
+    "explanation": "电子跨过管电位差获得动能，单一制动光子能量不能超过该电子动能。",
+    "distractors": [
+      "",
+      "主要改变电子数和光子量。",
+      "不会改变已发射光子。",
+      "不影响电子加速上限。"
+    ],
+    "memory": "kVp 决定制动谱高能端。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-25",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "physics",
+    "focus": "原子、光学与电磁基础",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "几何光学反比",
+    "stem": "忽略空气衰减和散射，点源到探测位置距离由 1 m 变为 2 m，强度约为何值？",
+    "options": [
+      "原来的一半",
+      "原来两倍",
+      "原来的四分之一",
+      "原来四倍"
+    ],
+    "answer": 2,
+    "explanation": "同一束源功率分布到随距离平方增大的面积，强度比为 (1/2)²。",
+    "distractors": [
+      "把平方反比误作一次反比。",
+      "距离增加时照度下降。",
+      "",
+      "方向颠倒。"
+    ],
+    "memory": "点源强度∝1/r²，题设不计额外衰减。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-26",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "physics",
+    "focus": "原子、光学与电磁基础",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "电流与管电量",
+    "stem": "200 mA 持续 0.05 s，管电量是多少？",
+    "options": [
+      "1 mAs",
+      "4 mAs",
+      "4000 mAs",
+      "10 mAs"
+    ],
+    "answer": 3,
+    "explanation": "mAs 是电流与时间乘积，200×0.05＝10。",
+    "distractors": [
+      "计算少了一个十倍。",
+      "错用了除法或量纲。",
+      "该数值由 200/0.05 得出，操作符不对。",
+      ""
+    ],
+    "memory": "曝光 mAs＝mA×s。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-27",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "physics",
+    "focus": "原子、光学与电磁基础",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "密度与衰减",
+    "stem": "在同能量、同成分与同厚度条件下，材料密度升高为何可增加线性衰减？",
+    "options": [
+      "光子的静止质量随密度增加",
+      "单位路径遇到更多相互作用中心",
+      "材料自动发出同样方向主束",
+      "照射野被自动裁剪"
+    ],
+    "answer": 1,
+    "explanation": "线性衰减系数与密度相关；质量衰减系数在同成分同能量下不因密度同幅改变。",
+    "distractors": [
+      "光子没有静止质量。",
+      "",
+      "普通吸收体不补回被衰减的主束。",
+      "属于几何限制，不是密度机制。"
+    ],
+    "memory": "线性衰减看单位路径，质量衰减按质量归一。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-28",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "radiation",
+    "focus": "X 线作用、发生与剂量",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "当量剂量与吸收剂量",
+    "stem": "同一器官吸收剂量换算当量剂量时，额外考虑什么？",
+    "options": [
+      "只乘组织权重",
+      "只乘检查次数",
+      "只改变画面倍率",
+      "辐射权重因子"
+    ],
+    "answer": 3,
+    "explanation": "辐射类型和能量类别可赋不同生物效应权重；组织权重在进一步求有效剂量时使用。",
+    "distractors": [
+      "这是有效剂量层面的因素。",
+      "次数不能代替辐射类型权重。",
+      "显示方式与防护量无关。",
+      ""
+    ],
+    "memory": "吸收→辐射权重→当量→组织权重→有效。",
+    "high": true,
+    "ref": "junior-iaea",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-29",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "radiation",
+    "focus": "X 线作用、发生与剂量",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "组织反应",
+    "stem": "高局部皮肤剂量后出现的红斑在防护上通常属于哪类？",
+    "options": [
+      "仅随机性效应",
+      "组织反应",
+      "点源照射量单位",
+      "完全不与剂量有关"
+    ],
+    "answer": 1,
+    "explanation": "反映组织细胞损伤，通常有实践阈值，阈上严重程度可随剂量增加。",
+    "distractors": [
+      "与以发生概率分析的癌症不同。",
+      "",
+      "是效应，不是测量单位。",
+      "局部剂量和分布有影响。"
+    ],
+    "memory": "皮肤红斑属组织反应，防护看局部峰值剂量。",
+    "high": false,
+    "ref": "junior-iaea",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-30",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "radiation",
+    "focus": "X 线作用、发生与剂量",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "诊断参考水平",
+    "stem": "某协议的典型剂量经常超过诊断参考水平，适当行动是什么？",
+    "options": [
+      "复核协议和患者群数据并优化",
+      "立刻拒绝所有必要检查",
+      "证明每个病例均受损",
+      "只修改显示单位"
+    ],
+    "answer": 0,
+    "explanation": "参考水平是群体或规范体型的优化工具，不是单一患者的硬性剂量限值。",
+    "distractors": [
+      "",
+      "应结合正当性、体型和临床任务。",
+      "参考水平不能证明具体个体伤害。",
+      "不能解决实际剂量偏高。"
+    ],
+    "memory": "DRL 用来找异常协议并优化。",
+    "high": false,
+    "ref": "junior-iaea",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-31",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "radiation",
+    "focus": "X 线作用、发生与剂量",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "库仑照射量",
+    "stem": "传统照射量这一物理量基于什么？",
+    "options": [
+      "X 或 γ 射线在空气形成的电荷量与空气质量之比",
+      "单位时间的放射性核衰变",
+      "器官吸收热量单位的一个别名",
+      "屏幕像素亮度"
+    ],
+    "answer": 0,
+    "explanation": "其 SI 单位 C/kg，与组织吸收剂量的 J/kg 区别。",
+    "distractors": [
+      "",
+      "为活度。",
+      "吸收剂量另用 Gy。",
+      "属于数字显示。"
+    ],
+    "memory": "照射量是空气电离量，非直接组织吸能。",
+    "high": false,
+    "ref": "junior-iaea",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-32",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "radiation",
+    "focus": "X 线作用、发生与剂量",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "钨特征辐射门槛",
+    "stem": "增强钨靶 K 线出现概率的必要前提之一是什么？",
+    "options": [
+      "仅增曝光时间而入射电子能量不足",
+      "入射电子可将 K 层电子电离",
+      "靶中不含有原子",
+      "调高显示窗位"
+    ],
+    "answer": 1,
+    "explanation": "先形成内层空位，更外层电子落入空位，释放相应能级差。",
+    "distractors": [
+      "增加电子数量不跨越能量阈值。",
+      "",
+      "特征辐射来自原子能级。",
+      "采集后的显示不改变原子过程。"
+    ],
+    "memory": "先超过内壳电离门槛，才有对应特征线。",
+    "high": false,
+    "ref": "junior-iaea",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-33",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "radiation",
+    "focus": "X 线作用、发生与剂量",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "光电作用产物",
+    "stem": "发生光电吸收后，原子内层空位被外层电子填补，可能产生什么？",
+    "options": [
+      "特征 X 线或俄歇电子",
+      "一定生成一个相同能量的散射主光子",
+      "光子与同一电子无能量转移",
+      "靶原子发生必然裂变"
+    ],
+    "answer": 0,
+    "explanation": "能级跃迁释放能量，可作光子发射或传给另一电子。",
+    "distractors": [
+      "",
+      "光电作用中入射光子被吸收。",
+      "吸收伴随光电子产生。",
+      "诊断能区非这种机制。"
+    ],
+    "memory": "光电吸收先打出光电子，空位弛豫可出特征线或俄歇电子。",
+    "high": false,
+    "ref": "junior-iaea",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-34",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "radiation",
+    "focus": "X 线作用、发生与剂量",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "职业个人监测",
+    "stem": "在科室规定的佩戴位置正确使用个人剂量计，主要记录什么？",
+    "options": [
+      "实时替代全部防护用品",
+      "相关周期的个人职业外照射剂量信息",
+      "患者器官剂量",
+      "设备的精确管电流波形"
+    ],
+    "answer": 1,
+    "explanation": "剂量计用于监测与异常复核，不替代屏蔽、距离、培训。",
+    "distractors": [
+      "它不阻挡法定需要防护的射线。",
+      "",
+      "佩戴者剂量与患者器官剂量不同。",
+      "不是设备计量探头。"
+    ],
+    "memory": "剂量计是监测工具，不是屏蔽工具。",
+    "high": false,
+    "ref": "junior-iaea",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-35",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "digital",
+    "focus": "采样、量化、动态范围",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "采样与量化",
+    "stem": "数字化 X 线影像中，给每个像素映射到有限灰阶属于什么过程？",
+    "options": [
+      "空间采样",
+      "扩大曝光野",
+      "滤线栅消散射",
+      "量化"
+    ],
+    "answer": 3,
+    "explanation": "采样确定空间位置；量化把连续强度归入有限的数值等级。",
+    "distractors": [
+      "决定测量位置密度。",
+      "影响几何范围，不是强度数字化。",
+      "发生于采集物理层。",
+      ""
+    ],
+    "memory": "采样定点，量化赋值。",
+    "high": true,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-36",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "digital",
+    "focus": "采样、量化、动态范围",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "像素大小与采样",
+    "stem": "同样 FOV 下把图像矩阵由 512×512 改为 1024×1024，名义像素边长如何？",
+    "options": [
+      "增倍",
+      "不变",
+      "减半",
+      "等于层厚减半"
+    ],
+    "answer": 2,
+    "explanation": "名义边长为 FOV 除以该方向矩阵数，真实分辨率还受焦点、探测器与噪声等影响。",
+    "distractors": [
+      "与关系式相反。",
+      "矩阵增加改变采样间隔。",
+      "",
+      "层厚与平面矩阵不等同。"
+    ],
+    "memory": "同 FOV，矩阵翻倍，像素边长减半。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-37",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "digital",
+    "focus": "采样、量化、动态范围",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "探测动态范围",
+    "stem": "数字探测器动态范围宽，主要表示什么能力？",
+    "options": [
+      "任意曝光都正确",
+      "位深永远为 1 位",
+      "所有设备实际分辨率一样",
+      "在较宽曝光范围内记录可区分的信号"
+    ],
+    "answer": 3,
+    "explanation": "并不保证低曝光低噪声或高曝光不饱和，更不能因此放宽剂量管理。",
+    "distractors": [
+      "过低可噪声大，过高可剂量不必要或饱和。",
+      "位深和动态范围不是一个量。",
+      "空间分辨率另受结构与采样影响。",
+      ""
+    ],
+    "memory": "宽容度高也要看剂量与曝光指标。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-38",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "digital",
+    "focus": "采样、量化、动态范围",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "像素与体素术语",
+    "stem": "CT 图像一个像素对应带有层厚的三维空间区块叫什么？",
+    "options": [
+      "羽化栅条",
+      "文件头",
+      "体素",
+      "扫描架"
+    ],
+    "answer": 2,
+    "explanation": "包含两个平面尺寸和一个层向尺寸，其信号常代表区块内综合效应。",
+    "distractors": [
+      "是其他装置或处理概念。",
+      "记录属性信息，不是组织体积。",
+      "",
+      "是硬件结构。"
+    ],
+    "memory": "像素二维，体素三维。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-39",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "ethics",
+    "focus": "伦理、从业规范和医师法",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "依法告知检查风险",
+    "stem": "拟进行存在明显风险的特殊检查，沟通中核心内容是什么？",
+    "options": [
+      "仅让患者签空白表",
+      "只说每人都做所以没有风险",
+      "说明必要性、主要风险及可行替代，并按要求取得同意",
+      "默认家属永远能代替有能力患者"
+    ],
+    "answer": 2,
+    "explanation": "告知应患者能理解，情况紧急时依法依规执行紧急程序。",
+    "distractors": [
+      "不形成有效沟通。",
+      "误导且遗漏实质风险。",
+      "",
+      "本人具备能力时应依法尊重自主。"
+    ],
+    "memory": "特殊检查要有实质告知和相应同意。",
+    "high": false,
+    "ref": "policy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-40",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "ethics",
+    "focus": "伦理、从业规范和医师法",
+    "chapter": 5,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "医疗秘密与正当用途",
+    "stem": "患者问谁能查看其影像，哪一种答复最合适？",
+    "options": [
+      "符合职责及权限的人员在必要范围内使用",
+      "院内任何人均可浏览",
+      "同事口头允许就可私自下载",
+      "所有影像自动公开可搜索"
+    ],
+    "answer": 0,
+    "explanation": "保护隐私、拒绝无关查阅，并在适用情况下依授权处理教学等用途。",
+    "distractors": [
+      "",
+      "应按角色授权。",
+      "目的、权限和渠道均需合规。",
+      "违反隐私保护。"
+    ],
+    "memory": "访问遵循任务必要与授权范围。",
+    "high": false,
+    "ref": "policy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-41",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "ethics",
+    "focus": "伦理、从业规范和医疗法规",
+    "chapter": 5,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "医疗纠纷与病历",
+    "stem": "患者依法申请查阅复制相关病历资料，办理时应如何做？",
+    "options": [
+      "无条件将所有人的病历交付",
+      "一概隐匿全部资料",
+      "只发到公开群",
+      "按机构流程核实身份及权限并办理"
+    ],
+    "answer": 3,
+    "explanation": "患者依法享有查阅或复制相应病历资料的权利，同时应保护第三方隐私。",
+    "distractors": [
+      "超出权利范围。",
+      "不符合依法提供要求。",
+      "无法保障隐私。",
+      ""
+    ],
+    "memory": "病历提供有权利边界并走正式流程。",
+    "high": false,
+    "ref": "policy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-42",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "ethics",
+    "focus": "伦理、从业规范和医疗法规",
+    "chapter": 5,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "发现放射检查不符",
+    "stem": "收到请求内容与患者手术位置不一致的检查单，应先做什么？",
+    "options": [
+      "根据个人印象解读后直接拍片",
+      "删掉备注不告诉任何人",
+      "暂停并与责任团队核对适应证和部位",
+      "让患者自己重填医嘱"
+    ],
+    "answer": 2,
+    "explanation": "可疑冲突须在患者接受曝光前闭环解决，提醒患者安全。",
+    "distractors": [
+      "易发生错侧错部位。",
+      "破坏可追溯性。",
+      "",
+      "不能代替有职责人员核对。"
+    ],
+    "memory": "申请不符先停，查对人、部位及目的。",
+    "high": false,
+    "ref": "policy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-43",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "ethics",
+    "focus": "伦理、从业规范和医疗法规",
+    "chapter": 5,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "紧急救治伦理",
+    "stem": "危及生命且来不及取得患者或近亲属意见时，是否可实施必要措施？",
+    "options": [
+      "绝对等到纸质签字才做",
+      "任何人都可随意决策",
+      "所有非急检查可套用此规则",
+      "依适用法律与机构紧急审批流程立即救治"
+    ],
+    "answer": 3,
+    "explanation": "在法定场景下经医疗机构负责人或授权负责人批准可实施相应措施并记录。",
+    "distractors": [
+      "可能拖延救命措施。",
+      "仍须走法定授权和记录。",
+      "它针对紧急且无法取得意见情形。",
+      ""
+    ],
+    "memory": "紧急例外须有紧迫性、授权、处置和记录。",
+    "high": false,
+    "ref": "policy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-44",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "ethics",
+    "focus": "伦理、从业规范和医疗法规",
+    "chapter": 5,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "影像检查与价值判断",
+    "stem": "对来院复诊的老年患者，因听力下降多次问同一问题，哪一行为较适当？",
+    "options": [
+      "责备其不能记住",
+      "只提高语速",
+      "用清楚短句和适合其能力的方法复述，确认理解",
+      "把同意视为沉默即可"
+    ],
+    "answer": 2,
+    "explanation": "尊重和可及沟通有助准确配合，而非把重复提问作为降低照护理由。",
+    "distractors": [
+      "缺乏尊重且不利于安全。",
+      "可能令其更难理解。",
+      "",
+      "沉默不代表知情。"
+    ],
+    "memory": "听力障碍用适配方式确认听懂。",
+    "high": false,
+    "ref": "policy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-1-45",
+    "junior": "206",
+    "subject": "基础知识",
+    "unit": "ethics",
+    "focus": "伦理、从业规范和医疗法规",
+    "chapter": 5,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "从业行为与最少披露",
+    "stem": "向临床团队核对一名患者的检查安排时，应传递何种信息？",
+    "options": [
+      "同时分享其全部私人住址与家属关系",
+      "与本次任务直接相关且足以识别的必要信息",
+      "用可疑昵称代替身份标识",
+      "上传公开云盘请他人识别"
+    ],
+    "answer": 1,
+    "explanation": "履行核对需身份和申请要点，非关病史不应无目的传播。",
+    "distractors": [
+      "通常超出技术核对所需。",
+      "",
+      "可能造成错配。",
+      "不符合授权渠道。"
+    ],
+    "memory": "合规沟通兼顾识别准确与披露最少。",
+    "high": false,
+    "ref": "policy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-01",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "头颈部断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "垂体鞍内定位",
+    "stem": "正中矢状位上，垂体最直接位于蝶骨的哪一结构？",
+    "options": [
+      "垂体窝",
+      "卵圆孔",
+      "中脑导水管",
+      "筛板"
+    ],
+    "answer": 0,
+    "explanation": "为蝶鞍内凹陷，其下是蝶窦，上方邻近鞍上池。",
+    "distractors": [
+      "",
+      "是颅底神经通行孔。",
+      "在中脑。",
+      "位于前颅窝底。"
+    ],
+    "memory": "鞍内垂体，鞍下邻蝶窦。",
+    "high": true,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-02",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "头颈部断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "枢椎齿突轴位",
+    "stem": "经寰枢正中关节的横断面，齿突通常相对于寰椎前弓在何方？",
+    "options": [
+      "前弓后方",
+      "前弓外前方",
+      "枕骨大孔上方的脑内",
+      "椎管后壁外侧"
+    ],
+    "answer": 0,
+    "explanation": "齿突向上突出，位于寰椎骨环内，横韧带在其后方维持稳定。",
+    "distractors": [
+      "",
+      "会超出典型关节位置。",
+      "不是正常齿突位置。",
+      "齿突为正中前方结构。"
+    ],
+    "memory": "齿突夹在前弓和横韧带之间。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-03",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "头颈部断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "颈部声门层面",
+    "stem": "哪一结构的游离缘直接围成声门裂？",
+    "options": [
+      "两侧扁桃体",
+      "会厌舌面",
+      "环甲膜两侧",
+      "真声襞"
+    ],
+    "answer": 3,
+    "explanation": "左右真声襞的间隙构成声门裂相应部分，声门上、下层面需区分。",
+    "distractors": [
+      "位于口咽区。",
+      "属声门上区域。",
+      "环甲膜不构成声门裂。",
+      ""
+    ],
+    "memory": "声门层面识别真声襞及其间隙。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-04",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "头颈部断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "前连合结构",
+    "stem": "基底节轴位辨认前连合，其主要属于哪类纤维？",
+    "options": [
+      "皮质至脊髓的下行束",
+      "左右大脑半球的连合纤维",
+      "脑室间供脑脊液流动的孔道",
+      "脑内静脉窦"
+    ],
+    "answer": 1,
+    "explanation": "前连合横过正中，连接部分颞叶等区域；投射束的走向不同。",
+    "distractors": [
+      "属投射纤维。",
+      "",
+      "室间孔功能与前连合不同。",
+      "前连合是白质。"
+    ],
+    "memory": "连合纤维跨半球，投射纤维连上下。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-05",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "头颈部断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "眶底与上颌窦",
+    "stem": "眼眶轴位或冠状重建显示眶底骨折，下方直接相邻常是哪处含气腔？",
+    "options": [
+      "上颌窦",
+      "额窦",
+      "蝶窦",
+      "乳突气房"
+    ],
+    "answer": 0,
+    "explanation": "眶底主要由上颌骨等构成，上颌窦顶与其紧邻。",
+    "distractors": [
+      "",
+      "位于眶上方。",
+      "位置偏后、内。",
+      "位于颞骨后外侧。"
+    ],
+    "memory": "眶底下是上颌窦，眶内壁旁是筛窦。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-06",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "胸部与纵隔断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "奇静脉弓流入",
+    "stem": "奇静脉弓向前跨越右肺根后，通常汇入哪条大静脉？",
+    "options": [
+      "左头臂静脉",
+      "肺上静脉",
+      "上腔静脉",
+      "冠状静脉窦"
+    ],
+    "answer": 2,
+    "explanation": "奇静脉汇集部分胸壁静脉血，经弓转向上腔静脉。",
+    "distractors": [
+      "位于较上方，非奇静脉主开口。",
+      "回流至左房。",
+      "",
+      "位于心脏后房室沟。"
+    ],
+    "memory": "右主支气管上方的奇静脉弓汇上腔。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-07",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "胸部与纵隔断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "胸膜顶",
+    "stem": "胸部最上层断面中的胸膜顶通常可达哪一区域？",
+    "options": [
+      "膈脚以下的腹膜腔",
+      "胸廓上口并可超出第一肋水平至颈根部",
+      "肩胛冈外侧完全离开胸膜腔",
+      "腰椎椎管"
+    ],
+    "answer": 1,
+    "explanation": "肺尖及胸膜顶向上突出，胸部摄影应完整覆盖肺尖。",
+    "distractors": [
+      "与胸膜顶上下相反。",
+      "",
+      "肩胛冈并非胸膜顶所在。",
+      "与胸膜顶无关。"
+    ],
+    "memory": "查看肺尖时注意胸膜顶进入颈根部。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-08",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "腹盆及椎管断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "腹腔干分支",
+    "stem": "典型腹腔干发出哪一组一级分支？",
+    "options": [
+      "肝固有、肠系膜上、肾动脉",
+      "胃左、脾和肝总动脉",
+      "左右髂总动脉和正中骶动脉",
+      "门静脉、肝静脉和下腔静脉"
+    ],
+    "answer": 1,
+    "explanation": "三者供应前肠相关脏器，增强断面需连续追踪并注意变异。",
+    "distractors": [
+      "并非典型三分支。",
+      "",
+      "位于低位主动脉分叉附近。",
+      "均属静脉通路。"
+    ],
+    "memory": "腹腔干三分支记胃左、脾、肝总。",
+    "high": true,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-09",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "腹盆及椎管断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "肝门与第二肝门",
+    "stem": "断层解剖里所称第二肝门，主要定位何处？",
+    "options": [
+      "胆总管入十二指肠",
+      "门静脉入肝实质的主门",
+      "脾静脉和上肠系膜静脉汇合",
+      "肝静脉入下腔静脉处"
+    ],
+    "answer": 3,
+    "explanation": "区别第一肝门的门静脉、肝动脉与肝管通路。",
+    "distractors": [
+      "属胆道远端。",
+      "属第一肝门。",
+      "常在胰颈后。",
+      ""
+    ],
+    "memory": "第一肝门看入肝血与胆道，第二肝门看静脉流出。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-10",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "腹盆及椎管断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "十二指肠水平段",
+    "stem": "十二指肠第三段在经典轴位上的位置是什么？",
+    "options": [
+      "在肠系膜上动脉和椎体都更前方",
+      "穿过肝左叶实质",
+      "位于胸腔与右房之间",
+      "行于肠系膜上动脉与主动脉之间"
+    ],
+    "answer": 3,
+    "explanation": "第三段横跨大血管前，肠系膜上动脉在其前方，主动脉在其后方。",
+    "distractors": [
+      "与此典型夹角关系不符。",
+      "十二指肠不会穿入肝实质。",
+      "解剖层面错误。",
+      ""
+    ],
+    "memory": "十二指肠水平部在 SMA 后、主动脉前。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-11",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "腹盆及椎管断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "男性盆腔中线",
+    "stem": "男性正中矢状位上，膀胱颈正下方通常是哪一腺体？",
+    "options": [
+      "前列腺",
+      "精囊",
+      "甲状腺",
+      "附睾"
+    ],
+    "answer": 0,
+    "explanation": "近端尿道经过前列腺，直肠位于其后方。",
+    "distractors": [
+      "",
+      "通常在膀胱后方较高位置。",
+      "位在颈部。",
+      "位于阴囊内睾丸的后侧。"
+    ],
+    "memory": "膀胱下是前列腺，精囊偏后上。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-12",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "腹盆及椎管断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "女性盆腔中线",
+    "stem": "女性盆腔正中矢状位，子宫体典型位于哪两结构间？",
+    "options": [
+      "前方直肠与后方膀胱之间",
+      "左右髋关节腔内",
+      "骶椎体内部",
+      "前方膀胱与后方直肠之间"
+    ],
+    "answer": 3,
+    "explanation": "正常位置随膀胱充盈、子宫屈曲及个体差异而变化。",
+    "distractors": [
+      "常见前后关系相反。",
+      "子宫位于盆腔中线。",
+      "位于软组织盆腔。",
+      ""
+    ],
+    "memory": "女性中线常由前向后见膀胱、子宫、直肠。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-13",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "sectional",
+    "focus": "腹盆及椎管断层",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "胸椎与肋骨关节",
+    "stem": "胸椎轴位显示横突与同节肋骨相接，正常主要构成什么关节？",
+    "options": [
+      "椎间关节的唯一结构",
+      "胸锁关节",
+      "肩锁关节",
+      "肋横突关节"
+    ],
+    "answer": 3,
+    "explanation": "肋结节与典型胸椎横突形成关节；最下位肋骨相应结构有例外。",
+    "distractors": [
+      "椎间小关节由关节突构成。",
+      "在胸骨柄与锁骨内端。",
+      "在肩外侧。",
+      ""
+    ],
+    "memory": "肋结节对横突，肋头对椎体相应关节面。",
+    "high": false,
+    "ref": "anatomy",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-14",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "diagnosis",
+    "focus": "颅脑与胸部 CT",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "脑实质急性血肿",
+    "stem": "头颅平扫中急性脑实质血肿通常为何较脑组织密度高？",
+    "options": [
+      "凝血及血液成分提高衰减",
+      "液化才开始不断升高",
+      "CT 无须依赖衰减",
+      "脑实质已完全变为空气"
+    ],
+    "answer": 0,
+    "explanation": "血凝浓缩时蛋白和细胞成分使其偏高，贫血和病程等可改变表现。",
+    "distractors": [
+      "",
+      "血肿随时间常逐渐变低。",
+      "恰是衰减产生密度差。",
+      "与高密度相反。"
+    ],
+    "memory": "急性血常高，但需确认和钙化等区分。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-15",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "diagnosis",
+    "focus": "颅脑与胸部 CT",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "主动脉壁内血肿",
+    "stem": "非增强 CT 若主动脉壁呈新月形高密度，为什么增强前图像有独特价值？",
+    "options": [
+      "非增强必能显示全部内膜裂口",
+      "便于识别壁内本底高密度血液",
+      "各相位完全等价",
+      "非增强只能显示骨"
+    ],
+    "answer": 1,
+    "explanation": "只看增强时，壁内高密度可能与血池或钙化混淆；仍须结合全套图像。",
+    "distractors": [
+      "细小裂口可能需增强信息。",
+      "",
+      "原生高密度与增强不同。",
+      "软组织同样可评估。"
+    ],
+    "memory": "急性主动脉病变比较本底与增强。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-16",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "diagnosis",
+    "focus": "颅脑与胸部 CT",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "中耳乳突病变诊断",
+    "stem": "颞骨 CT 中鼓室软组织伴听小骨侵蚀，可提示什么但仍需综合？",
+    "options": [
+      "必为单纯正常气体",
+      "病因一定为外耳耵聍",
+      "中耳胆脂瘤等破坏性病变",
+      "可排除中耳疾病"
+    ],
+    "answer": 2,
+    "explanation": "侵蚀提升怀疑度，但炎症等可重叠，结合耳镜和必要的 MRI。",
+    "distractors": [
+      "软组织密度不等于气体。",
+      "耵聍位于外耳道，不能默认解释鼓室侵蚀。",
+      "",
+      "有实质性异常。"
+    ],
+    "memory": "鼓室软组织看骨侵蚀，影像与耳科共判。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-17",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "diagnosis",
+    "focus": "MR 影像诊断与其他系统",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "椎间盘突出",
+    "stem": "腰椎 MRI 见局灶椎间盘组织越过正常边界，合适的评价是什么？",
+    "options": [
+      "见到突出即判定症状侧别",
+      "单凭 T1 信号替代形态",
+      "所有突出都应直接手术",
+      "描述突出部位及与神经结构的关系"
+    ],
+    "answer": 3,
+    "explanation": "形态与神经受压重要，但影像突出与疼痛并非必然因果。",
+    "distractors": [
+      "必须结合临床。",
+      "需沿轴位和矢状位确认。",
+      "治疗取决于症状与功能等。",
+      ""
+    ],
+    "memory": "突出定位到侧别和区室，再看神经接触。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-18",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "diagnosis",
+    "focus": "MR 影像诊断与其他系统",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "骨髓水肿信号",
+    "stem": "骨损伤时，骨髓异常在液体敏感压脂序列常有什么表现？",
+    "options": [
+      "必比正常骨髓暗且无例外",
+      "仅靠高信号可确诊感染",
+      "相对高信号",
+      "必改变骨皮质形状"
+    ],
+    "answer": 2,
+    "explanation": "游离水增多提高这些序列信号，T1 常相对低；水肿并非特定病因。",
+    "distractors": [
+      "压脂消脂，增水常亮。",
+      "外伤等也可出现。",
+      "",
+      "骨髓异常可无明显皮质改变。"
+    ],
+    "memory": "压脂 T2 或 STIR 看水，水肿仅是征象。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-19",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "diagnosis",
+    "focus": "MR 影像诊断与其他系统",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "带状强化的脊柱定位",
+    "stem": "MRI 上病灶位于椎管内、硬膜囊外并把硬膜囊挤向对侧，应优先报告哪一区室？",
+    "options": [
+      "髓内",
+      "椎间盘中心",
+      "硬膜外",
+      "皮下"
+    ],
+    "answer": 2,
+    "explanation": "硬膜外病灶可从外侧压移硬膜囊，定位有助临床鉴别和处置。",
+    "distractors": [
+      "病灶在脊髓实质，常令髓径扩大。",
+      "题干位置在椎管而非椎间盘内。",
+      "",
+      "椎管内与皮下分隔。"
+    ],
+    "memory": "硬膜外病灶从外推囊，髓内病灶可膨髓。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-20",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "diagnosis",
+    "focus": "MR 影像诊断与其他系统",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "肝弥漫脂肪信号",
+    "stem": "在相同采集条件下，肝实质反相位比同相位信号明显降低，最常提示什么？",
+    "options": [
+      "直接证明肝内积存气体",
+      "肝癌的特异诊断",
+      "排除任何脂肪变",
+      "体素内有水脂混合造成抵消"
+    ],
+    "answer": 3,
+    "explanation": "支持微观脂肪成分，定量需专门方法并考虑 T2* 等影响。",
+    "distractors": [
+      "水脂相消机制与气体不同。",
+      "脂肪改变不等于肝癌。",
+      "反相位掉信号可支持脂肪存在。",
+      ""
+    ],
+    "memory": "反相位掉信号，多看同体素水脂抵消。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-21",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "diagnosis",
+    "focus": "MR 影像诊断与其他系统",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MR 听神经区定位",
+    "stem": "一强化病灶从桥小脑角沿内听道延伸，最合理的解读起点是什么？",
+    "options": [
+      "内听道扩展等于确诊任何病例",
+      "应报告为鞍区中央病灶",
+      "增强图可省掉解剖定位",
+      "先确认桥小脑角—内听道关联并进行鉴别"
+    ],
+    "answer": 3,
+    "explanation": "前庭神经鞘瘤常见此形态，但脑膜瘤等可相似，结合序列和后续评估。",
+    "distractors": [
+      "不能单一征象定论。",
+      "部位不同。",
+      "定位先于病因定论。",
+      ""
+    ],
+    "memory": "先定部位与范围，再列有依据的鉴别。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-22",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "diagnosis",
+    "focus": "MR 影像诊断与其他系统",
+    "chapter": 3,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "心包液与心肌",
+    "stem": "心脏 MRI 中沿心脏表面、位于脏壁层心包之间的液体，应定位为何处？",
+    "options": [
+      "心腔内",
+      "心包腔",
+      "胸膜腔必然同一处",
+      "心包脂肪"
+    ],
+    "answer": 1,
+    "explanation": "短轴与长轴可确认围绕心脏的位置，并区别心肌内改变或较外侧胸腔积液。",
+    "distractors": [
+      "在心肌包绕的房室内。",
+      "",
+      "两腔解剖不同。",
+      "脂肪有特异信号行为，非液体。"
+    ],
+    "memory": "先确认液体相对心肌和心包的位置。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-23",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "DR、CR、乳腺摄影与 DSA 原理",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "DSA 配准伪影",
+    "stem": "减影图上骨缘出现成对一黑一白的残影，最常见机制是什么？",
+    "options": [
+      "掩模与增强图空间错位",
+      "对比剂不会流动",
+      "空气 HU 变为水值",
+      "片距无条件变为零"
+    ],
+    "answer": 0,
+    "explanation": "患者小幅移动会使背景同一边缘错配，导致残影。",
+    "distractors": [
+      "",
+      "流动不足不能直接造成成对骨边残影。",
+      "与减影无关。",
+      "不是这一图形出现的原因。"
+    ],
+    "memory": "黑白双边影先检查掩模错配。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-24",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "DR、CR、乳腺摄影与 DSA 原理",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "数字合成体层",
+    "stem": "数字合成体层摄影为何可减少部分投影重叠？",
+    "options": [
+      "一次投影确定任意深度",
+      "有限角度采集多个投影并重建指定深度",
+      "等同获取全角度 CT 数据",
+      "改变患者的骨密度"
+    ],
+    "answer": 1,
+    "explanation": "使目标层较清晰，层外结构出现模糊；层向能力与全角度 CT 有别。",
+    "distractors": [
+      "单一投影无法充分分开重叠。",
+      "",
+      "角度范围和重建能力不同。",
+      "技术只改变成像。"
+    ],
+    "memory": "有限角度重建分层，不等同 CT 全角度。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-25",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "DR、CR、乳腺摄影与 DSA 原理",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "直接型 DR 材料",
+    "stem": "典型直接转换 DR 平板中的非晶硒承担什么？",
+    "options": [
+      "先发荧光给相机",
+      "将 X 线能量直接转为可收集电荷",
+      "储存后由激光扫描",
+      "负责产生 X 线"
+    ],
+    "answer": 1,
+    "explanation": "加电场收集载流子，阵列读出对应像素信号。",
+    "distractors": [
+      "为间接转换概念。",
+      "",
+      "更符合 CR。",
+      "产生 X 线的是球管。"
+    ],
+    "memory": "a-Se 是直接转换探测材料。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-26",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 与 MRI 成像基础",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 基础共振条件",
+    "stem": "主磁场不变时，激发氢核最直接需要怎样设置射频？",
+    "options": [
+      "使中心频率与局部氢核拉莫尔频率相匹配",
+      "只提高频率且不用匹配",
+      "射频与电离 X 线同能量",
+      "不需要射频即可得到常规激发回波"
+    ],
+    "answer": 0,
+    "explanation": "共振条件使射频有效转移能量，脉冲频谱等还决定激发范围。",
+    "distractors": [
+      "",
+      "远离共振频率时激发效率下降。",
+      "两者能区完全不同。",
+      "常规 MR 激发依赖射频技术。"
+    ],
+    "memory": "射频对准氢核共振频率。",
+    "high": true,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-27",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 与 MRI 成像基础",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "纵向恢复对比",
+    "stem": "两组织仅 T1 不同，短 TR 重复激发时哪一组织通常恢复得较充分？",
+    "options": [
+      "长 T1 组织",
+      "两者相等是普遍规律",
+      "由层厚决定恢复常数",
+      "短 T1 组织"
+    ],
+    "answer": 3,
+    "explanation": "短 T1 表示纵向恢复较快，随后的同类激发可产生较大信号，其他因素仍需一致。",
+    "distractors": [
+      "同一等待时间恢复比例偏小。",
+      "只有在特别长等待或其他条件混合时可能差异缩小。",
+      "层厚影响信号与分辨率，非组织 T1 的定义。",
+      ""
+    ],
+    "memory": "短 TR 放大不同 T1 的恢复差别。",
+    "high": true,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-28",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 与 MRI 成像基础",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "SE 图像加权",
+    "stem": "常规 SE 中希望得到主要质子密度加权，应怎样组合 TR、TE？",
+    "options": [
+      "较短 TR、较短 TE",
+      "较长 TR、较长 TE",
+      "把 TE 设到超过 TR",
+      "较长 TR、较短 TE"
+    ],
+    "answer": 3,
+    "explanation": "减弱 T1 饱和差和 T2 衰减差，从而相对突出质子数量。",
+    "distractors": [
+      "常用于突出 T1 差。",
+      "更强调 T2 差。",
+      "不属于典型可执行的常规配置。",
+      ""
+    ],
+    "memory": "PD：长 TR 加短 TE。",
+    "high": true,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-29",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 与 MRI 成像基础",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "T2* 对比变化",
+    "stem": "保持 GRE 其他条件时延长 TE，为何含铁或磁敏感界面更易暗？",
+    "options": [
+      "显著增加纵向恢复时间",
+      "改变组织元素种类",
+      "把静磁场不均完全抵消",
+      "有更多时间累积局部失相"
+    ],
+    "answer": 3,
+    "explanation": "常规 GRE 缺少 180° 重聚，T2* 衰减在较长 TE 更突出。",
+    "distractors": [
+      "纵向重复主要看 TR。",
+      "扫描参数不会改元素。",
+      "GRE 梯度回波通常不能消除该失相。",
+      ""
+    ],
+    "memory": "GRE 的 TE 越长，失相与磁敏感效应常越明显。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-30",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 与 MRI 成像基础",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "SE 重聚时序",
+    "stem": "单次 90° 激发后在 40 ms 加理想 180° 重聚脉冲，常规 SE 的回波中心约在何时？",
+    "options": [
+      "20 ms",
+      "40 ms",
+      "120 ms",
+      "80 ms"
+    ],
+    "answer": 3,
+    "explanation": "第一段失相与第二段重聚历时对称，TE 从激发脉冲到回波中心。",
+    "distractors": [
+      "早于所给重聚。",
+      "这是脉冲时刻而不是回波中心。",
+      "与对称条件不符。",
+      ""
+    ],
+    "memory": "理想 SE 中 180° 位于 TE 中点附近。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-31",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 与 MRI 成像基础",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "反转恢复空点",
+    "stem": "IR 采样时某组织纵向磁化过零，为什么该组织可被抑制？",
+    "options": [
+      "此刻激发后可用横向磁化很小",
+      "磁场令该组织完全消失",
+      "此时所有组织都处于相同零点",
+      "只有空间矩阵决定过零"
+    ],
+    "answer": 0,
+    "explanation": "TI 选择在目标零点附近，以减少该组织信号。",
+    "distractors": [
+      "",
+      "仅信号抑制。",
+      "不同组织 T1 不同。",
+      "TI 及恢复特性决定这一时刻。"
+    ],
+    "memory": "TI 选在目标组织纵向零点。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-32",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 与 MRI 成像基础",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "选层带宽与梯度",
+    "stem": "选层射频带宽不变时，把选层梯度设得更强，理想层厚如何变化？",
+    "options": [
+      "变厚",
+      "完全与层位置无关",
+      "变薄",
+      "必增加体素内质子数"
+    ],
+    "answer": 2,
+    "explanation": "更强梯度使频率随位置变化更陡，同样射频频宽只覆盖较短空间距离。",
+    "distractors": [
+      "方向与空间频率关系相反。",
+      "梯度与中心频率共同决定选层。",
+      "",
+      "层变薄时体素体积通常减小。"
+    ],
+    "memory": "层厚约与射频频宽成正比、与选层梯度成反比。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-33",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 与 MRI 成像基础",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 读出过采样",
+    "stem": "沿读出方向采到范围之外信号，适当读出过采样的典型作用是什么？",
+    "options": [
+      "直接生成 T1 弛豫地图",
+      "消除全部相位方向运动伪影",
+      "减少读出方向混叠",
+      "提高主磁场强度"
+    ],
+    "answer": 2,
+    "explanation": "扩大该方向采样覆盖后裁取所需图像，降低屏外信号折回。",
+    "distractors": [
+      "定量 T1 需不同采集模型。",
+      "不同编码方向和机制。",
+      "",
+      "采样方式不改变磁体。"
+    ],
+    "memory": "过采样对付相应方向的折回。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-34",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 与 MRI 成像基础",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 90° 脉冲后磁化",
+    "stem": "平衡磁化在理想 90° 脉冲后，净磁化主要位于哪里？",
+    "options": [
+      "仍完全平行于 B0 同向",
+      "完全反向于 B0",
+      "横向平面",
+      "只改变磁体制冷温度"
+    ],
+    "answer": 2,
+    "explanation": "RF 将净磁化从 B0 方向翻转至横向，使接收线圈获得相干进动信号。",
+    "distractors": [
+      "对应未翻转的平衡。",
+      "理想 180° 才可反转。",
+      "",
+      "与 RF 激发无关。"
+    ],
+    "memory": "90° 将纵向磁化转入横向。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-35",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 与 MRI 成像基础",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "K 空间更新与表示",
+    "stem": "重建 MR 图像时对已采的数据做傅里叶变换，其目的是把什么转换成什么？",
+    "options": [
+      "由病史文本生成图像",
+      "由空间频率数据得到空间位置图像",
+      "把组织 T1 改成某固定数值",
+      "使所有噪声归零"
+    ],
+    "answer": 1,
+    "explanation": "每个 k 空间采样并非原图中的一个像素，重建联系全局数据与位置。",
+    "distractors": [
+      "不涉及病历文字。",
+      "",
+      "重建不改组织性质。",
+      "傅里叶重建本身不消除全部噪声。"
+    ],
+    "memory": "k 空间存频率信息，傅里叶重建回到位置。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-36",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 衰减测量和采集",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 层内混合",
+    "stem": "边缘体素同时包含骨和软组织，其 HU 为什么可能介于两者之间？",
+    "options": [
+      "CT 把骨化学变为软组织",
+      "患者窗宽太窄所以原始 HU 变了",
+      "所有体素必只含纯组织",
+      "部分容积效应"
+    ],
+    "answer": 3,
+    "explanation": "体素含不同成分，重建值近似反映有效混合，并不等于一种新组织。",
+    "distractors": [
+      "成像不会改变组织。",
+      "窗宽不改原始 HU。",
+      "有限空间分辨率可混合。",
+      ""
+    ],
+    "memory": "混合体素的数值不是单一组织标志。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-37",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 衰减测量和采集",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 高低密度窗",
+    "stem": "为什么同一胸部 CT 通常需要分别用肺窗和纵隔窗阅览？",
+    "options": [
+      "二者灰阶映射适合不同 HU 区间",
+      "每切换一窗会增加一次曝光",
+      "只用最窄窗可同时无损显示全部组织",
+      "肺窗会改变患者呼吸"
+    ],
+    "answer": 0,
+    "explanation": "肺窗显示含气肺结构，纵隔窗便于观察软组织，两者可来源于同一采集。",
+    "distractors": [
+      "",
+      "属于显示操作。",
+      "窄窗易令窗外值饱和。",
+      "显示不影响患者生理。"
+    ],
+    "memory": "同一数据多窗，按目标选择灰阶范围。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-38",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "theory",
+    "focus": "CT 衰减测量和采集",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 能谱基本认识",
+    "stem": "双能 CT 利用不同能谱主要可帮助完成哪项？",
+    "options": [
+      "只凭一次常规窗位设置获得所有材料信息",
+      "代替所有病理及实验室检查",
+      "根据组织能量依赖性衰减差作材料区分",
+      "改变材料的化学性质"
+    ],
+    "answer": 2,
+    "explanation": "同一 HU 可来自不同材料，双能信息有助分离如含碘与非含碘。",
+    "distractors": [
+      "调窗不增加能谱信息。",
+      "材料图也有混合与伪影。",
+      "",
+      "只测量，不改变组织。"
+    ],
+    "memory": "双能增加衰减随能量变化的信息。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-39",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "informatics",
+    "focus": "PACS、DICOM 与信息工作流",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "工作列表匹配",
+    "stem": "使用 DICOM 模态工作列表的主要安全收益是什么？",
+    "options": [
+      "取消实际身份核对",
+      "直接改变成像分辨率",
+      "减少人工重输患者与检查信息导致的错配",
+      "仅把图像变小"
+    ],
+    "answer": 2,
+    "explanation": "从授权工作列表获取一致信息，同时仍需现场核对。",
+    "distractors": [
+      "系统也可能选择错项目。",
+      "属工作流而非物理采集。",
+      "",
+      "不是该服务功能。"
+    ],
+    "memory": "工作列表减少重复录入，现场仍要查对。",
+    "high": false,
+    "ref": "dicom",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-40",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "informatics",
+    "focus": "PACS、DICOM 与信息工作流",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "实例标识 UID",
+    "stem": "DICOM 的 Study Instance UID 主要标识什么？",
+    "options": [
+      "患者身份证号码",
+      "每个像素的灰度",
+      "球管使用寿命",
+      "一次影像检查研究"
+    ],
+    "answer": 3,
+    "explanation": "同一研究内可以有多个系列和实例，各自另有标识。",
+    "distractors": [
+      "UID 不等同个人身份号码。",
+      "属于像素数据。",
+      "是设备管理内容。",
+      ""
+    ],
+    "memory": "层级记研究、序列、实例，分别有 UID。",
+    "high": false,
+    "ref": "dicom",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-41",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "informatics",
+    "focus": "PACS、DICOM 与信息工作流",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "无损压缩应用",
+    "stem": "诊断归档采用无损压缩时，解码最关键应保证什么？",
+    "options": [
+      "可逐值恢复原始像素数据",
+      "图像必须变得更清晰",
+      "可以任意舍弃细小结构",
+      "每次传输依赖重复拍片"
+    ],
+    "answer": 0,
+    "explanation": "无损压缩改变表示方式而不丢弃数值，适合需要精确保留的用途。",
+    "distractors": [
+      "",
+      "无损不是增强影像。",
+      "那是有损可能产生的改变。",
+      "数据压缩不涉及曝光。"
+    ],
+    "memory": "无损等于可还原数值。",
+    "high": false,
+    "ref": "dicom",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-42",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "informatics",
+    "focus": "PACS、DICOM 与信息工作流",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "DICOM 脱敏边界",
+    "stem": "已去除头字段姓名，图像像素角落仍显示姓名，如何处置？",
+    "options": [
+      "还需清除或替换像素中的可识别文字",
+      "删除头字段即足够",
+      "缩小打印比例即可公开",
+      "只改文件扩展名"
+    ],
+    "answer": 0,
+    "explanation": "去标识需检查头字段、烧录标记及可辨识结构，按授权用途处理。",
+    "distractors": [
+      "",
+      "像素文字仍可识别。",
+      "缩小不等于去标识。",
+      "不能改变内容。"
+    ],
+    "memory": "脱敏同时审元数据和像素。",
+    "high": false,
+    "ref": "dicom",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-43",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "informatics",
+    "focus": "PACS、DICOM 与信息工作流",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "结构化结果交换",
+    "stem": "跨系统交换挂号、医嘱等医疗行政和临床消息时，常见的一类标准是什么？",
+    "options": [
+      "HU 对比度标准",
+      "HL7",
+      "Gy 辐射计量",
+      "呼吸门控"
+    ],
+    "answer": 1,
+    "explanation": "HL7 面向医疗信息交换，DICOM 主要针对医学影像及相关服务，系统实际集成可同时使用。",
+    "distractors": [
+      "HU 不是信息交换规范。",
+      "",
+      "非消息格式。",
+      "是采集同步技术。"
+    ],
+    "memory": "HL7 按医疗消息理解，DICOM 按影像数据理解。",
+    "high": false,
+    "ref": "dicom",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-44",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "human",
+    "focus": "沟通、关怀和感控",
+    "chapter": 5,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "急诊危急影像人文",
+    "stem": "突然不适的患者急诊检查中，技师如何兼顾急救和沟通？",
+    "options": [
+      "先保证安全并让团队知情，简要告知正在采取的措施",
+      "先用长篇详细说明取代触发急救",
+      "宣称已确诊但没有报告",
+      "把患者私密情况广播"
+    ],
+    "answer": 0,
+    "explanation": "在不延误救治的前提下减少恐慌和保证知情，信息要准确可追溯。",
+    "distractors": [
+      "",
+      "可能延误。",
+      "越权且不准确。",
+      "违背必要范围。"
+    ],
+    "memory": "急救不延误，沟通短而明确。",
+    "high": false,
+    "ref": "sanji-ethics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-2-45",
+    "junior": "206",
+    "subject": "相关专业知识",
+    "unit": "human",
+    "focus": "沟通、关怀和感控",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "接触污染与流程",
+    "stem": "污染床单从检查床撤下时，怎样减少传播且保护尊严？",
+    "options": [
+      "规范收容、清洁接触面并保持遮挡",
+      "在候诊区抖落床单",
+      "用同一污单遮盖下一患者",
+      "只更换床单而不检查污染面"
+    ],
+    "answer": 0,
+    "explanation": "防止液体扩散和不必要暴露，同时落实手卫生。",
+    "distractors": [
+      "",
+      "可能传播污染。",
+      "增加交叉传播。",
+      "接触表面仍可能污染。"
+    ],
+    "memory": "洁污分开、手卫生、检查表面是否污染。",
+    "high": false,
+    "ref": "sanji-ethics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-01",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "X 线机和高压系统",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "管电流控制元件",
+    "stem": "X 线机通过调节哪处温度控制可发射热电子数？",
+    "options": [
+      "磁体液氦",
+      "平板探测器边框",
+      "阴极灯丝",
+      "准直叶片"
+    ],
+    "answer": 2,
+    "explanation": "加热增强热电子发射，球管电路调节以实现设定 mA。",
+    "distractors": [
+      "与 X 线灯丝无关。",
+      "影响机械结构，非电子源。",
+      "",
+      "改变照射范围。"
+    ],
+    "memory": "灯丝热发射决定电子供应。",
+    "high": true,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-02",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "X 线机和高压系统",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "三相与高频发生器",
+    "stem": "使用高频电路的 X 线高压系统通常期望得到什么电学特征？",
+    "options": [
+      "每个周期电压反复完全归零",
+      "由低压电池直接代替全部变换和绝缘",
+      "管电压波形较稳定、纹波较小",
+      "主磁场梯度大幅变化"
+    ],
+    "answer": 2,
+    "explanation": "高频变换和整流滤波有助维持加速电压，实际由设备设计决定。",
+    "distractors": [
+      "是高纹波而非期望。",
+      "高压仍需合适变换与绝缘。",
+      "",
+      "与放射设备发生器不同。"
+    ],
+    "memory": "高频发生器常减小管电压纹波。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-03",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "X 线机和高压系统",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "管套与内管真空",
+    "stem": "X 线管内维持真空的主要目的是？",
+    "options": [
+      "使身体内全部含气腔消失",
+      "用于清除画面散射",
+      "减少电子与气体碰撞，稳定加速与放电条件",
+      "使光野自动与射线野一致"
+    ],
+    "answer": 2,
+    "explanation": "热电子需穿越阴阳极间隙撞靶，气体过多会损害球管性能。",
+    "distractors": [
+      "真空位于内管，与患者体内无关。",
+      "真空不是患者散射控制手段。",
+      "",
+      "光野一致性是准直检查。"
+    ],
+    "memory": "真空使电子有效到靶。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-04",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "X 线机和高压系统",
+    "chapter": 4,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "安全联锁",
+    "stem": "门灯或联锁出现反馈异常时，技师应如何做？",
+    "options": [
+      "用胶带固定微动开关继续工作",
+      "停止相关曝光并按流程报告检查",
+      "仅凭室内无人就忽略故障",
+      "调低图像亮度代替防护"
+    ],
+    "answer": 1,
+    "explanation": "联锁是安全屏障，不应人为屏蔽后继续临床曝光。",
+    "distractors": [
+      "绕过安全屏障。",
+      "",
+      "异常需要可追溯处理。",
+      "与防护功能无关。"
+    ],
+    "memory": "联锁故障停用复核，不绕开。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-05",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "CR、DR、乳腺、口腔和 DSA 设备",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "DR TFT 阵列",
+    "stem": "平板探测器中的 TFT 阵列主要担当何作用？",
+    "options": [
+      "选择像素并读出对应电信号",
+      "发射球管电子束",
+      "替代患者扫描床",
+      "直接给 X 线加滤过"
+    ],
+    "answer": 0,
+    "explanation": "阵列中的开关逐行寻址，将每个像素电荷送读出电路。",
+    "distractors": [
+      "",
+      "阴极发射电子。",
+      "属于完全不同的硬件功能。",
+      "物理滤过在主束路径。"
+    ],
+    "memory": "TFT 是电荷读出阵列。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-06",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "CR、DR、乳腺、口腔和 DSA 设备",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "移动 DR 设备",
+    "stem": "移动 DR 整体移床旁的直接优势是什么？",
+    "options": [
+      "自动保证与立位 PA 完全相同",
+      "便于为不宜搬运患者实施床旁摄影",
+      "因为是移动设备所以可免照射防护",
+      "默认支持所有乳腺专用检查"
+    ],
+    "answer": 1,
+    "explanation": "同时要核对投影几何、周围人员防护及设备清洁。",
+    "distractors": [
+      "床旁几何、体位和标准胸片可不同。",
+      "",
+      "仍需管理暴露。",
+      "设备能力和适用证不同。"
+    ],
+    "memory": "床旁优势是可达性，技术局限须考虑。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-07",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "CR、DR、乳腺、口腔和 DSA 设备",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "口腔全景机转动",
+    "stem": "全景片为什么不是一张普通平板照片的简单放大？",
+    "options": [
+      "球管和接收器围绕患者协同运动形成曲面层投影",
+      "仅用固定角度一次全部投影",
+      "使用主磁场旋转",
+      "只靠显示插值罔顾采集几何"
+    ],
+    "answer": 0,
+    "explanation": "目标结构需落在清晰层内，头位改变可导致不同部位拉伸或模糊。",
+    "distractors": [
+      "",
+      "不能形成全景曲面层效果。",
+      "全景机属于 X 线。",
+      "影像质量依采集几何。"
+    ],
+    "memory": "全景像是动态曲面层成像，头位很关键。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-08",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "CR、DR、乳腺、口腔和 DSA 设备",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "DSA 高压注射器",
+    "stem": "介入成像的专用注射器与采集联动主要方便控制什么？",
+    "options": [
+      "患者自身心率永远不变",
+      "掩模自动永远不运动",
+      "注射量、速率、时序与采集匹配",
+      "自动诊断病理类型"
+    ],
+    "answer": 2,
+    "explanation": "匹配提高目标血管充盈显示，注射需遵守导管、部位和授权方案。",
+    "distractors": [
+      "设备不保证生理固定。",
+      "由患者及图像匹配决定。",
+      "",
+      "注射器不承担诊断。"
+    ],
+    "memory": "注射参数与采集时序匹配。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-09",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "CT 机架、探测器和软件",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 探测器准直前后",
+    "stem": "探测器前方的抗散射隔板主要做什么？",
+    "options": [
+      "发射更多原始 X 线",
+      "在患者前确定全部扫描长度",
+      "减少偏离主束方向的散射进入相应通道",
+      "用热光读取 CR 板"
+    ],
+    "answer": 2,
+    "explanation": "有助改善投影准确性，主要作用与球管侧限束区别。",
+    "distractors": [
+      "属于被动结构。",
+      "扫描规划及源侧准直另负责。",
+      "",
+      "与 CT 通道无关。"
+    ],
+    "memory": "源侧准直管主束，探测器前结构可控散射。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-10",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "CT 机架、探测器和软件",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "原始投影与重建",
+    "stem": "完成扫描后需另出一套较锐的骨像，哪一数据最适合用来重建？",
+    "options": [
+      "纸质报告",
+      "已截图的单幅软组织窗",
+      "本次扫描原始投影数据",
+      "任意其他患者原始数据"
+    ],
+    "answer": 2,
+    "explanation": "有原始数据时可按系统能力选择不同卷积核和层厚，避免无必要重扫。",
+    "distractors": [
+      "没有定量投影。",
+      "不能完整重建体数据。",
+      "",
+      "必须使用同次患者数据。"
+    ],
+    "memory": "原始投影给重建，截图给展示。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-11",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "CT 机架、探测器和软件",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 时间分辨率",
+    "stem": "做冠脉 CTA 时，较好的时间分辨率主要降低哪一类影响？",
+    "options": [
+      "改变患者原有冠脉解剖",
+      "只改善灰阶标注",
+      "使全部伪影消失",
+      "心脏周期内运动模糊"
+    ],
+    "answer": 3,
+    "explanation": "缩短采集每幅所需时间，可更好冻结运动；仍需配合适当心律与方案。",
+    "distractors": [
+      "检查不会改动解剖。",
+      "关注的是运动。",
+      "钙化、条纹等仍可能存在。",
+      ""
+    ],
+    "memory": "运动结构看时间分辨率和门控。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-12",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "MR 主磁体、梯度、射频与附件",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 匀场功能",
+    "stem": "扫描前调匀场主要为了改善哪个物理参数？",
+    "options": [
+      "成像区域 B0 均匀性",
+      "所有组织固有 T1",
+      "球管热容量",
+      "屏幕最大亮度"
+    ],
+    "answer": 0,
+    "explanation": "不同组织磁化率不一，通过匀场优化场均匀性可缓解离共振相关问题。",
+    "distractors": [
+      "",
+      "匀场不改变组织本征参数。",
+      "MRI 无该球管。",
+      "显示质控与 B0 不同。"
+    ],
+    "memory": "匀场改善 B0 分布。",
+    "high": true,
+    "ref": "safety",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-13",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "MR 主磁体、梯度、射频与附件",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "梯度幅度与切换率",
+    "stem": "梯度切换率与梯度幅度的区别是什么？",
+    "options": [
+      "切换率是场内温度",
+      "幅度描述每秒变化",
+      "切换率描述单位时间内梯度改变得多快",
+      "两者都是 TX 线圈输入频率"
+    ],
+    "answer": 2,
+    "explanation": "幅度是梯度的大小，切换率与到达目标幅度所需时间及 PNS 风险有关。",
+    "distractors": [
+      "不是温控参数。",
+      "这正是切换率概念。",
+      "",
+      "属于梯度系统不同能力。"
+    ],
+    "memory": "幅度看大小，切换率看变化快慢。",
+    "high": false,
+    "ref": "safety",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-14",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "MR 主磁体、梯度、射频与附件",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "阵列接收线圈",
+    "stem": "多个独立接收阵元用于局部成像的一个优势是什么？",
+    "options": [
+      "直接把主磁场提升至更高 T 数",
+      "利用各阵元的空间灵敏度差，提高局部接收并支撑并行采集",
+      "所有阵元必须距离患者尽量远",
+      "取消重建步骤"
+    ],
+    "answer": 1,
+    "explanation": "灵敏度与线圈位置及校准有关，并非所有情况均加倍信号。",
+    "distractors": [
+      "接收线圈不设置主场。",
+      "",
+      "局部灵敏度通常与距离相关。",
+      "仍需重建与线圈组合。"
+    ],
+    "memory": "阵元既接收，又提供空间敏感性差异。",
+    "high": false,
+    "ref": "safety",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-15",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "MR 主磁体、梯度、射频与附件",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MR 梯度噪声工程",
+    "stem": "磁共振中随序列强弱变化的敲击声主要源于什么？",
+    "options": [
+      "X 线靶受高速电子撞击",
+      "梯度通电在主磁场下产生机械振动",
+      "患者心跳被声音直接放大",
+      "打印联机设置"
+    ],
+    "answer": 1,
+    "explanation": "切换时受力变化传出声音，须按设备和流程提供听力防护。",
+    "distractors": [
+      "MRI 不产生这种诊断束。",
+      "",
+      "并非主要噪声来源。",
+      "不影响扫描时梯度振动。"
+    ],
+    "memory": "梯度切换引起机械振动与噪声。",
+    "high": false,
+    "ref": "safety",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-16",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "equipment",
+    "focus": "MR 主磁体、梯度、射频与附件",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 床与等中心",
+    "stem": "设备以磁体等中心作为摆位参考，通常主要为什么？",
+    "options": [
+      "等中心就是屏幕显示窗位中心",
+      "任何远离等中心都必无信号",
+      "以患者姓名决定坐标",
+      "让目标位于系统设计的成像区"
+    ],
+    "answer": 3,
+    "explanation": "B0、梯度线性和线圈配置常在近等中心更有利，准确覆盖还要查定位像。",
+    "distractors": [
+      "与窗位无关。",
+      "误差会增大，但仍可有信号。",
+      "姓名无空间意义。",
+      ""
+    ],
+    "memory": "摆位看目标和等中心，最后以定位像校验。",
+    "high": false,
+    "ref": "safety",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-17",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "printing",
+    "focus": "介质、激光、热敏与喷墨",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "干式激光成像",
+    "stem": "常见干式激光成像与湿式输出的关键区别是哪一项？",
+    "options": [
+      "完全不用适配介质",
+      "干式不依赖传统液体显定影槽",
+      "必须将患者再次摆位曝光",
+      "完全不能打印灰阶"
+    ],
+    "answer": 1,
+    "explanation": "以数字信号控制激光记录，多见适配介质及热处理，具体随设备。",
+    "distractors": [
+      "仍需指定胶片或输出介质。",
+      "",
+      "输出不重拍。",
+      "影像激光输出可提供灰阶。"
+    ],
+    "memory": "干式与湿式区别看显影处理链。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-18",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "printing",
+    "focus": "介质、激光、热敏与喷墨",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "灰阶测试条",
+    "stem": "比较两台影像打印机的灰阶输出稳定性，可优先使用什么？",
+    "options": [
+      "标准灰阶阶梯或测试图",
+      "随机临床照片且参数不记录",
+      "仅比较外壳颜色",
+      "重复拍摄同一患者取得更多剂量"
+    ],
+    "answer": 0,
+    "explanation": "固定输入、介质和查看条件，对比不同级别的可分辨性与密度。",
+    "distractors": [
+      "",
+      "不能区分图像与设备差异。",
+      "不反映灰阶输出。",
+      "质控优先用测试对象。"
+    ],
+    "memory": "打印质量用标准靶和相同条件。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-19",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "printing",
+    "focus": "介质、激光、热敏与喷墨",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "胶片观察环境",
+    "stem": "为何一张胶片在强反光环境中较难看见低对比细节？",
+    "options": [
+      "附加杂散光降低可见对比",
+      "原始 CT 值被反光重写",
+      "照片中物体真的变厚",
+      "电影回放帧率下降"
+    ],
+    "answer": 0,
+    "explanation": "观片环境影响人眼辨别灰阶，应控照度、眩光及观片灯均匀性。",
+    "distractors": [
+      "",
+      "反光影响观察，不改源值。",
+      "人体厚度不变。",
+      "静态胶片与帧率无关。"
+    ],
+    "memory": "阅片环境与输出质量都影响低对比可见性。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-20",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "质控程序、数字影像与显示",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "质控基线",
+    "stem": "新设备通过验收后记录一组基线值，主要用途是什么？",
+    "options": [
+      "基线能替代以后所有检测",
+      "作为以后稳定性测量的可比较参考",
+      "用于决定患者治疗药物",
+      "可忽略成像条件"
+    ],
+    "answer": 1,
+    "explanation": "用一致模体和设置监测慢变与突变，发现超界要调查。",
+    "distractors": [
+      "没有后续数据就不能发现漂移。",
+      "",
+      "不是临床处方依据。",
+      "固定条件是长期可比性前提。"
+    ],
+    "memory": "验收建基线，日常做趋势监测。",
+    "high": true,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-21",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "质控程序、数字影像与显示",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "重复曝光率分类",
+    "stem": "统计重复摄影时把原因分为体位、运动、曝光等，主要意义是什么？",
+    "options": [
+      "指导针对性地修正高频失误",
+      "目的是增加重复曝光",
+      "直接计算单个病人癌症概率",
+      "证明所有重拍都不必要"
+    ],
+    "answer": 0,
+    "explanation": "分层可明确摆位培训、沟通、设备维护等不同措施。",
+    "distractors": [
+      "",
+      "恰恰用于减少无益重复。",
+      "重复率不支持此用法。",
+      "某些重拍有诊断需求。"
+    ],
+    "memory": "重拍质控先找主要原因和可改环节。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-22",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "质控程序、数字影像与显示",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "主观与客观质控",
+    "stem": "多名阅片者按解剖结构可见性给分，属于何种评价为主？",
+    "options": [
+      "单一物理客观指标",
+      "主观视觉评价",
+      "剂量计法规监测",
+      "设备机械验收"
+    ],
+    "answer": 1,
+    "explanation": "可提高临床相关性，应用明确评分标准与一致的显示条件。",
+    "distractors": [
+      "未直接以仪器数值评定。",
+      "",
+      "目的不同。",
+      "并非评定床或机架机械稳定。"
+    ],
+    "memory": "视觉评分属主观；结合物理指标更完整。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-23",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "质控程序、数字影像与显示",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MTF 基本含义",
+    "stem": "MTF 主要衡量图像系统对哪类信号的保留能力？",
+    "options": [
+      "患者血压波动",
+      "单位时间曝光次数",
+      "不同空间频率的调制对比",
+      "影像归档速度"
+    ],
+    "answer": 2,
+    "explanation": "同一个目标在不同频率的对比衰减可用 MTF 描述，与噪声指标互补。",
+    "distractors": [
+      "不属于 MTF。",
+      "为工作量。",
+      "",
+      "与物理成像传递不同。"
+    ],
+    "memory": "MTF 看空间频率的对比传递。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-24",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "质控程序、数字影像与显示",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "显示灰阶一致性",
+    "stem": "诊断显示器灰阶校准的主要目的是什么？",
+    "options": [
+      "使给定的像素值变化产生可预测、可重复的可见亮度差",
+      "恢复未扫描的解剖结构",
+      "改变 ADC 的组织特性",
+      "以显示校准替代会诊"
+    ],
+    "answer": 0,
+    "explanation": "减少设备间差异，仍应关注环境光和显示器稳定性。",
+    "distractors": [
+      "",
+      "原始采集缺失不能靠校准恢复。",
+      "显示校准不改变原始定量。",
+      "没有临床判读功能。"
+    ],
+    "memory": "显示校准关注灰阶可见一致性。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-25",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "质控程序、数字影像与显示",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CR 板清洁与伪影",
+    "stem": "CR 图像若多次见固定细线，经确认跟随同一成像板，首要追查哪里？",
+    "options": [
+      "所有患者真实骨折在同位置",
+      "医院网络地址变更",
+      "只调亮显示消除故障",
+      "该板污染、划痕或相应读出路径"
+    ],
+    "answer": 3,
+    "explanation": "定位伪影随板、随读出机或随患者变化，能缩小故障范围。",
+    "distractors": [
+      "固定跟板不符合个体解剖。",
+      "一般不导致固定探测线影。",
+      "不能排除病因。",
+      ""
+    ],
+    "memory": "看伪影跟患者、跟板还是跟读出机。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-26",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "质控程序、数字影像与显示",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "DR 坏像素校正",
+    "stem": "平板上个别不响应的像素孤立分布，坏像素校正一般怎么处理？",
+    "options": [
+      "用已知坏点图及邻近像素估计替换",
+      "把人体组织改成同密度",
+      "无代价恢复该点原始真实数据",
+      "同时增加患者 mAs 必然修复全部"
+    ],
+    "answer": 0,
+    "explanation": "小范围可改善均匀性，过多或成带坏点仍可能需检修。",
+    "distractors": [
+      "",
+      "这是图像域处理。",
+      "插值只是估计。",
+      "坏点可能对曝光无反应。"
+    ],
+    "memory": "坏点校正靠识别与估计，成带异常需查设备。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-27",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "CT、DSA 和 MRI 质量控制",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 环形伪影质控",
+    "stem": "水模多次轴位都出现以旋转中心为中心的细环，首要考虑什么？",
+    "options": [
+      "探测通道响应或校准偏差",
+      "水模发生血管病变",
+      "所有环都因患者呼吸",
+      "只调整窗便消除硬件问题"
+    ],
+    "answer": 0,
+    "explanation": "旋转过程固定通道偏差映射为环，先依流程校准复测。",
+    "distractors": [
+      "",
+      "体模无生理病变。",
+      "均匀模体的固定圆环更指向系统。",
+      "显示不修复通道。"
+    ],
+    "memory": "固定环优先查 CT 探测器校准。",
+    "high": true,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-28",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "CT、DSA 和 MRI 质量控制",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 周边均匀性",
+    "stem": "圆柱均质体模外围几个 ROI 与中心均值比较，主要检查哪项？",
+    "options": [
+      "影像长度精度的唯一测试",
+      "CT 值空间均匀性",
+      "血管时相选择",
+      "球管冷却液颜色"
+    ],
+    "answer": 1,
+    "explanation": "同材料不同位置应近似一致，偏离可与校正、束硬化等相关。",
+    "distractors": [
+      "长度还需尺度模体。",
+      "",
+      "体模不涉及血流。",
+      "不是图像测量。"
+    ],
+    "memory": "同质材料中心与边缘应接近。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-29",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "CT、DSA 和 MRI 质量控制",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 层厚核验",
+    "stem": "质控测试用倾斜斜坡模体估计实际层厚，测量主要依据什么？",
+    "options": [
+      "以 FOV 代替层厚",
+      "重建切层对已知倾角条带的成像宽度",
+      "只看设备标称值无需测量",
+      "观察患者呼吸频率"
+    ],
+    "answer": 1,
+    "explanation": "由投影宽度和校准几何计算或读取层敏感度关系。",
+    "distractors": [
+      "FOV 是成像视野。",
+      "",
+      "质控要验证实际表现。",
+      "不能核验层厚。"
+    ],
+    "memory": "层厚可用已知几何的模体验证。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-30",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "CT、DSA 和 MRI 质量控制",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "DSA 路图功能",
+    "stem": "介入操作使用路图叠加时应留意什么？",
+    "options": [
+      "参考血管图与实时透视的位置是否匹配",
+      "旧路图可在任意体位永远有效",
+      "路图能替代实时监视",
+      "路图代表真实无辐射操作"
+    ],
+    "answer": 0,
+    "explanation": "患者或床位改变可使叠加失准，必要时更新参考图。",
+    "distractors": [
+      "",
+      "运动与几何改变会错配。",
+      "导管导丝仍需观察。",
+      "生成和透视仍可能有曝光。"
+    ],
+    "memory": "路图是一张导航参考，移动后重核对。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-31",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "CT、DSA 和 MRI 质量控制",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 几何质控",
+    "stem": "MRI 模体上两个已知间距点重建后测量偏差明显，优先评估什么？",
+    "options": [
+      "几何精度和梯度相关因素",
+      "确认患者过敏史",
+      "只改造影剂浓度",
+      "只改设备工作站语言"
+    ],
+    "answer": 0,
+    "explanation": "几何畸变可与梯度非线性、B0、序列及模体定位有关。",
+    "distractors": [
+      "",
+      "与模体测距偏差无关。",
+      "不解决空间坐标误差。",
+      "界面语言不能修正几何畸变。"
+    ],
+    "memory": "几何质控用已知长度做比较。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-32",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "CT、DSA 和 MRI 质量控制",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 鬼影质控",
+    "stem": "均匀模体重复出现相位方向复制影，最合理措施是什么？",
+    "options": [
+      "按质控方案核对序列条件并排查编码或设备异常",
+      "认定每次都因患者移动",
+      "先提高所有扫描 SAR",
+      "称鬼影为真实病灶"
+    ],
+    "answer": 0,
+    "explanation": "模体没有呼吸，不能直接用患者运动解释全部重复鬼影。",
+    "distractors": [
+      "",
+      "模体试验无患者。",
+      "无关且可能带来安全风险。",
+      "与模体检查目的不符。"
+    ],
+    "memory": "模体鬼影排设备和序列稳定性。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-33",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "CT、DSA 和 MRI 质量控制",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "矩阵与放大显示",
+    "stem": "用工作站插值放大低分辨率 MR 图后，为什么不等于实际获得更高分辨率？",
+    "options": [
+      "像素估计必是原有组织信号",
+      "改变患者组织对比",
+      "会自动提高场强",
+      "插值填入估计值，没有增加独立采样"
+    ],
+    "answer": 3,
+    "explanation": "可使显示平滑，但不能恢复未采集的高空间频率结构。",
+    "distractors": [
+      "插值不是真实采样。",
+      "只改显示或重建。",
+      "软件不能改变磁场。",
+      ""
+    ],
+    "memory": "放大显示不是扩大真实采样信息。",
+    "high": false,
+    "ref": "ctq",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-34",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "contrast",
+    "focus": "碘、钡与钆对比剂",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "同类对比剂风险沟通",
+    "stem": "既往碘增强曾严重反应，复查时哪项处理更合适？",
+    "options": [
+      "核对剂名与反应细节并请医师定替代或预案",
+      "只看是否对海鲜过敏",
+      "把风险信息删掉避免患者紧张",
+      "预处理后一律无需抢救准备"
+    ],
+    "answer": 0,
+    "explanation": "同类既往严重反应是重要风险，B 超、平扫或其他方式可在适应证允许时考虑。",
+    "distractors": [
+      "",
+      "不能替代同类既往史。",
+      "破坏安全信息。",
+      "仍可能有突破反应。"
+    ],
+    "memory": "先核同类反应史，评估替代与应急预案。",
+    "high": true,
+    "ref": "sanji-acr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-35",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "contrast",
+    "focus": "碘、钡与钆对比剂",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "钆与 T1 信号",
+    "stem": "常用钆对比剂产生强化在合适 T1 加权序列上的主要机制是什么？",
+    "options": [
+      "使水的化学组成变成脂肪",
+      "完全不影响弛豫",
+      "缩短周围水质子的 T1",
+      "直接向探测器发射诊断 X 线"
+    ],
+    "answer": 2,
+    "explanation": "顺磁性影响局部弛豫，在适用浓度和参数下使 T1 信号升高；高浓度也可有 T2* 等效应。",
+    "distractors": [
+      "不是分子替换过程。",
+      "正是以弛豫变化发挥对比。",
+      "",
+      "MR 钆剂不以此探测。"
+    ],
+    "memory": "钆增强多看 T1 缩短，剂量与序列均影响信号。",
+    "high": false,
+    "ref": "sanji-acr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-36",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "contrast",
+    "focus": "碘、钡与钆对比剂",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "顺磁性钆制剂形态",
+    "stem": "临床常用钆剂中的钆通常以何种化学形式使用？",
+    "options": [
+      "大量游离钆离子直接用作普通液体",
+      "以常规钡盐混入补磁",
+      "全部为放射性同位素",
+      "与配体结合的螯合物"
+    ],
+    "answer": 3,
+    "explanation": "螯合降低游离钆暴露，不同制剂需按适应证和风险分组评估。",
+    "distractors": [
+      "游离钆毒性风险不同。",
+      "钡盐不是通用 MR 钆制剂。",
+      "临床 MRI 常用钆剂不依赖放射衰变。",
+      ""
+    ],
+    "memory": "钆有螯合配体，制剂之间不可默认等同。",
+    "high": false,
+    "ref": "sanji-acr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-37",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "contrast",
+    "focus": "碘、钡与钆对比剂",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 增强减影",
+    "stem": "为何本底 T1 高信号病灶可能需要同体位增强前后比较或减影？",
+    "options": [
+      "增强后亮就一定注药进入病灶",
+      "任何减影绝不会有运动误差",
+      "本底亮度易与真正强化混淆",
+      "只依赖 CT 窗宽"
+    ],
+    "answer": 2,
+    "explanation": "准确配准的前后比较可分辨实际信号升高，运动错配可造成假强化。",
+    "distractors": [
+      "原先即亮可能不强化。",
+      "配准不良可产生假象。",
+      "",
+      "MRI 无此 HU 映射应用。"
+    ],
+    "memory": "T1 原先已亮，先对照增强前后。",
+    "high": false,
+    "ref": "sanji-acr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-38",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "contrast",
+    "focus": "碘、钡与钆对比剂",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "肝胆特异性钆剂",
+    "stem": "肝胆期正常肝实质相对变亮，基础机制是什么？",
+    "options": [
+      "所有钆均只从胆汁排泄",
+      "只等于延长 TR 的效果",
+      "功能性肝细胞摄取并参与胆汁排泄",
+      "代表任意病灶均摄取"
+    ],
+    "answer": 2,
+    "explanation": "特定制剂有肝细胞转运特点，表现受肝功能和剂型及时间影响。",
+    "distractors": [
+      "普通细胞外剂以肾排泄等为主。",
+      "涉及体内药代与转运。",
+      "",
+      "病灶功能和成分可不同。"
+    ],
+    "memory": "先确认剂型，肝胆期看肝细胞功能与转运。",
+    "high": false,
+    "ref": "sanji-acr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-39",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "contrast",
+    "focus": "碘、钡与钆对比剂",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "对比剂外渗检查",
+    "stem": "高压注射处疼痛肿胀，应重点记录哪组肢体信息？",
+    "options": [
+      "只记录注射员班次",
+      "局部痛肿与皮肤、感觉、活动和远端灌注",
+      "只测肢体长度",
+      "只保存增强图像"
+    ],
+    "answer": 1,
+    "explanation": "严重损伤可迟发，单凭外渗体积不足判定严重度。",
+    "distractors": [
+      "不反映严重度。",
+      "",
+      "评估缺少神经血管状态。",
+      "不能代替体检。"
+    ],
+    "memory": "外渗停注并查神经血管状态。",
+    "high": false,
+    "ref": "sanji-acr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-40",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "MR 安全、图像质量与同步",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MR 噪声与矩阵",
+    "stem": "同视野、层厚和其他条件，增加平面矩阵通常如何影响每像素信噪比？",
+    "options": [
+      "必然升高",
+      "完全与体素无关",
+      "通常降低",
+      "等同降低主场强度"
+    ],
+    "answer": 2,
+    "explanation": "像素变小，体素内参与信号的质子数量减少，空间分辨率潜力提高。",
+    "distractors": [
+      "信号体积缩小，不支持固定增长。",
+      "体素体积影响可接收信号。",
+      "",
+      "矩阵调整不会改 B0。"
+    ],
+    "memory": "小像素更精细，但往往要付信噪比代价。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-41",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "MR 安全、图像质量与同步",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MR 呼吸采集同步",
+    "stem": "无法长时间屏气时，呼吸触发技术主要做什么？",
+    "options": [
+      "停止患者自主呼吸",
+      "在可监测的呼吸周期特定阶段采集",
+      "只改变纵向 T1 数值",
+      "让膈肌在软件中物理静止"
+    ],
+    "answer": 1,
+    "explanation": "降低呼吸运动错配，可能延长扫描且依赖规律呼吸。",
+    "distractors": [
+      "只做信号同步。",
+      "",
+      "不会改组织 T1。",
+      "可减轻伪影，不是物理固定。"
+    ],
+    "memory": "呼吸触发选呼吸相位，不要求所有人同一屏气时长。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-42",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "MR 安全、图像质量与同步",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 心电门控 R 波",
+    "stem": "心电门控采集经常用什么作为心动周期触发参考？",
+    "options": [
+      "R 波",
+      "病房时钟每分钟刻度",
+      "呼吸周期最低点作为唯一起点",
+      "只有 T 波末端绝对可靠"
+    ],
+    "answer": 0,
+    "explanation": "R 波明显并与心室激动相关，可用于相位计时；需检查漏触发、磁流体效应等。",
+    "distractors": [
+      "",
+      "与患者实际心律无实时锁定。",
+      "为呼吸同步相关。",
+      "同一患者与设备并非如此。"
+    ],
+    "memory": "R 波用于同步，实际须查触发质量。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-43",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "MR 安全、图像质量与同步",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 流空伪影区别",
+    "stem": "血流在常规 SE 可能因移出切层而显暗，对孔道暗信号应怎样解读？",
+    "options": [
+      "只凭暗就诊断闭塞",
+      "先结合序列、流速与另平面确认",
+      "只改患者体温",
+      "所有血管在 MR 上必高亮"
+    ],
+    "answer": 1,
+    "explanation": "正常流空是物理效应，不必然代表狭窄或血栓。",
+    "distractors": [
+      "缺少解剖和序列对照。",
+      "",
+      "不能用于解释序列机制。",
+      "与序列和流动机制有关。"
+    ],
+    "memory": "暗血管先分流空、技术条件与真正异常。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-44",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "MR 安全、图像质量与同步",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 靶区 FOV",
+    "stem": "MRI 目标区域落在所设相位 FOV 之外，为什么图像中可能出现另一侧组织叠入？",
+    "options": [
+      "外组织扩散进入靶区组织",
+      "反相位一定将组织移到另一侧",
+      "只要改患者 ID 就可改善",
+      "采样不足可产生相位方向折叠"
+    ],
+    "answer": 3,
+    "explanation": "过小 FOV、相位编码方向和屏外组织所处位置共同影响混叠。",
+    "distractors": [
+      "为重建映射异常。",
+      "脂水相位效应不同。",
+      "与空间采集无关。",
+      ""
+    ],
+    "memory": "采集 FOV 不够，先查相位折叠。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-3-45",
+    "junior": "206",
+    "subject": "专业知识",
+    "unit": "quality",
+    "focus": "MR 安全、图像质量与同步",
+    "chapter": 0,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 磁敏感图像比较",
+    "stem": "同一区域 GRE 上信号丢失而较短 TE 的 FSE 明显减轻，最合理的解释是什么？",
+    "options": [
+      "FSE 把所有金属从体内取出",
+      "两序列对局部磁场不均匀敏感性不同",
+      "GRE T1 必为零",
+      "可按信号丢失直接测金属大小"
+    ],
+    "answer": 1,
+    "explanation": "常规 GRE 更受 T2* 影响，重聚脉冲及较短 TE 有助减少相关失相。",
+    "distractors": [
+      "未改变实物。",
+      "",
+      "这不是组织 T1 消失。",
+      "可出现 blooming，不能简单等同。"
+    ],
+    "memory": "伪影强度随序列改变，勿直接等同实物尺度。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-01",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "摄影术语、胸腹与头颅体位",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "PA 胸片中心线",
+    "stem": "标准成人立位 PA 胸片中心线通常对准哪个大致水平？",
+    "options": [
+      "T7 水平的胸部正中",
+      "剑突以下直指脐部",
+      "颈椎 C2 水平",
+      "刻意偏向任一肺尖"
+    ],
+    "answer": 0,
+    "explanation": "常选肩胛下角附近相应水平并确认包括肺尖和两侧肋膈角，按个体和设备调整。",
+    "distractors": [
+      "",
+      "靶点过低，易遗漏肺尖。",
+      "此高度过高，不能覆盖常规胸片中心。",
+      "常规双肺投照应以正中为主。"
+    ],
+    "memory": "常规 PA 胸片中心约 T7，兼查覆盖。",
+    "high": true,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-02",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "摄影术语、胸腹与头颅体位",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "胸片肩胛骨外移",
+    "stem": "立位 PA 胸片令肩前旋并使肘向前，主要改善哪一问题？",
+    "options": [
+      "把心脏拉直变为圆形",
+      "减少全部肋骨重叠",
+      "让肩胛骨尽量退出肺野",
+      "只改变球管射线谱"
+    ],
+    "answer": 2,
+    "explanation": "肩前旋改变肩胛骨投影，有助减少与肺实质重叠。",
+    "distractors": [
+      "未改变基本心脏解剖。",
+      "肋骨仍属于胸壁投影。",
+      "",
+      "体位不调高压发生器。"
+    ],
+    "memory": "PA 肩向前，肩胛骨离肺野。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-03",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "摄影术语、胸腹与头颅体位",
+    "chapter": 4,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "胸部摄影曝光时间",
+    "stem": "呼吸困难且短时屏气的患者需胸片，何种曝光策略更能减少运动模糊？",
+    "options": [
+      "一律延长曝光时间",
+      "只放大显示窗口",
+      "一律显著增加所有设置",
+      "在所需剂量和设备范围内选较短曝光时间"
+    ],
+    "answer": 3,
+    "explanation": "尽量缩短光子积分时间，并配合合适 mA、明确口令和体位稳定。",
+    "distractors": [
+      "可能增加运动模糊。",
+      "无法纠正实际曝光运动。",
+      "应根据图像任务优化。",
+      ""
+    ],
+    "memory": "短时间控运动，同时管控曝光量和剂量。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-04",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "摄影术语、胸腹与头颅体位",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "鼻窦 Waters 体位",
+    "stem": "在标准 Waters 投照中抬高下巴的主要影像意图是什么？",
+    "options": [
+      "让下颌骨一定挡住全部鼻窦",
+      "把图像变成断层采集",
+      "让岩骨嵴尽量投影在上颌窦下方",
+      "让球管电压降低"
+    ],
+    "answer": 2,
+    "explanation": "减少颞骨岩部与上颌窦重叠；应按具体方案对齐参考线和中心线。",
+    "distractors": [
+      "与目的相反。",
+      "仍是平片投影。",
+      "",
+      "体位不会自动改变发生器技术。"
+    ],
+    "memory": "Waters 用下巴抬高减少岩骨与上颌窦重叠。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-05",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "摄影术语、胸腹与头颅体位",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "Caldwell 轴向角度",
+    "stem": "典型 Caldwell 颅骨 PA 轴位常采用怎样的中心线方向？",
+    "options": [
+      "约向头侧倾 45°且经胸骨出射",
+      "垂直照射肩胛骨",
+      "沿下肢长轴进入膝关节",
+      "约向足侧倾 15°并经鼻根附近出射"
+    ],
+    "answer": 3,
+    "explanation": "常用入射和出射关系依眶耳基线与探测器定位，临床体位需按协议。",
+    "distractors": [
+      "位置、方向均不符合。",
+      "不属颅骨 Caldwell。",
+      "部位无关。",
+      ""
+    ],
+    "memory": "经典 Caldwell 为 PA 足侧约 15°，认鼻根出射。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-06",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "摄影术语、胸腹与头颅体位",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "腹部仰卧正位定位",
+    "stem": "常规成人仰卧 KUB 以显示尿路和腹部范围，中心线常约取何标志水平？",
+    "options": [
+      "肩锁关节水平",
+      "踝关节内踝水平",
+      "任意一侧腹壁最外缘",
+      "两髂嵴连线附近的正中"
+    ],
+    "answer": 3,
+    "explanation": "摆位后查覆盖肾区至耻骨联合，体型较长时按方案分片。",
+    "distractors": [
+      "过高且非腹部。",
+      "远低于常规腹部照射中心。",
+      "不利中线及双侧覆盖。",
+      ""
+    ],
+    "memory": "KUB 常取髂嵴水平，覆盖比固定点更重要。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-07",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "脊柱、骨盆、四肢及关节摄影",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "骨盆 AP 与投影对称",
+    "stem": "骨盆正位片检查旋转，常看哪组标志？",
+    "options": [
+      "只以屏幕曝光指数判断",
+      "两侧闭孔及髂翼对称、骶尾与耻骨联合相对居中",
+      "必须使用侧标在屏幕中心",
+      "一定看上腹胃泡"
+    ],
+    "answer": 1,
+    "explanation": "这些几何标志结合体型和解剖变异可提示旋转。",
+    "distractors": [
+      "曝光指数不反映左右旋转。",
+      "",
+      "侧标不能判定骨盆旋转。",
+      "范围和标志不适用。"
+    ],
+    "memory": "骨盆 AP 查闭孔、髂翼、骶尾中线。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-08",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "脊柱、骨盆、四肢及关节摄影",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "髋部创伤避免旋转",
+    "stem": "疑股骨颈骨折时，计划取侧位应优先考虑什么？",
+    "options": [
+      "避免强行内外旋患肢，可按方案使用水平束侧位",
+      "患者必须做蛙式侧位",
+      "在疼痛大时更用力扭脚",
+      "常规 CT 前摆位可完全忽略患肢"
+    ],
+    "answer": 0,
+    "explanation": "保持固定，既获取侧向信息又减少移位风险。",
+    "distractors": [
+      "",
+      "通常需明显屈髋外展，疑骨折不宜强迫。",
+      "可能加重损伤。",
+      "创伤保护仍适用。"
+    ],
+    "memory": "疑髋部骨折不能为标准位强行旋转。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-09",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "脊柱、骨盆、四肢及关节摄影",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "肩胛 Y 位",
+    "stem": "肩胛 Y 位中用于定位肱骨头是否脱位的参考中心是什么？",
+    "options": [
+      "肩胛盂投影处",
+      "胸锁关节",
+      "尺骨鹰嘴",
+      "胫骨平台"
+    ],
+    "answer": 0,
+    "explanation": "正常肱骨头通常与 Y 字交汇处的关节盂重叠，移位方向辅助定位。",
+    "distractors": [
+      "",
+      "近胸骨，非盂肱关节。",
+      "位于肘。",
+      "位于膝。"
+    ],
+    "memory": "肩胛 Y 位对照肱骨头与 Y 的交点。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-10",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "脊柱、骨盆、四肢及关节摄影",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "腕关节中心线",
+    "stem": "常规成人腕正位投影的中心并非指尖，通常选择哪里？",
+    "options": [
+      "腕中部或中腕关节附近",
+      "最远端指间关节",
+      "肱骨中段",
+      "两肩间正中"
+    ],
+    "answer": 0,
+    "explanation": "按协议对准靶区以覆盖腕骨和邻接桡尺骨远端、掌骨近端。",
+    "distractors": [
+      "",
+      "易漏腕骨。",
+      "既偏离部位又改变几何。",
+      "与局部摄影无关。"
+    ],
+    "memory": "腕片中心取腕中，查看腕骨和邻近关节。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-11",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "脊柱、骨盆、四肢及关节摄影",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "负重膝片",
+    "stem": "询问为什么需要负重膝正位片，哪项解释较准确？",
+    "options": [
+      "负重能直接显示滑膜病理",
+      "所有膝伤均应要求独自负重",
+      "负重不改变关节力学",
+      "负重可显示承载时关节间隙变化"
+    ],
+    "answer": 3,
+    "explanation": "对退变负荷评估有帮助，创伤或不能站立时不能强行采用。",
+    "distractors": [
+      "仍需其他证据。",
+      "可能不安全。",
+      "负载正是这一检查目的。",
+      ""
+    ],
+    "memory": "负重片看承载时的间隙，先核是否可安全站立。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-12",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "造影、乳腺和 DR 操作",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "碘造影泌尿系显示",
+    "stem": "传统静脉尿路造影中集合系统为何会逐渐显影？",
+    "options": [
+      "仅肾脏发出的电磁波改变",
+      "直接使输尿管肌肉变成钙化",
+      "注药瞬间全部尿路必均匀显影",
+      "碘剂经肾处理进入尿液"
+    ],
+    "answer": 3,
+    "explanation": "时序反映排泄和通畅性，检查适应证与现行替代技术需分别考虑。",
+    "distractors": [
+      "靠含碘尿液衰减升高。",
+      "非增强机制。",
+      "需要时间，病理和肾功能可改变。",
+      ""
+    ],
+    "memory": "尿路显影依排泄和时间。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-13",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "造影、乳腺和 DR 操作",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "乳腺 MLO 后方结构",
+    "stem": "乳腺内外斜位 MLO 的质量检查为什么要关注胸大肌和乳房下皱襞？",
+    "options": [
+      "可辅助判断后方乳腺组织是否纳入",
+      "胸大肌是唯一诊断对象",
+      "见到肌肉就不需检查其他标志",
+      "乳房下皱襞必须被裁掉"
+    ],
+    "answer": 0,
+    "explanation": "典型质量评价还看乳头、皱褶和整体组织覆盖，依解剖条件综合。",
+    "distractors": [
+      "",
+      "主要观察乳腺。",
+      "图像质量需多项证据。",
+      "其可帮助判断覆盖。"
+    ],
+    "memory": "MLO 查后缘和下皱襞，综合组织覆盖。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-14",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "xray",
+    "focus": "造影、乳腺和 DR 操作",
+    "chapter": 4,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "DR 多图拼接",
+    "stem": "长下肢 DR 拼接时，采集各段之间技术上最重要的条件之一是什么？",
+    "options": [
+      "各段任意换侧与站姿",
+      "体位保持一致并保留足够相邻重叠区",
+      "采集之间完全无重叠才好",
+      "可忽略最终测量尺度"
+    ],
+    "answer": 1,
+    "explanation": "避免错接和尺度偏差，必要时使用标尺并复核关节轴线。",
+    "distractors": [
+      "会变形或错配。",
+      "",
+      "不利于正确拼接。",
+      "长轴测量依赖尺度正确。"
+    ],
+    "memory": "拼接查重叠、姿势和尺度。",
+    "high": false,
+    "ref": "junior-pos",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-15",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "ct",
+    "focus": "CT 平扫、增强、定位与部位检查",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 平扫与增强鉴别",
+    "stem": "一个肾灶平扫就显示较高密度，判断是否真正强化应怎么做？",
+    "options": [
+      "增强图只要亮就宣布有强化",
+      "只看增强后单幅截图颜色",
+      "比较相同位置、条件下增强前后 CT 值并考虑误差",
+      "原有高密度必不强化"
+    ],
+    "answer": 2,
+    "explanation": "本底出血或蛋白可较高，使用合适 ROI 及系列对照可减少误判。",
+    "distractors": [
+      "忽视本底。",
+      "色阶映射可能差异。",
+      "",
+      "病灶可在高本底上进一步升高。"
+    ],
+    "memory": "CT 强化看前后差值与采集条件。",
+    "high": true,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-16",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "ct",
+    "focus": "CT 平扫、增强、定位与部位检查",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CTA 定位跟踪阈值",
+    "stem": "进行主动脉 CTA 时，自动追踪 ROI 应优先安置在哪里？",
+    "options": [
+      "置于骨皮质",
+      "按方案置于预定动脉的通畅管腔并避开钙化与壁",
+      "放在皮下脂肪",
+      "只圈胃腔"
+    ],
+    "answer": 1,
+    "explanation": "动态达到阈值可触发后续延迟；ROI 错置会导致时相误判。",
+    "distractors": [
+      "高本底可能误触发。",
+      "",
+      "不能代表血管注药到达。",
+      "与动脉对比剂时序无关。"
+    ],
+    "memory": "追踪选目标血管腔，躲壁、钙化和血栓。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-17",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "ct",
+    "focus": "CT 平扫、增强、定位与部位检查",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "CT 胸部薄层结节评估",
+    "stem": "只有较厚的 CT 重建层可能怎样影响小肺结节测量？",
+    "options": [
+      "部分容积效应增大、边缘和尺寸估计可偏差",
+      "所有结节尺寸必准确不变",
+      "只改变电子报告排版",
+      "直接使结节生长"
+    ],
+    "answer": 0,
+    "explanation": "若已有合适原始数据可优先补薄层重建，避免不必要再扫描。",
+    "distractors": [
+      "",
+      "边缘可受层厚影响。",
+      "实际层敏感性改变。",
+      "成像参数不改变病变。"
+    ],
+    "memory": "结节随访尽量比可比的薄层和参数。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-18",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "ct",
+    "focus": "CT 平扫、增强、定位与部位检查",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "眼眶 CT 骨壁",
+    "stem": "眼眶创伤后评估眶底骨缺损与软组织疝，应优先如何组合图像？",
+    "options": [
+      "用薄层骨窗与软组织窗，并查看冠状重建",
+      "只看窗位极高的骨窗",
+      "只看头颅定位像",
+      "只依赖体积渲染判定嵌顿"
+    ],
+    "answer": 0,
+    "explanation": "骨窗显骨缺损，软组织窗看脂肪和肌肉，冠状面便于评估眶底。",
+    "distractors": [
+      "",
+      "可能低估软组织问题。",
+      "不足以判定眶底。",
+      "临床和源图仍重要。"
+    ],
+    "memory": "眶底骨壁看骨窗，周围组织另看软组织窗。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-19",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "ct",
+    "focus": "CT 平扫、增强、定位与部位检查",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "颞骨薄层方案",
+    "stem": "显示中耳听小骨及骨迷路，CT 技术首要考虑哪项？",
+    "options": [
+      "只用高 mAs 厚层软组织核",
+      "只观察三维模型外表面",
+      "高空间分辨率薄层及适当骨重建",
+      "放宽目标至全身一套方案"
+    ],
+    "answer": 2,
+    "explanation": "细小结构易被厚层部分容积隐藏，MPR 须顺目标走向。",
+    "distractors": [
+      "剂量增加不能代替高空间采样。",
+      "微结构可能漏显。",
+      "",
+      "不利精细局部细节。"
+    ],
+    "memory": "细骨结构重分辨率，重建跟实际走向。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-20",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "ct",
+    "focus": "CT 平扫、增强、定位与部位检查",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "肾囊性病灶 ROI",
+    "stem": "定量比较肾囊性病灶不同相位时，ROI 应注意哪项？",
+    "options": [
+      "圈住病灶及大片肾皮质",
+      "每期换任意不同角落",
+      "只取单个最高噪声像素",
+      "避开边缘、分隔和强化邻近组织"
+    ],
+    "answer": 3,
+    "explanation": "部分容积和错位可造成假强化，比较相应均质区。",
+    "distractors": [
+      "会混入高强化组织。",
+      "不可精确对应同位点。",
+      "容易误判。",
+      ""
+    ],
+    "memory": "ROI 取代表区，前后配准并避边。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-21",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "ct",
+    "focus": "CT 平扫、增强、定位与部位检查",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "冠脉 CTA 心动相位",
+    "stem": "复核冠脉 CTA 显示局段被搏动模糊时，哪一种补救可先考虑？",
+    "options": [
+      "如已有门控数据，选择运动较小的另一相位重建",
+      "给屏幕调亮即可恢复细节",
+      "令所有节段固定用同一相位",
+      "删除受影响结果"
+    ],
+    "answer": 0,
+    "explanation": "不同血管与心率的静息期可能不同，不应不查数据就重扫。",
+    "distractors": [
+      "",
+      "运动导致的空间信息丢失不能靠亮度修复。",
+      "最佳相位会变化。",
+      "应保留及说明检查局限。"
+    ],
+    "memory": "先看可用相位，再决定是否需额外检查。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-22",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "ct",
+    "focus": "CT 平扫、增强、定位与部位检查",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "颈椎 CT 金属伪影方案",
+    "stem": "颈椎内固定术后 CT，金属条纹遮挡邻近骨时，重建可先试什么？",
+    "options": [
+      "仅凭校正图判定一切",
+      "后处理完全消除所有金属影响",
+      "比较适用金属伪影减少重建与标准图像",
+      "对不适用部位盲目增加扫描范围"
+    ],
+    "answer": 2,
+    "explanation": "校正可能引入新伪影，需双套对照并核医学任务。",
+    "distractors": [
+      "可能出现人工结构。",
+      "不应承诺。",
+      "",
+      "未针对问题。"
+    ],
+    "memory": "金属重建有利有弊，与原图对照。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-23",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "ct",
+    "focus": "CT 平扫、增强、定位与部位检查",
+    "chapter": 2,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "小儿 CT 核对",
+    "stem": "小体型儿童使用成人常规 CT 协议有什么主要问题？",
+    "options": [
+      "小体型不会吸收射线",
+      "成人协议总有最佳剂量",
+      "可能造成不必要曝光，需要按体型和任务选儿童适用方案",
+      "只换文件命名即可"
+    ],
+    "answer": 2,
+    "explanation": "图像质量、管电压、AEC 和覆盖应适配。",
+    "distractors": [
+      "仍会受照。",
+      "儿童敏感度及体型不同。",
+      "",
+      "应改变适用的采集参数和范围。"
+    ],
+    "memory": "儿童方案按体型和任务优化。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-24",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "ct",
+    "focus": "CT 平扫、增强、定位与部位检查",
+    "chapter": 2,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "CT 运动伪影补救",
+    "stem": "较长扫描过程中患者无法遵循屏气，未必立即重做整套，首选怎样评估？",
+    "options": [
+      "每次全部重做同样方案",
+      "不看源图只调整颜色",
+      "判断哪些图像可诊断，选局部补扫或调整更短协议",
+      "强迫不能耐受者继续"
+    ],
+    "answer": 2,
+    "explanation": "补救范围和动作应按临床需要、剂量和患者状态。",
+    "distractors": [
+      "可能重复失败和额外剂量。",
+      "不能判断诊断充分性。",
+      "",
+      "不利安全。"
+    ],
+    "memory": "先看缺什么，再最小范围补救。",
+    "high": false,
+    "ref": "sanji-rad",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-25",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 检查准备与安全",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MR 条件性植入物",
+    "stem": "器械标签为 MR Conditional，意味着什么？",
+    "options": [
+      "在明确场强、RF、线圈、位置等条件满足时可安全使用",
+      "任何 MRI 条件都可",
+      "属于 MR Unsafe 等义",
+      "只核对患者体温即可"
+    ],
+    "answer": 0,
+    "explanation": "必须按具体标识及院内流程评估，不能由一个设备条件推广至其他设备。",
+    "distractors": [
+      "",
+      "标签明确含条件。",
+      "分类不同。",
+      "核心是设备和扫描条件。"
+    ],
+    "memory": "条件安全逐项验证，不是一张通行证。",
+    "high": true,
+    "ref": "safety",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-26",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 检查准备与安全",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "可疑眼内金属异物",
+    "stem": "有金属打磨后眼部伤史且不清楚是否遗留异物，MRI 前优先怎样做？",
+    "options": [
+      "患者眼不痛就能进入",
+      "戴普通眼罩抵挡磁力",
+      "按安全流程调查并在需要时用适当影像排除高风险异物",
+      "任选 GRE 作为首个探测序列"
+    ],
+    "answer": 2,
+    "explanation": "眼内铁磁异物可能移位造成严重损伤，不能试扫代替筛查。",
+    "distractors": [
+      "症状不能排除残留。",
+      "无防护效果。",
+      "",
+      "不可用试扫替代风险评估。"
+    ],
+    "memory": "可疑眼内金属先核实，明确再决定 MRI。",
+    "high": false,
+    "ref": "safety",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-27",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 检查准备与安全",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "无反应患者 MR 筛查",
+    "stem": "病人无法回答金属或植入问题，扫描前怎样做？",
+    "options": [
+      "自觉无法回答就默认为阴性",
+      "先推入扫描间再联系家属",
+      "所有这种患者均无任何可替代检查",
+      "通过既往记录、知情人及必要检查按本院规定完成筛查"
+    ],
+    "answer": 3,
+    "explanation": "无法陈述时需替代核实路径，由授权人员评估紧急性和条件。",
+    "distractors": [
+      "可能遗漏危险。",
+      "顺序不安全。",
+      "仍有其他影像或正式评估方式。",
+      ""
+    ],
+    "memory": "无法回答时查病历与多来源资料，不能默认通过。",
+    "high": false,
+    "ref": "safety",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-28",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 检查准备与安全",
+    "chapter": 1,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "步入式筛查遗漏",
+    "stem": "发现患者换衣后仍有藏在口袋中的手机，靠近磁体前应怎样做？",
+    "options": [
+      "关闭飞行模式就可带入",
+      "只把屏幕调亮",
+      "用普通衣物包裹以屏蔽磁场",
+      "暂停进入并按安全流程移除未批准物品"
+    ],
+    "answer": 3,
+    "explanation": "手机含磁性和导电部件，还可能造成损坏或伪影。",
+    "distractors": [
+      "网络设置与 MR 安全不同。",
+      "不改变材料。",
+      "不能可靠防护。",
+      ""
+    ],
+    "memory": "衣物、口袋、贴附和体内器械都要查。",
+    "high": false,
+    "ref": "safety",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-29",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 应用技术和部位检查",
+    "chapter": 1,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "脑 MRI 扩散配对",
+    "stem": "疑急性缺血，技师核对脑 MRI 时为何应确保 DWI 和 ADC 都已重建？",
+    "options": [
+      "两者结合可区分受限与 T2 穿透等",
+      "ADC 只是图像放大比例",
+      "DWI 高全部代表栓塞",
+      "ADC 意味着再次增强注药"
+    ],
+    "answer": 0,
+    "explanation": "典型受限常 DWI 高且 ADC 低，高 DWI 单独不能作结论。",
+    "distractors": [
+      "",
+      "反映表观弥散系数。",
+      "存在穿透与其他病因。",
+      "通常由扩散加权数据计算。"
+    ],
+    "memory": "扩散要配对查看 DWI 与 ADC。",
+    "high": true,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-30",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 应用技术和部位检查",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "脊柱仰卧定位",
+    "stem": "评估相邻节段椎间盘与神经根，腰椎 MRI 为何常联合矢状与轴位？",
+    "options": [
+      "两者显示的信息完全相同",
+      "仅轴位不能获得任何信息",
+      "矢状位显示节段排列，轴位评估横断区室和神经结构",
+      "MIP 会自动代替所有平面"
+    ],
+    "answer": 2,
+    "explanation": "轴位可按诊断目的对椎间盘和可疑区域布置。",
+    "distractors": [
+      "视角和显示优势不同。",
+      "横断位为关键信息来源。",
+      "",
+      "投影会叠加结构。"
+    ],
+    "memory": "矢状定节段，轴位看侧隐窝、孔和椎管。",
+    "high": true,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-31",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 应用技术和部位检查",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "膝关节 MRI 三平面",
+    "stem": "为观察膝半月板和韧带，基础的扫描策略是什么？",
+    "options": [
+      "不查定位直接只扫一个大 FOV 平面",
+      "只需要患膝 CT 骨窗",
+      "用专用线圈、按关节轴线布置多平面并选组织对比",
+      "为了识别全选极厚层"
+    ],
+    "answer": 2,
+    "explanation": "不同结构走向不同，薄层和适当序列帮助识别。",
+    "distractors": [
+      "会漏掉关键走向与细节。",
+      "软组织评估并不等效。",
+      "",
+      "细结构受部分容积影响。"
+    ],
+    "memory": "关节查专线圈、方向、覆盖和序列。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-32",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 应用技术和部位检查",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "MRI 鞍区动态",
+    "stem": "小垂体病灶检查中，动态增强序列的目的是什么？",
+    "options": [
+      "让本底信号与增强无关",
+      "完全取代形态结构评估",
+      "只为获得膝部强化",
+      "显示腺体与病灶的早期增强时间差"
+    ],
+    "answer": 3,
+    "explanation": "薄层序列和精确时序有助识别，不能单靠一帧即诊断。",
+    "distractors": [
+      "本底和时相均影响结果。",
+      "仍需常规和对照序列。",
+      "部位不同。",
+      ""
+    ],
+    "memory": "动态增强看时序差，鞍区应薄层对准。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-33",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 应用技术和部位检查",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "内听道 MRI 序列选择",
+    "stem": "观察细小内听道神经与脑脊液边界时，哪个技术更合适？",
+    "options": [
+      "只用厚层全脑定位像",
+      "只做无关部位低分辨率扫描",
+      "单凭屏幕亮度判断神经",
+      "高分辨率三维重 T2 或适用稳态序列"
+    ],
+    "answer": 3,
+    "explanation": "脑脊液高信号有助勾画细神经走行，增强按问题另加。",
+    "distractors": [
+      "不能分辨细神经。",
+      "不能完成靶区任务。",
+      "分辨率和对比由采集提供。",
+      ""
+    ],
+    "memory": "内听道细神经需要高分辨率薄层。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-34",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 应用技术和部位检查",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "乳腺 MRI 技术准备",
+    "stem": "常规乳腺 MRI 让乳腺在专用线圈内自然下垂，通常用何种体位？",
+    "options": [
+      "站立受压贴平板",
+      "俯卧位",
+      "仰卧双乳尽量露在线圈外",
+      "只需患者自选站坐"
+    ],
+    "answer": 1,
+    "explanation": "专用双侧线圈减少胸壁压迫并便于充分覆盖，应调整摆位和患者耐受。",
+    "distractors": [
+      "更像常规乳腺 X 线摄影。",
+      "",
+      "降低合适接收覆盖。",
+      "需符合设备与序列设计。"
+    ],
+    "memory": "乳腺 MR 常俯卧专线圈，乳腺 X 线常压迫投影。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-35",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 应用技术和部位检查",
+    "chapter": 1,
+    "type": "A2",
+    "difficulty": "基础",
+    "topic": "腹部 MRI 屏气方案",
+    "stem": "患者可屏气约 12 秒但常规序列需更久，最实用的技术调整是什么？",
+    "options": [
+      "协调缩短单次屏气或选适用自由呼吸同步方案",
+      "增加单次屏气至 40 秒",
+      "忽略能力直接反复同样序列",
+      "把已糊图像裁剪到看不见"
+    ],
+    "answer": 0,
+    "explanation": "在可耐受的指令内避免运动，不能靠患者勉强保持超过能力。",
+    "distractors": [
+      "",
+      "反而容易失败。",
+      "可重复产生伪影。",
+      "不能恢复缺失信息。"
+    ],
+    "memory": "先测屏气能力，按耐受调整或用触发。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-36",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 应用技术和部位检查",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "盆腔 MRI 局部定向",
+    "stem": "对宫颈等倾斜结构做高分辨率评估，为什么可采用垂直于其长轴的斜轴位？",
+    "options": [
+      "斜轴位会改变患者真实解剖",
+      "所有病种都必须取同一倾角",
+      "减少斜切混合并清楚显示周围间隙",
+      "将层厚无限增大即可替代"
+    ],
+    "answer": 2,
+    "explanation": "按目标器官自身方向而非机械固定平面可更好评价边界。",
+    "distractors": [
+      "改变的只是采样平面。",
+      "应根据个体及靶区定向。",
+      "",
+      "厚层反而混合。"
+    ],
+    "memory": "按器官轴线定面，必要时用斜轴而非全套标准轴。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-37",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 应用技术和部位检查",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "肩 MRI 肌腱显示",
+    "stem": "观察冈上肌肌腱的完整走行，常用哪种定位思路？",
+    "options": [
+      "只沿面神经扫描",
+      "用隔行厚层仅覆盖上臂",
+      "只看打印缩略图",
+      "采用沿肌腱走向的斜冠状面并配合垂直平面"
+    ],
+    "answer": 3,
+    "explanation": "沿长轴看连续性，再用其他平面确认缺损，亦须关注魔角等。",
+    "distractors": [
+      "目标不符。",
+      "可能漏肩峰下与止点。",
+      "不足以评估细小肌腱。",
+      ""
+    ],
+    "memory": "长轴显示连续性，短轴交叉验证。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-38",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 应用技术和部位检查",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "反相位低信号确认",
+    "stem": "选择反相位和同相位同时扫描，判读肝内低信号时最直接的技术对照是什么？",
+    "options": [
+      "从两个不同身体部位选最暗点比对",
+      "在同一空间位置比较两次相位信号",
+      "只取其中一个任意回波",
+      "见暗即代表腹腔游离气"
+    ],
+    "answer": 1,
+    "explanation": "要避免窗变换、时间错位等干扰；材料不同需分别评估。",
+    "distractors": [
+      "不对应同组织。",
+      "",
+      "无法确认相位差。",
+      "反相位滴落有水脂相消等解释。"
+    ],
+    "memory": "同层同位比较，不以一幅暗图定病因。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-39",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "mr",
+    "focus": "MRI 应用技术和部位检查",
+    "chapter": 1,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "胸部 MRI 门控选择",
+    "stem": "胸部 MRI 的主要伪影来自周期性呼吸时，应优先考虑哪类同步？",
+    "options": [
+      "呼吸触发、导航或可耐受屏气",
+      "仅用 ECG 可抵消全部呼吸动",
+      "仅提高场强",
+      "只缩小显示窗"
+    ],
+    "answer": 0,
+    "explanation": "依问题选呼吸控制，心电同步主要针对心动周期。",
+    "distractors": [
+      "",
+      "不同生理周期。",
+      "并不直接控制呼吸运动。",
+      "采集错配仍在。"
+    ],
+    "memory": "胸部运动先找来源：呼吸或心跳。",
+    "high": false,
+    "ref": "mr",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-40",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "urgent",
+    "focus": "危急值、创伤、卒中和胸痛",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "联合创伤检查范围",
+    "stem": "多发创伤可能要用不止一个 CT 方案，制定范围时最合适是什么？",
+    "options": [
+      "所有创伤都只拍头部定位像",
+      "所有患者固定做全部扫描不考虑状态",
+      "由创伤团队按机制、生命体征和疑损部位协调",
+      "以患者身高单独决定"
+    ],
+    "answer": 2,
+    "explanation": "应平衡时效、必要覆盖与剂量，复核是否需要专门增强时相。",
+    "distractors": [
+      "无法满足不同伤情。",
+      "可能过度或失去时机。",
+      "",
+      "信息不足。"
+    ],
+    "memory": "创伤先分稳定性和范围，再协调对应方案。",
+    "high": false,
+    "ref": "stroke",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-41",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "urgent",
+    "focus": "危急值、创伤、卒中和胸痛",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "急性胸痛 CTA 问题",
+    "stem": "临床怀疑主动脉夹层与怀疑肺栓塞时，是否可以不加区别使用同一增强方案？",
+    "options": [
+      "任一静脉期都足够区分两个血管系统",
+      "先做一个默认扫描再问",
+      "二者完全不需要看对比时序",
+      "应先确认临床问题并匹配目标血管增强时相"
+    ],
+    "answer": 3,
+    "explanation": "解剖覆盖、采集时相和心脏运动控制需求不同。",
+    "distractors": [
+      "不保证目标充盈。",
+      "易漏诊、重复照射。",
+      "血管腔评价依赖合适强化。",
+      ""
+    ],
+    "memory": "不同靶血管需要相应时相和覆盖。",
+    "high": false,
+    "ref": "stroke",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-42",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "dsa",
+    "focus": "介入术前、血管识别和实时安全",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "DSA 术前核对",
+    "stem": "准备为一侧肢体做血管造影，何项术前确认最重要？",
+    "options": [
+      "只查设备灯亮就够",
+      "同名患者可用床号唯一核对",
+      "等穿刺之后核对侧别",
+      "核对患者、靶侧、适应证、同意、药物风险和团队准备"
+    ],
+    "answer": 3,
+    "explanation": "有创检查应按共同核查流程落实，并根据情况查止血风险。",
+    "distractors": [
+      "遗漏患者及操作风险。",
+      "错配风险仍高。",
+      "已错过阻断时机。",
+      ""
+    ],
+    "memory": "介入前必须完成身份、侧别与风险核对。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-43",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "dsa",
+    "focus": "介入术前、血管识别和实时安全",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "DSA 导丝与导管",
+    "stem": "常规血管介入中，导丝的基本作用是什么？",
+    "options": [
+      "独立替代置管后的全部注药功能",
+      "产生所有图像信号",
+      "提供引导路径供导管等器材前进",
+      "妨碍定位所以应盲目拔出"
+    ],
+    "answer": 2,
+    "explanation": "在透视监测下按规范使用，不能把阻力当成继续强推的理由。",
+    "distractors": [
+      "导管承担对应通道等功能。",
+      "由 X 线系统成像。",
+      "",
+      "器材操作须观察和确认。"
+    ],
+    "memory": "导丝引路，导管循路，透视监测安全。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-44",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "dsa",
+    "focus": "介入术前、血管识别和实时安全",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "DSA 颈动脉解剖",
+    "stem": "常见解剖中，颈内动脉在颈段与颈外动脉的一个区别是什么？",
+    "options": [
+      "颈内动脉固定在外侧且多支供应舌",
+      "二者都是静脉",
+      "只需要看显影颜色即可鉴别",
+      "颈内动脉颈段通常无分支"
+    ],
+    "answer": 3,
+    "explanation": "颈外动脉通常发出供应面颈等区域的多支，血管走行有变异。",
+    "distractors": [
+      "这一供应多来自颈外动脉。",
+      "均是动脉。",
+      "图像主要依据走行、分支和靶区。",
+      ""
+    ],
+    "memory": "颈段看分支，颈内通常无分支。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  },
+  {
+    "id": "junior-206-4-45",
+    "junior": "206",
+    "subject": "专业实践能力",
+    "unit": "dsa",
+    "focus": "介入术前、血管识别和实时安全",
+    "chapter": 5,
+    "type": "A1",
+    "difficulty": "基础",
+    "topic": "介入透视采集剂量",
+    "stem": "DSA 介入过程中，满足任务前提下可用什么办法减少非必要照射？",
+    "options": [
+      "只靠最后删除长透视片段",
+      "适当准直、缩短透视时间并选最低适用脉冲与采集速率",
+      "持续脚踏以不漏任何细节",
+      "只让患者调整衣物颜色"
+    ],
+    "answer": 1,
+    "explanation": "同时优化设备几何和防护，按任务保留关键图像。",
+    "distractors": [
+      "已经受照不变。",
+      "",
+      "不必要透视增加剂量。",
+      "无剂量作用。"
+    ],
+    "memory": "介入用最少必要透视和采集，准直与脉冲一起优化。",
+    "high": false,
+    "ref": "physics",
+    "source": {
+      "label": "原创模拟题",
+      "title": "初级放射医学技术 206 · 大纲定向练习"
+    }
+  }
+]

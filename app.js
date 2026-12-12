@@ -1,8 +1,8 @@
-import {chapters,types,sources,examModes,isWritten,validate,shuffle,stemKey,parseTable,chapterStats} from './model.js?v=20261212-sanji-1';
+import {chapters,types,sources,examModes,juniorSubjects,isWritten,validate,shuffle,stemKey,parseTable,chapterStats} from './model.js?v=20261212-junior-1';
 import {historyCoverage,normalizeHistory,priorities,suggestHistory} from './history.js';
 import {createStudyStore} from './study-store.js';
-import {encodeBackup,parseBackup,mergeBackup} from './backup.js?v=20261212-sanji-1';
-import {monitorOffline,downloadOffline} from './offline.js?v=20261212-sanji-1';
+import {encodeBackup,parseBackup,mergeBackup} from './backup.js?v=20261212-junior-1';
+import {monitorOffline,downloadOffline} from './offline.js?v=20261212-junior-1';
 const view = document.querySelector('#view');
 const nav = document.querySelector('#nav');
 const esc = x => String(x ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -22,7 +22,9 @@ const icons={
 };
 const icon = k => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${icons[k] || icons.book}"/></svg>`;
 const sessions=[
- {id:'all',title:'中级技师专项题库',icon:'book',desc:'376 复习主线',filter:q=>!q.historyId && q.difficulty!=='基础'},
+ {id:'junior206',title:'初级技师 206',icon:'book',desc:'优先复习 · 四个科目',filter:q=>q.junior==='206'},
+ {id:'junior104',title:'初级技士 104',icon:'target',desc:'基础补充 · 四个科目',filter:q=>q.junior==='104'},
+ {id:'all',title:'中级技师专项题库',icon:'book',desc:'376 · 进阶训练',filter:q=>!q.historyId && q.difficulty!=='基础'},
  {id:'sanji',title:'三基三严专项题库',icon:'cross',desc:'基本理论、基本知识、基本技能',filter:q=>!!q.sanji},
  {id:'mri',title:'MRI专项训练',icon:'mr',desc:'原理、临床与安全',filter:q=>q.chapter<2},
  {id:'pdf',title:'PDF资料专项训练',icon:'file',desc:'按文件和页码复习',filter:q=>q.source.label==='PDF改编题'},
@@ -38,12 +40,15 @@ const sessions=[
  {id:'knowledge',title:'知识点复习',icon:'book',desc:'直接查看解析与示意图'}
 ];
 const plans=[
- {day:'2026-12-12',name:'MRI 物理、序列、K 空间、压脂与伪影',goal:'复习 MRI 物理与优化，完成至少 30 题',href:'#day12',chapter:0,count:30},
- {day:'2026-12-13',name:'MRI 临床、安全、CT 与放射综合',goal:'完成临床与综合练习，至少 30 题',href:'#day13',chapter:null,count:30},
- {day:'2026-12-14',name:'模拟笔试、错题复刷与高频背诵',goal:'交卷 1 次，复刷待巩固错题并浏览对照表',href:'#exam',count:1},
- {day:'2026-12-15',name:'考试前快速浏览个人易错知识点',goal:'打开考前速记，重点看个人易错点',href:'#review',count:1}
+ {day:'2026-12-12',name:'206 初级 MRI 原理与读图',goal:'练习初级 MRI 原理、加权、序列与参数',href:'#day12',chapter:0,count:30},
+ {day:'2026-12-13',name:'206 初级检查技术与设备',goal:'复习 MRI 安全、CT、X 线体位和设备，以 104 补基础',href:'#day13',chapter:null,count:30},
+ {day:'2026-12-14',name:'206 模拟笔试、错题复刷与高频背诵',goal:'交卷 1 次，复刷错题并浏览初级必背考点',href:'#exam',count:1},
+ {day:'2026-12-15',name:'初级必背与个人易错点',goal:'快速浏览初级重点，优先看个人易错点',href:'#junior-review',count:1}
 ];
 const sanjiExamMode=5;
+const juniorExamModes={206:6,104:7,basis:8,mri:9};
+const juniorTargets={206:800,104:500};
+const isJuniorMRI=q=>q.junior && (q.unit==='mr' || q.chapter===0 || /钆|MRI/.test(q.topic));
 const weights=[35,25,15,10,10,5];
 let state = {records:{},stars:{},topics:{},custom:[],daily:{},practice:null,exam:null,exams:[]};
 let storageError = '';
@@ -58,7 +63,8 @@ let historyDraft=null;
 let offlineState={phase:'pending',done:0,total:0};
 let knowledgeFilters={search:'',chapter:'',page:1};
 let sanjiSections=[];
-let selectedExamMode=0;
+let juniorOutline=[];
+let selectedExamMode=juniorExamModes[206];
 const dateCN = (now=Date.now()) => new Date(now+8*3600*1000).toISOString().slice(0,10);
 const get = url => fetch(url).then(r=>{if(!r.ok) throw Error(url); return r.json();});
 const query = (selector,root=view) => root.querySelector(selector);
@@ -74,14 +80,14 @@ function save() {
 }
 const questions = () => [...bank,...state.custom];
 const byId = id => questions().find(q=>q.id===id);
-const pool = id => id==='day12'? questions().filter(q=>q.chapter===0) : id==='day13'? questions().filter(q=>q.chapter>0) : questions().filter(sessions.find(s=>s.id===id)?.filter || (()=>true));
+const pool = id => id==='day12'? questions().filter(q=>q.junior==='206' && isJuniorMRI(q)) : id==='day13'? questions().filter(q=>q.junior==='206' && ['专业知识','专业实践能力'].includes(q.subject)) : questions().filter(sessions.find(s=>s.id===id)?.filter || (()=>true));
 const topicStat = q => Object.hasOwn(state.topics,q.topic) ? state.topics[q.topic] : {};
 const weakTopics = () => Object.entries(state.topics).filter(([,x])=>x.wrong>0).sort((a,b)=>b[1].streak-a[1].streak || b[1].wrong/b[1].attempts-a[1].wrong/a[1].attempts || b[1].wrong-a[1].wrong);
-const navItems=[['home','复习首页','home'],['all','刷题题库','book'],['exam','模拟笔试','exam'],['wrong','错题本','wrong'],['stats','学习统计','stats'],['manage','题库管理','upload']];
+const navItems=[['home','复习首页','home'],['junior206','刷题题库','book'],['exam','模拟笔试','exam'],['wrong','错题本','wrong'],['stats','学习统计','stats'],['manage','题库管理','upload']];
 const route = () => location.hash.slice(1) || 'home';
 function render(focus=false) {
   const r=route();
-  const active=navItems.some(x=>x[0]===r)?r:(r==='quiz' || r.startsWith('history') || r.startsWith('knowledge') || r==='sanji-review' || sessions.some(s=>s.id===r))?'all':'home';
+  const active=navItems.some(x=>x[0]===r)?r:(r==='quiz' || r.startsWith('history') || r.startsWith('knowledge') || r.startsWith('junior-') || r==='sanji-review' || sessions.some(s=>s.id===r))?'junior206':'home';
   nav.innerHTML=navItems.map(([id,label,glyph])=>`<a class="nav-link" href="#${id}" ${active===id?'aria-current="page"':''}>${icon(glyph)}${label}</a>`).join('');
   let content;
   if(r==='home') content=home();
@@ -94,6 +100,8 @@ function render(focus=false) {
   else if(r==='manage') content=manage();
   else if(r==='review') content=quickReview();
   else if(r==='sanji-review') content=sanjiReview();
+  else if(r==='junior-review') content=juniorReview();
+  else if(r==='junior-outline/206' || r==='junior-outline/104') content=juniorCoverage(r.slice(-3));
   else if(r==='knowledge') content=knowledgeLibrary();
   else if(r.startsWith('knowledge/')) content=knowledgeDetail(r.slice(10));
   else if(sessions.some(s=>s.id===r) || ['day12','day13'].includes(r)) content=browse(r);
@@ -139,7 +147,7 @@ function home(){
   return `<section class="hero"><div class="hero-copy"><div class="hero-date">${icon('clock')} 2026 年 12 月 15 日 · 招聘笔试</div>
     <h1>${days>0?`距离笔试还有 ${days} 天`:days===0?'今天参加笔试':'继续巩固医学影像技术'}</h1>
     <p>${nowPlan?esc(nowPlan.name):'模拟笔试、错题复练与高频考点'}</p>
-    <div class="hero-actions">${link('开始今日复习 '+icon('arrow'),nowPlan?.href || '#wrong',true)}<a class="btn secondary" href="#exam">进入模拟笔试</a></div></div><div class="scanner" aria-hidden="true"></div></section>
+    <div class="hero-actions">${link('开始初级技师 206 '+icon('arrow'),'#junior206',true)}${link('初级技士 104','#junior104')}</div></div><div class="scanner" aria-hidden="true"></div></section>
     <div class="metrics"><div class="metric"><strong>${questions().length}</strong><span>可练题目</span></div><div class="metric"><strong>${records.length}</strong><span>已练题目</span></div><div class="metric"><strong>${pending}</strong><span>待复练错题</span></div></div>
     <section class="panel offline-panel"><div><h2>离线题库</h2><p id="offline-detail" class="muted"></p><progress id="offline-progress" aria-label="离线下载进度"></progress></div>${btn('下载全部离线题库','offline-download',true)}</section>
     <div class="section-head"><h2>专项训练</h2><a href="#stats"><small>查看掌握情况</small></a></div>
@@ -153,15 +161,18 @@ function browse(id) {
   const s=sessions.find(x=>x.id===id);
   const items=pool(id);
   const title=s?.title || (id==='day12'?plans[0].name:plans[1].name);
+  const code=id==='junior206'||id==='junior104'?id.slice(-3):null;
   const empty={wrong:'当前没有待复练的错题。',stars:'答题时点击收藏，题目会出现在这里。',pdf:'当前没有已入库的 PDF 改编题。可以先导入 PDF 检查逐页提取结果，再添加带文件名和页码的题目。'};
   const fileCounts=new Map();
   if(id==='pdf') for(const q of items) fileCounts.set(q.source.file,(fileCounts.get(q.source.file)||0)+1);
   const pdfSource=id==='pdf' && pdfDocuments.length ? `${pdfDocuments.length} 份资料 · ${pdfDocuments.reduce((total,d)=>total+d.pages,0)} 页已核对` : '';
-  return heading(title,`${items.length} 题 · ${s?.desc || '当天复习范围'}`) +
+  return heading(title,code?`已收录 ${items.length} 题 · 目标 ${juniorTargets[code]} 题`:`${items.length} 题 · ${s?.desc || '当天复习范围'}`) +
+  (code?`<div class="actions">${btn('初级模拟卷','select-exam:'+juniorExamModes[code],true)}${link('初级考前必背','#junior-review')}${link('查看大纲覆盖','#junior-outline/'+code)}</div>`:'')+
   (id==='sanji'?`<div class="actions">${link('三基考前必背','#sanji-review',true)}${btn('三基专项模拟卷','sanji-exam')}</div>`:'')+
   (items.length?`<section class="panel"><form id="practice-form" class="form" data-pool="${id}">
     ${fileCounts.size?`<label>来源文件<select name="sourceFile"><option value="">全部 PDF</option>${[...fileCounts].map(([file,count])=>`<option value="${esc(file)}">${esc(file)}（${count} 题）</option>`).join('')}</select></label>`:''}
-    ${id==='sanji'? `<label>选择专题<select name="sanji"><option value="">全部专题</option>${sanjiSections.map(s=>`<option value="${esc(s.key)}">${esc(s.name)}（${items.filter(q=>q.sanji===s.key).length} 题）</option>`).join('')}</select></label>`:
+    ${code?`<label>选择考试科目<select name="subject"><option value="">全部科目</option>${juniorSubjects.map(subject=>`<option value="${esc(subject)}">${esc(subject)}（${items.filter(q=>q.subject===subject).length} 题）</option>`).join('')}</select></label>`:
+    id==='sanji'? `<label>选择专题<select name="sanji"><option value="">全部专题</option>${sanjiSections.map(s=>`<option value="${esc(s.key)}">${esc(s.name)}（${items.filter(q=>q.sanji===s.key).length} 题）</option>`).join('')}</select></label>`:
     `<label>选择章节<select name="chapter"><option value="">全部章节</option>${chapters.map((c,i)=>items.some(q=>q.chapter===i)?`<option value="${i}">${c}（${items.filter(q=>q.chapter===i).length}）</option>`:'').join('')}</select></label>`}
     <label>题型<select name="type"><option value="">全部题型</option>${types.filter(t=>items.some(q=>q.type===t)).map(t=>`<option>${t}</option>`).join('')}</select></label>
     <label>抽题数量<select name="count"><option value="15">15 题</option><option value="30">30 题</option><option value="50">50 题</option><option value="10000">全部</option></select></label>
@@ -265,7 +276,7 @@ function answers(q,selected,graded,enabled=true){
   }).join('')}</div>`;
 }
 function questionContent(q,hideSource=false){
-  const chapter=sanjiSections.find(s=>s.key===q.sanji)?.name || chapters[q.chapter];
+  const chapter=q.junior?`${q.junior} · ${q.subject}`:sanjiSections.find(s=>s.key===q.sanji)?.name || chapters[q.chapter];
   return `<div class="meta">${tag(q.type)}${tag(q.difficulty)}${tag(esc(chapter))}${hideSource?'':tag(q.source.label)}</div>${q.context?`<p class="context">${esc(q.context)}</p>`:''}<h2 class="prompt">${esc(q.stem)}</h2>`;
 }
 const guideRanges=[
@@ -321,7 +332,7 @@ function feedback(q,correct){
   ${guide?`<details open><summary>易混淆对照</summary>${rows(['概念','区别与用法'],guide.rows,'compare')}</details>`:''}
   ${diagram?`<details><summary>查看原理示意图</summary><img class="diagram" src="./diagrams/${diagram}.png" alt="${esc(diagramAlt[diagram])}" width="900" height="345"></details>`:''}
   ${caseText?`<h4>临床实例</h4><p>${esc(caseText)}</p>`:''}
-  <h4>${q.sanji?'考点总结':'记忆方法'}</h4><p>${esc(q.memory)}</p><p><strong>知识点</strong>　${esc(q.topic)}</p>
+  <h4>${q.sanji||q.junior?'考点总结':'记忆方法'}</h4><p>${esc(q.memory)}</p><p><strong>知识点</strong>　${esc(q.topic)}</p>
   <p><strong>来源</strong>　${esc(q.source.label)} · ${esc(q.source.title)}${q.source.file?` · ${esc(q.source.file)} 第 ${esc(q.source.page)} 页`:''}${q.source.note?` · ${esc(q.source.note)}`:''}${sourceLink}${referenceLink?`<br><strong>参考资料</strong>${referenceLink}`:''}</p>${related}</div>`;
 }
 function knowledgeLibrary(){
@@ -373,7 +384,7 @@ function variantFor(q) {
 }
 function quickReview(){
   const weak=weakTopics().slice(0,10);
-  return heading('考前必背知识点','优先查看个人易错点，再用对照表快速回顾。') + `<div class="actions">${link('直接查看全部题目解析','#knowledge',true)}${link('三基考前必背','#sanji-review')}</div>`+
+  return heading('考前必背知识点','优先查看初级重点与个人易错点。') + `<div class="actions">${link('初级考前必背','#junior-review',true)}${link('直接查看全部题目解析','#knowledge')}${link('三基考前必背','#sanji-review')}</div>`+
     `<section class="panel"><h2>个人易错点</h2>${weak.length?weak.map(([topic,x])=>`<details><summary>${esc(topic)} · 错 ${x.wrong} 次</summary>${questions().filter(q=>q.topic===topic&&state.records[q.id]?.wrong).slice(0,3).map(q=>`<p>${esc(q.memory)} ${btn('练习','single:'+q.id)}</p>`).join('')}</details>`).join(''):'<p class="muted">完成练习后，易错知识点会自动汇总。</p>'}
     ${btn('标记今日已浏览','reviewed')}</section><div class="review-list">${review.map(x=>`<section class="panel"><h3>${esc(x.title)}</h3>${rows(['概念','理解要点'],x.rows,'compare')}</section>`).join('')}</div>`;
 }
@@ -382,6 +393,27 @@ function sanjiReview(){
     `<div class="actions">${link('返回三基题库','#sanji',true)}${btn('三基专项模拟卷','sanji-exam')}</div>`+
     sanjiSections.map(section=>`<details class="panel"><summary>${esc(section.name)} · ${section.highlights.length} 个重点</summary>
     ${section.highlights.map(id=>byId(id)).map(q=>`<a class="history-row" href="#knowledge/${q.id}"><span><strong>${esc(q.topic)}</strong><small>${esc(q.memory)}</small></span>${icon('arrow')}</a>`).join('')}</details>`).join('');
+}
+function juniorCoverage(code){
+  const items=pool('junior'+code);
+  const reference=refs['outline'+code];
+  return heading(code+' · 2026 大纲覆盖','题量按本库实际收录统计。这是首批单元核对，单元有题也可能仍有细目待补。')+
+    `<div class="actions">${link('返回题库','#junior'+code,true)}<a class="btn" href="${esc(reference.url)}" target="_blank" rel="noopener">查看人卫版大纲</a></div>`+
+    juniorSubjects.map((subject,index)=>`<details class="panel" open><summary>${subject} · ${items.filter(q=>q.subject===subject).length} 题</summary>
+    ${rows(['大纲单元','已覆盖题组','后续重点'],juniorOutline[index].filter(unit=>unit['more'+code]).map(unit=>{
+      const matches=items.filter(q=>q.subject===subject&&q.unit===unit.key);
+      return [unit.title,`${matches.length} 题 · ${[...new Set(matches.map(q=>q.focus))].join('、') || '待补'}`,unit['more'+code]];
+    }))}</details>`).join('');
+}
+function juniorReview(){
+  return heading('初级考前必背','先记 206 高频要点，用 104 巩固基础。点击考点可看完整解析。')+
+    `<div class="actions">${btn('基础知识高频卷','select-exam:'+juniorExamModes.basis,true)}${btn('MRI 初级专项卷','select-exam:'+juniorExamModes.mri)}${btn('标记今日已浏览','reviewed')}</div>`+
+    ['206','104'].map(code=>`<section class="review-list"><h2>${code==='206'?'初级技师':'初级技士'} ${code}</h2>
+    ${juniorSubjects.map(subject=>{
+      const items=bank.filter(q=>q.junior===code&&q.subject===subject&&q.high);
+      return `<details class="panel"><summary>${esc(subject)} · ${items.length} 个重点</summary>
+        ${items.map(q=>`<a class="history-row" href="#knowledge/${q.id}"><span><strong>${esc(q.topic)}</strong><small>${esc(q.memory)}</small></span>${icon('arrow')}</a>`).join('')}</details>`;
+    }).join('')}</section>`).join('');
 }
 function stats(){
   const items=questions();
@@ -399,9 +431,13 @@ function stats(){
 
 function examPool(mode) {
   if(mode===sanjiExamMode) return bank.filter(q=>q.sanji);
+  if(mode===juniorExamModes[206]) return bank.filter(q=>q.junior==='206');
+  if(mode===juniorExamModes[104]) return bank.filter(q=>q.junior==='104');
+  if(mode===juniorExamModes.basis) return bank.filter(q=>q.junior&&q.subject===juniorSubjects[0]);
+  if(mode===juniorExamModes.mri) return bank.filter(isJuniorMRI);
   const items=questions().filter(q=>!isWritten(q) && (!q.historyId || mode===4) && q.source.title!=='个人新增练习 · 已手动核对');
   if(mode===4) return items.filter(q=>topicStat(q).wrong);
-  const regular=items.filter(q=>!q.sanji);
+  const regular=items.filter(q=>!q.sanji&&!q.junior);
   if(mode===0) return regular.filter(q=>q.chapter<2);
   if(mode===2) return regular.filter(q=>q.difficulty!=='基础');
   if(mode===3) return regular.filter(q=>q.high || state.records[q.id]?.wrong);
@@ -425,13 +461,16 @@ function buildExam(mode,count) {
     picked.push(...shuffle(bins.flat()).slice(0,count-picked.length));
   } else if(mode===4) {
     picked=weakTopics().flatMap(([topic])=>shuffle(items.filter(q=>q.topic===topic))).slice(0,count);
-  } else if(mode===sanjiExamMode) {
-    const bins=shuffle(sanjiSections.map(s=>shuffle(items.filter(q=>q.sanji===s.key))));
+  } else if([sanjiExamMode,juniorExamModes[206],juniorExamModes[104]].includes(mode)) {
+    const groups=mode===sanjiExamMode?sanjiSections.map(s=>s.key):juniorSubjects;
+    const bins=shuffle(groups.map(group=>shuffle(items.filter(q=>(q.subject||q.sanji)===group))));
     picked=[];
     const rounds=Math.max(...bins.map(bin=>bin.length));
     for(let round=0;round<rounds && picked.length<count;round++){
       for(const bin of bins) if(bin[round] && picked.length<count) picked.push(bin[round]);
     }
+  } else if(mode===juniorExamModes.basis){
+    picked=[...shuffle(items.filter(q=>q.high)),...shuffle(items.filter(q=>!q.high))].slice(0,count);
   } else picked=shuffle(items).slice(0,count);
   const ungrouped=shuffle(picked);
   const ordered=[];
@@ -444,11 +483,17 @@ function buildExam(mode,count) {
   }
   return {mode,count,ids:ordered,i:0,answers:{},created:Date.now(),finished:false};
 }
+function examCounts(mode){
+  const available=examPool(mode).length;
+  if(mode===4)return [30,50,100];
+  const sizes=[30,50,100].filter(size=>size<=available);
+  return sizes.length?sizes:available?[available]:[];
+}
 function exam(){
   const current=state.exam;
   if(!current || current.finished && !examReview) return heading('模拟笔试','作答时隐藏答案，交卷后按客观题统一评分。个人薄弱卷的题量以可用题目为上限。')+
     `<form id="exam-form" class="panel form"><label>模拟卷<select name="mode">${examModes.map((m,i)=>`<option value="${i}" ${i===selectedExamMode?'selected':''}>${m}（${examPool(i).length} 题可抽）</option>`).join('')}</select></label>
-    <label>题量<select name="count"><option>30</option><option>50</option><option>100</option></select></label>
+    <label>题量<select name="count">${examCounts(selectedExamMode).map(size=>`<option>${size}</option>`).join('')}</select></label>
     <div class="actions"><button class="btn primary" type="submit">开始模拟笔试</button>${current?.finished?btn('查看最近交卷','last-exam'):''}</div></form>
     ${state.exams.length?`<section class="panel"><h2>考试记录</h2>${rows(['模拟卷','日期','得分'],state.exams.slice(-8).reverse().map(x=>[examModes[x.mode],dateCN(x.finished),`${x.right}/${x.count}`]))}</section>`:''}`;
   if(current.finished) return examResult(current);
@@ -654,7 +699,7 @@ view.addEventListener('submit',e=>{
       historyDraft=null;
       go('history/'+historyId);
     }else if(form.id==='practice-form'){
-      const list=pool(form.dataset.pool).filter(q=>(!data.chapter||q.chapter===Number(data.chapter))&&(!data.type||q.type===data.type)&&(!data.sourceFile||q.source.file===data.sourceFile)&&(!data.sanji||q.sanji===data.sanji));
+      const list=pool(form.dataset.pool).filter(q=>(!data.chapter||q.chapter===Number(data.chapter))&&(!data.type||q.type===data.type)&&(!data.sourceFile||q.source.file===data.sourceFile)&&(!data.sanji||q.sanji===data.sanji)&&(!data.subject||q.subject===data.subject));
       if(!list.length) throw Error('这些筛选条件没有匹配题目。');
       startQuiz((e.submitter?.value==='ordered'?list:shuffle(list)).slice(0,Number(data.count)),form.dataset.pool);
     }else if(form.id==='exam-form'){
@@ -671,6 +716,13 @@ view.addEventListener('submit',e=>{
       notice='已保存 1 道新题。';render(true);
     }
   }catch(err){showNotice(err.message);}
+});
+view.addEventListener('change',e=>{
+  if(e.target.form?.id!=='exam-form'||e.target.name!=='mode')return;
+  const sizes=examCounts(Number(e.target.value));
+  const count=e.target.form.elements.count;
+  const previous=Number(count.value);
+  count.replaceChildren(...sizes.map(size=>new Option(String(size),String(size),false,size===previous)));
 });
 let draftSave;
 view.addEventListener('input',e=>{
@@ -703,6 +755,8 @@ view.addEventListener('click',e=>{
     case 'offline-download': void downloadOffline();break;
     case 'sanji-exam':
       selectedExamMode=sanjiExamMode;examReview=false;go('exam');break;
+    case 'select-exam':
+      selectedExamMode=Number(arg);examReview=false;go('exam');break;
     case 'knowledge-page': knowledgeFilters.page=Number(arg);render(true);query('#knowledge-results')?.scrollIntoView();break;
     case 'history-focus':
       historyFilters={search:'',group:'',status:'',priority:priorities[Number(arg)]};
@@ -791,15 +845,17 @@ view.addEventListener('click',e=>{
 
 async function setup(){
   try{
-    const [core,pdf,historical,sanji,references,tables,knowledge,steps,saved]=await Promise.all([
+    const [core,pdf,historical,sanji,junior206,junior104,outline,references,tables,knowledge,steps,saved]=await Promise.all([
       get('./data/questions.json'),get('./data/pdf-bank.json'),get('./data/history-bank.json'),
       get('./data/sanji-bank.json'),
+      get('./data/junior-206.json'),get('./data/junior-104.json'),get('./data/junior-outline.json'),
       get('./data/references.json'),get('./data/review.json'),get('./data/knowledge.json'),
       get('./data/calculation-steps.json'),studyStore.load(state)
     ]);
     state=saved;
-    bank=[...core,...pdf.questions,...historical.questions,...sanji.questions];
+    bank=[...core,...pdf.questions,...historical.questions,...sanji.questions,...junior206,...junior104];
     sanjiSections=sanji.sections;
+    juniorOutline=outline;
     historyTopics=historical.topics;pdfDocuments=pdf.documents;refs=references;review=tables;
     guides=knowledge;calculationSteps=steps;
     historyCases=new Map(historical.questions.filter(q=>q.historyMode==='临床应用'&&isWritten(q)).map(q=>[q.historyId,q]));
