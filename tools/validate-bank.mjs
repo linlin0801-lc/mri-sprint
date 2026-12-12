@@ -1,0 +1,77 @@
+import assert from 'node:assert/strict';
+import {readFileSync,existsSync} from 'node:fs';
+import {chapters,sources,types,stemKey,validate} from '../model.js';
+
+const path = new URL('../', import.meta.url);
+const read = file => JSON.parse(readFileSync(new URL(file,path),'utf8'));
+const core = read('data/questions.json');
+const pdf = read('data/pdf-bank.json');
+const historical = read('data/history-bank.json');
+const pdfDocuments = new Map(pdf.documents.map(d=>[d.file,d.pages]));
+const bank = [...core,...pdf.questions,...historical.questions];
+const references = read('data/references.json');
+const manifest = read('manifest.json');
+const knowledge = read('data/knowledge.json');
+const steps = read('data/calculation-steps.json');
+const ids = new Set();
+const stems = new Set();
+const groups = new Map();
+assert.ok(Array.isArray(bank) && bank.length);
+for (const q of bank) {
+  assert.equal(validate(q),'',q.id);
+  assert.ok(!ids.has(q.id),`重复 ID ${q.id}`);
+  assert.ok(!stems.has(stemKey(q)),`重复题干 ${q.id}`);
+  assert.ok(!q.ref || Object.hasOwn(references,q.ref),`无法解析的参考键 ${q.id}`);
+  if(q.type==='计算')assert.ok(steps[q.id]?.length>=3,`缺少计算步骤 ${q.id}`);
+  if(!q.historyId)assert.ok(knowledge[q.topic]?.principle&&knowledge[q.topic]?.example&&
+    knowledge[q.topic]?.rows?.length>=2,`缺少原理、临床实例或对照 ${q.id}`);
+  ids.add(q.id);
+  stems.add(stemKey(q));
+  if (q.group) {
+    if (!groups.has(q.group)) groups.set(q.group,q);
+    const prototype = groups.get(q.group);
+    assert.equal(q.context,prototype.context,`共用题干不一致 ${q.group}`);
+    if (q.type==='B1') assert.deepEqual(q.options,prototype.options,`B1 选项组不一致 ${q.group}`);
+  }
+}
+for (const q of pdf.questions) {
+  assert.equal(q.source.label,'PDF改编题',q.id);
+  assert.ok(q.source.page<=pdfDocuments.get(q.source.file),`PDF 页码超出文件范围 ${q.id}`);
+}
+for (const file of pdfDocuments.keys()) assert.ok(pdf.questions.some(q=>q.source.file===file),`未覆盖 PDF ${file}`);
+const historicalIds=new Set(historical.topics.map(t=>t.id));
+assert.equal(historicalIds.size,240);
+assert.equal(historical.topics.length,240);
+for (const [i,t] of historical.topics.entries()) {
+  assert.equal(t.id,'H'+String(i+1).padStart(3,'0'));
+  const matching=historical.questions.filter(q=>q.historyId===t.id);
+  for (const kind of ['原理题','易混淆辨析','临床应用']) assert.ok(matching.some(q=>q.historyMode===kind),`${t.id} 缺少 ${kind}`);
+}
+for (const q of historical.questions) {
+  assert.equal(q.source.label,'个人学习记录改编',q.id);
+  assert.ok(historicalIds.has(q.historyId),q.id);
+  for (const p of q.source.relatedPdf) assert.ok(p.page<=pdfDocuments.get(p.file),`关联 PDF 页码超出范围 ${q.id}`);
+}
+const files = read('offline-files.json');
+assert.equal(new Set(files).size,files.length);
+for (const file of files) assert.ok(existsSync(new URL(file,path)),`缺少离线文件 ${file}`);
+for (const icon of manifest.icons) assert.ok(files.includes(icon.src),`图标未缓存 ${icon.src}`);
+assert.equal(manifest.name,'核磁笔试冲刺');
+assert.equal(manifest.display,'standalone');
+for(const guide of Object.values(knowledge))if(guide.diagram)
+  assert.ok(files.includes(`./diagrams/${guide.diagram}.png`),`示意图未缓存 ${guide.diagram}`);
+const html=readFileSync(new URL('index.html',path),'utf8');
+for(const match of html.matchAll(/href="(\.\/splash\/[^"]+)"/g)) assert.ok(files.includes(match[1]),`启动页未缓存 ${match[1]}`);
+const chapterCounts = chapters.map((name,i)=>({name, count:bank.filter(q=>q.chapter===i).length}));
+if (process.argv.includes('--core')) assert.deepEqual(chapters.map((_,i)=>core.filter(q=>q.chapter===i).length),[175,125,75,50,50,25]);
+console.log(JSON.stringify({
+  total: bank.length,
+  pdfDocuments:pdfDocuments.size,
+  pdfPages:[...pdfDocuments.values()].reduce((total,n)=>total+n,0),
+  historicalTopics:historical.topics.length,
+  historicalQuestions:historical.questions.length,
+  historicalWithPDF:historical.topics.filter(t=>t.relatedPdf.length).length,
+  chapters: chapterCounts,
+  types: Object.fromEntries(types.map(t=>[t,bank.filter(q=>q.type===t).length])),
+  sources: Object.fromEntries(sources.map(s=>[s,bank.filter(q=>q.source.label===s).length])),
+},null,2));

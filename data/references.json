@@ -1,0 +1,174 @@
+{
+  "outline376": {
+    "title": "人民卫生出版社 · 376 放射医学技术（中级）考试大纲",
+    "url": "https://exam.ipmph.com/examzcms/c/2026-06-15/559447.shtml"
+  },
+  "outline206": {
+    "title": "人民卫生出版社 · 206 放射医学技术（师）考试大纲",
+    "url": "https://exam.ipmph.com/examzcms/c/2026-06-15/559446.shtml"
+  },
+  "ipmph": {
+    "title": "人卫考试网 · 放射医学技术备考公开指引",
+    "url": "https://exam.ipmph.com/examzcms/c/2022-10-19/556532.shtml"
+  },
+  "mr": {
+    "title": "MRI Questions · 磁共振原理、序列与临床专题",
+    "url": "https://www.mriquestions.com/index.html"
+  },
+  "k": {
+    "title": "MRI Questions · K 空间各区域",
+    "url": "https://www.mriquestions.com/parts-of-k-space.html"
+  },
+  "safety": {
+    "title": "ACR · MR Safety",
+    "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Radiology-Safety/MR-Safety"
+  },
+  "contrast": {
+    "title": "ACR · Manual on Contrast Media",
+    "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual"
+  },
+  "liver": {
+    "title": "MRI Questions · Gadoxetate and Liver MRI",
+    "url": "https://www.mriquestions.com/gd-liver-agents-eovist.html"
+  },
+  "cmr": {
+    "title": "SCMR · Standardized cardiovascular magnetic resonance imaging protocols (2020)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7038611/"
+  },
+  "face": {
+    "title": "AJNR · DESS-WE 与 CISS 比较显示颅外面神经的研究",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11392360/"
+  },
+  "recon": {
+    "title": "Siemens Healthineers · Deep Resolve 技术说明",
+    "url": "https://www.siemens-healthineers.com/magnetic-resonance-imaging/technologies-and-innovations/deep-resolve"
+  },
+  "physics": {
+    "title": "IAEA · Diagnostic Radiology Physics",
+    "url": "https://www.iaea.org/publications/8841/diagnostic-radiology-physics"
+  },
+  "ctq": {
+    "title": "IAEA · Quality Assurance Programme for Computed Tomography",
+    "url": "https://www.iaea.org/publications/8751/quality-assurance-programme-for-computed-tomography-diagnostic-and-therapy-applications"
+  },
+  "stroke": {
+    "title": "ACR · Cerebrovascular Diseases",
+    "url": "https://acsearch.acr.org/docs/3149012/Narrative/"
+  },
+  "anatomy": {
+    "title": "OpenStax · Anatomy and Physiology 2e",
+    "url": "https://openstax.org/details/books/anatomy-and-physiology-2e"
+  },
+  "dicom": {
+    "title": "DICOM Standard · Current Edition",
+    "url": "https://www.dicomstandard.org/current"
+  },
+  "policy": {
+    "title": "国务院 · 医疗纠纷预防和处理条例",
+    "url": "https://www.gov.cn/zhengce/content/2018-08/31/content_5318057.htm"
+  },
+  "infection": {
+    "title": "WHO · Hand Hygiene in Health Care",
+    "url": "https://www.who.int/publications/i/item/9789241597906"
+  },
+  "quiz-license": {
+    "title": "OpenStax · Anatomy and Physiology 2e 公开课后练习（直接链接）",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-review-questions"
+  },
+  "mr-kgrid": {
+    "title": "MRI Questions · K 空间网格、采样与视野",
+    "url": "https://www.mriquestions.com/k-space-grid.html"
+  },
+  "mr-trajectories": {
+    "title": "MRI Questions · K 空间采样轨迹",
+    "url": "https://www.mriquestions.com/k-space-trajectories.html"
+  },
+  "mr-partial": {
+    "title": "MRI Questions · 部分傅里叶采集",
+    "url": "https://www.mriquestions.com/partial-fourier.html"
+  },
+  "mr-blade": {
+    "title": "MRI Questions · PROPELLER 与 BLADE",
+    "url": "https://www.mriquestions.com/propellerblade.html"
+  },
+  "mr-flow": {
+    "title": "MRI Questions · 自旋回波流空",
+    "url": "https://www.mriquestions.com/flow-void.html"
+  },
+  "mr-grasp": {
+    "title": "MRI Questions · GRASP 径向动态重建",
+    "url": "https://www.mriquestions.com/grasp.html"
+  },
+  "mr-restore": {
+    "title": "MRI Questions · Driven Equilibrium",
+    "url": "https://www.mriquestions.com/driven-equilibrium.html"
+  },
+  "mr-haste": {
+    "title": "MRI Questions · HASTE / Single-shot FSE",
+    "url": "https://www.mriquestions.com/hastess-fse.html"
+  },
+  "mr-psir": {
+    "title": "MRI Questions · PSIR 幅度及符号",
+    "url": "https://www.mriquestions.com/why-not-psir-always.html"
+  },
+  "mr-fat-sat": {
+    "title": "MRI Questions · FatSat 脂肪饱和脉冲",
+    "url": "https://www.mriquestions.com/fat-sat-pulses.html"
+  },
+  "mr-dixon": {
+    "title": "MRI Questions · Dixon 水脂分离",
+    "url": "https://www.mriquestions.com/dixon-method.html"
+  },
+  "mr-ernst": {
+    "title": "MRI Questions · 小翻转角及 Ernst 角",
+    "url": "https://www.mriquestions.com/partial-flip-angles.html"
+  },
+  "mr-varnet": {
+    "title": "Hammernik 等 · MRI 变分网络重建与实测数据约束",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5902683/"
+  },
+  "mr-stir-contrast": {
+    "title": "Fischer 等 · 增强后 STIR 对水肿样信号的影响",
+    "url": "https://doi.org/10.1007/s00256-021-03852-2"
+  },
+  "mr-r2star": {
+    "title": "Yu 等 · 多回波水脂分离与同步 R2* 建模",
+    "url": "https://doi.org/10.1002/mrm.21737"
+  },
+  "mr-spair": {
+    "title": "MRI Questions · SPIR 和 SPAIR 的技术区别",
+    "url": "https://www.mriquestions.com/spair-v-spir.html"
+  },
+  "nuclear": {
+    "title": "IAEA · Nuclear Medicine Physics",
+    "url": "https://www.iaea.org/publications/10368/nuclear-medicine-physics"
+  },
+  "mr-fisp": {
+    "title": "MRI Questions · FISP 及 PSIF 的稳态路径",
+    "url": "https://www.mriquestions.com/psif-vs-fisp.html"
+  },
+  "mr-grappa": {
+    "title": "MRI Questions · GRAPPA 并行成像",
+    "url": "https://www.mriquestions.com/grappaarc.html"
+  },
+  "mr-magic-angle": {
+    "title": "MRI Questions · 胶原魔角效应",
+    "url": "https://www.mriquestions.com/magic-angle.html"
+  },
+  "mr-tof-artifacts": {
+    "title": "MRI Questions · TOF 常见伪影及慢流",
+    "url": "https://www.mriquestions.com/mra-artifacts-tof.html"
+  },
+  "mre": {
+    "title": "ACR · Crohn Disease 影像检查适宜性标准",
+    "url": "https://doi.org/10.1016/j.jacr.2020.01.030"
+  },
+  "face-anatomy": {
+    "title": "PMC · 面神经解剖及影像技术综述",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3676972/"
+  },
+  "cinematic": {
+    "title": "AJR · CT 的 Cinematic Rendering 三维可视化",
+    "url": "https://doi.org/10.2214/ajr.17.17850"
+  }
+}

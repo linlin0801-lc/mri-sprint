@@ -1,0 +1,7 @@
+*.pdf
+node_modules/
+__pycache__/
+dist/
+*学习备份*.json
+*学习记录*.json
+*导入前备份*.json
