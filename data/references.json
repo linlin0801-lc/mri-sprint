@@ -230,5 +230,37 @@
   "sanji-ethics": {
     "title": "世界医学会 · International Code of Medical Ethics",
     "url": "https://www.wma.net/policies-post/wma-international-code-of-medical-ethics/"
+  },
+  "outline104": {
+    "title": "人民卫生出版社 · 104 放射医学技术（士）考试大纲",
+    "url": "https://exam.ipmph.com/examzcms/c/2026-06-15/559445.shtml"
+  },
+  "junior-pos": {
+    "title": "StatPearls · X-ray Radiographic Patient Positioning",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33351424/"
+  },
+  "junior-iaea": {
+    "title": "IAEA · Radiation Protection of Patients in Radiology",
+    "url": "https://www.iaea.org/resources/rpop/health-professionals/radiology"
+  },
+  "junior-cells": {
+    "title": "OpenStax · Anatomy and Physiology 2e，第 3 章复习题",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-review-questions"
+  },
+  "junior-tissue": {
+    "title": "OpenStax · Anatomy and Physiology 2e，第 4 章复习题",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-review-questions"
+  },
+  "junior-bones": {
+    "title": "OpenStax · Anatomy and Physiology 2e，第 6 章复习题",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-review-questions"
+  },
+  "junior-nerve": {
+    "title": "OpenStax · Anatomy and Physiology 2e，第 12 章复习题",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-review-questions"
+  },
+  "junior-blood": {
+    "title": "OpenStax · Anatomy and Physiology 2e，第 18 章复习题",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-review-questions"
   }
 }

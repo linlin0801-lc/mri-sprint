@@ -1,7 +1,8 @@
 export const chapters = ['MRI原理、序列、参数与伪影','MRI临床扫描、安全及增强','CT、CTA及后处理','影像解剖和诊断基础','X线、DR及放射防护','设备、质控及医学法规'];
 export const types = ['A1','A2','A3/A4','B1','简答','病例分析','计算'];
 export const sources = ['原创模拟题','公开练习题','PDF改编题','真实来源题目','个人学习记录改编'];
-export const examModes = ['核磁科技师专项卷','放射医学技术综合卷','中级主管技师难度卷','考前高频考点冲刺卷','个人薄弱知识点卷','三基三严专项模拟卷'];
+export const examModes = ['核磁科技师专项卷','放射医学技术综合卷','中级主管技师难度卷','考前高频考点冲刺卷','个人薄弱知识点卷','三基三严专项模拟卷','初级技师 206 模拟卷','初级技士 104 模拟卷','基础知识高频卷','MRI 初级专项卷'];
+export const juniorSubjects=['基础知识','相关专业知识','专业知识','专业实践能力'];
 export const isWritten = q => ['简答','病例分析'].includes(q.type) || (q.type === '计算' && !q.options?.length);
 
 export function validate(q) {

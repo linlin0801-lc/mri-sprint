@@ -1,4 +1,4 @@
-const RELEASE='20261212-sanji-1';
+const RELEASE='20261212-junior-1';
 let registration;
 let connecting;
 let callback;
