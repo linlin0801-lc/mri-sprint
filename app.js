@@ -1,8 +1,8 @@
-import {chapters,types,sources,examModes,juniorSubjects,isWritten,validate,shuffle,stemKey,parseTable,chapterStats} from './model.js?v=20261212-junior-1';
+import {chapters,types,sources,examModes,juniorSubjects,isWritten,validate,shuffle,stemKey,parseTable,chapterStats} from './model.js?v=20261213-junior-2';
 import {historyCoverage,normalizeHistory,priorities,suggestHistory} from './history.js';
 import {createStudyStore} from './study-store.js';
-import {encodeBackup,parseBackup,mergeBackup} from './backup.js?v=20261212-junior-1';
-import {monitorOffline,downloadOffline} from './offline.js?v=20261212-junior-1';
+import {encodeBackup,parseBackup,mergeBackup} from './backup.js?v=20261213-junior-2';
+import {monitorOffline,downloadOffline} from './offline.js?v=20261213-junior-2';
 const view = document.querySelector('#view');
 const nav = document.querySelector('#nav');
 const esc = x => String(x ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -397,10 +397,10 @@ function sanjiReview(){
 function juniorCoverage(code){
   const items=pool('junior'+code);
   const reference=refs['outline'+code];
-  return heading(code+' · 2026 大纲覆盖','题量按本库实际收录统计。这是首批单元核对，单元有题也可能仍有细目待补。')+
+  return heading(code+' · 2026 大纲覆盖','按当前题库统计每一单元的已收录题组和待补细目。')+
     `<div class="actions">${link('返回题库','#junior'+code,true)}<a class="btn" href="${esc(reference.url)}" target="_blank" rel="noopener">查看人卫版大纲</a></div>`+
     juniorSubjects.map((subject,index)=>`<details class="panel" open><summary>${subject} · ${items.filter(q=>q.subject===subject).length} 题</summary>
-    ${rows(['大纲单元','已覆盖题组','后续重点'],juniorOutline[index].filter(unit=>unit['more'+code]).map(unit=>{
+    ${rows(['大纲单元','已收录题组','仍待补充'],juniorOutline[index].filter(unit=>unit['more'+code]).map(unit=>{
       const matches=items.filter(q=>q.subject===subject&&q.unit===unit.key);
       return [unit.title,`${matches.length} 题 · ${[...new Set(matches.map(q=>q.focus))].join('、') || '待补'}`,unit['more'+code]];
     }))}</details>`).join('');
@@ -848,8 +848,9 @@ async function setup(){
     const [core,pdf,historical,sanji,junior206,junior104,outline,references,tables,knowledge,steps,saved]=await Promise.all([
       get('./data/questions.json'),get('./data/pdf-bank.json'),get('./data/history-bank.json'),
       get('./data/sanji-bank.json'),
-      get('./data/junior-206.json'),get('./data/junior-104.json'),get('./data/junior-outline.json'),
-      get('./data/references.json'),get('./data/review.json'),get('./data/knowledge.json'),
+      get('./data/junior-206.json?v=20261213-junior-2'),get('./data/junior-104.json?v=20261213-junior-2'),
+      get('./data/junior-outline.json?v=20261213-junior-2'),get('./data/references.json?v=20261213-junior-2'),
+      get('./data/review.json'),get('./data/knowledge.json'),
       get('./data/calculation-steps.json'),studyStore.load(state)
     ]);
     state=saved;
