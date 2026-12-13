@@ -848,8 +848,9 @@ async function setup(){
     const [core,pdf,historical,sanji,junior206,junior104,outline,references,tables,knowledge,steps,saved]=await Promise.all([
       get('./data/questions.json'),get('./data/pdf-bank.json'),get('./data/history-bank.json'),
       get('./data/sanji-bank.json'),
-      get('./data/junior-206.json'),get('./data/junior-104.json'),get('./data/junior-outline.json'),
-      get('./data/references.json'),get('./data/review.json'),get('./data/knowledge.json'),
+      get('./data/junior-206.json?v=20261213-junior-2'),get('./data/junior-104.json?v=20261213-junior-2'),
+      get('./data/junior-outline.json?v=20261213-junior-2'),get('./data/references.json?v=20261213-junior-2'),
+      get('./data/review.json'),get('./data/knowledge.json'),
       get('./data/calculation-steps.json'),studyStore.load(state)
     ]);
     state=saved;

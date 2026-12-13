@@ -92,7 +92,11 @@ for(const [code,items] of Object.entries(junior)){
 }
 const files = read('offline-files.json');
 assert.ok(files.includes('./data/sanji-bank.json'),'三基题库未纳入离线清单');
-for(const name of ['206','104','outline'])assert.ok(files.includes('./data/junior-'+name+'.json'),'初级资源未纳入离线清单');
+const app=readFileSync(new URL('app.js',path),'utf8');
+for(const name of ['junior-206','junior-104','junior-outline','references']){
+  const file=files.find(item=>item.startsWith('./data/'+name+'.json?v='));
+  assert.ok(file && app.includes("'" + file + "'"),'初级资料和离线清单版本不一致 '+name);
+}
 assert.equal(new Set(files).size,files.length);
 for (const file of files) assert.ok(existsSync(new URL(file,path)),`缺少离线文件 ${file}`);
 for (const icon of manifest.icons) assert.ok(files.includes(icon.src),`图标未缓存 ${icon.src}`);
