@@ -72,11 +72,11 @@ for (const section of sanji.sections) {
 assert.equal(juniorOutline.length,juniorSubjects.length);
 for(const [code,items] of Object.entries(junior)){
   const isMaster=code==='206';
-  assert.ok(items.length>=(isMaster?180:120) && items.length<=(isMaster?800:500),code);
+  assert.ok(items.length>=(isMaster?300:200) && items.length<=(isMaster?800:500),code);
   for(const [index,subject] of juniorSubjects.entries()){
     const units=juniorOutline[index].filter(unit=>unit['more'+code]);
     const entries=items.filter(q=>q.subject===subject);
-    assert.ok(entries.length>=(isMaster?45:30),`${code} · ${subject}`);
+    assert.ok(entries.length>=(isMaster?75:50),`${code} · ${subject}`);
     for(const unit of units)assert.ok(entries.some(q=>q.unit===unit.key),`${code} 尚未覆盖单元 ${unit.title}`);
     for(const q of entries){
       assert.equal(q.junior,code,q.id);

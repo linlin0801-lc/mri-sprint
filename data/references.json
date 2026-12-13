@@ -262,5 +262,13 @@
   "junior-blood": {
     "title": "OpenStax · Anatomy and Physiology 2e，第 18 章复习题",
     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-review-questions"
+  },
+  "junior-research": {
+    "title": "国家卫生健康委等 · 涉及人的生命科学和医学研究伦理审查办法",
+    "url": "https://www.gov.cn/zhengce/zhengceku/2023-02/28/content_5743658.htm"
+  },
+  "junior-donation": {
+    "title": "国务院 · 人体器官捐献和移植条例",
+    "url": "https://www.gov.cn/zhengce/content/202312/content_6920195.htm"
   }
 }

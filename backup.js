@@ -1,4 +1,4 @@
-import {validate,stemKey,isWritten,examModes} from './model.js?v=20261212-junior-1';
+import {validate,stemKey,isWritten,examModes} from './model.js?v=20261213-junior-2';
 
 const isObject = value => value && typeof value==='object' && !Array.isArray(value);
 const count = n => Number.isSafeInteger(n) && n>=0 ? n : 0;

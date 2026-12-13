@@ -1,4 +1,4 @@
-const RELEASE='20261212-junior-1';
+const RELEASE='20261213-junior-2';
 let registration;
 let connecting;
 let callback;
