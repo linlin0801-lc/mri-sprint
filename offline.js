@@ -1,12 +1,23 @@
-const RELEASE='20261213-junior-2';
+const RELEASE='20261214-refresh-1';
 let registration;
 let connecting;
 let callback;
 let current={phase:'pending',done:0,total:0};
+let initialController;
+let lastUpdate=0;
 const workers=()=>registration?.installing||registration?.waiting||registration?.active;
 function set(next){current={...current,...next};callback?.(current);}
 function check(){
   (navigator.serviceWorker.controller||registration?.active)?.postMessage({type:'offline-check'});
+}
+function checkForUpdate(){
+  if(!registration?.active||!navigator.onLine||Date.now()-lastUpdate<60000)return;
+  lastUpdate=Date.now();
+  void registration.update().catch(()=>{});
+}
+function resume(){
+  check();
+  checkForUpdate();
 }
 function watch(worker) {
   if(!worker)return;
@@ -21,7 +32,7 @@ async function connect(){
     registration=reg;
     reg.addEventListener('updatefound',()=>watch(reg.installing));
     watch(reg.installing||reg.waiting);
-    check();
+    resume();
     return reg;
   }).finally(()=>{connecting=null;});
   return connecting;
@@ -29,12 +40,19 @@ async function connect(){
 export function monitorOffline(onChange){
   callback=onChange;callback(current);
   if(!('serviceWorker' in navigator)||!('caches' in globalThis)){set({phase:'unsupported'});return;}
+  initialController=navigator.serviceWorker.controller;
   navigator.serviceWorker.addEventListener('message',event=>{
-    if(event.data?.type==='offline-status'&&event.data.release===RELEASE)set(event.data);
+    if(event.data?.type!=='offline-status')return;
+    if(event.data.release===RELEASE)set(event.data);
+    else if(event.data.phase==='ready'&&event.source===navigator.serviceWorker.controller&&event.source!==initialController)
+      set({...event.data,phase:'update-ready'});
   });
   navigator.serviceWorker.addEventListener('controllerchange',check);
-  window.addEventListener('online',check);
+  window.addEventListener('online',resume);
   window.addEventListener('offline',()=>callback?.(current));
+  document.addEventListener('visibilitychange',()=>{
+    if(document.visibilityState==='visible')resume();
+  });
   connect().catch(()=>set({phase:'failed'}));
 }
 export async function downloadOffline(){
