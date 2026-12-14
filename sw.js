@@ -1,5 +1,5 @@
 const PREFIX='mri-sprint-';
-const RELEASE='20261214-refresh-1';
+const RELEASE='20261214-coursework-1';
 const CACHE=PREFIX+RELEASE;
 const root=new URL('./',self.location.href);
 const indexPage=new URL('index.html',root);

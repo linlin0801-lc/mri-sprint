@@ -10,8 +10,10 @@ const historical = read('data/history-bank.json');
 const sanji = read('data/sanji-bank.json');
 const junior = {206:read('data/junior-206.json'),104:read('data/junior-104.json')};
 const juniorOutline = read('data/junior-outline.json');
-const pdfDocuments = new Map(pdf.documents.map(d=>[d.file,d.pages]));
-const bank = [...core,...pdf.questions,...historical.questions,...sanji.questions,...junior[206],...junior[104]];
+const coursework = read('data/coursework-bank.json');
+const pdfDocuments = new Map([...pdf.documents,coursework.document].map(d=>[d.file,d.pages]));
+const pdfQuestions = [...pdf.questions,...coursework.questions];
+const bank = [...core,...pdfQuestions,...historical.questions,...sanji.questions,...junior[206],...junior[104]];
 const references = read('data/references.json');
 const manifest = read('manifest.json');
 const knowledge = read('data/knowledge.json');
@@ -26,7 +28,7 @@ for (const q of bank) {
   assert.ok(!stems.has(stemKey(q)),`重复题干 ${q.id}`);
   assert.ok(!q.ref || Object.hasOwn(references,q.ref),`无法解析的参考键 ${q.id}`);
   if(q.type==='计算')assert.ok(steps[q.id]?.length>=3,`缺少计算步骤 ${q.id}`);
-  if(!q.historyId&&!q.sanji&&!q.junior)assert.ok(knowledge[q.topic]?.principle&&knowledge[q.topic]?.example&&
+  if(!q.historyId&&!q.sanji&&!q.junior&&!q.coursework)assert.ok(knowledge[q.topic]?.principle&&knowledge[q.topic]?.example&&
     knowledge[q.topic]?.rows?.length>=2,`缺少原理、临床实例或对照 ${q.id}`);
   ids.add(q.id);
   stems.add(stemKey(q));
@@ -37,11 +39,22 @@ for (const q of bank) {
     if (q.type==='B1') assert.deepEqual(q.options,prototype.options,`B1 选项组不一致 ${q.group}`);
   }
 }
-for (const q of pdf.questions) {
+for (const q of pdfQuestions) {
   assert.equal(q.source.label,'PDF改编题',q.id);
   assert.ok(q.source.page<=pdfDocuments.get(q.source.file),`PDF 页码超出文件范围 ${q.id}`);
 }
-for (const file of pdfDocuments.keys()) assert.ok(pdf.questions.some(q=>q.source.file===file),`未覆盖 PDF ${file}`);
+for (const file of pdfDocuments.keys()) assert.ok(pdfQuestions.some(q=>q.source.file===file),`未覆盖 PDF ${file}`);
+const courseworkSections=new Map(coursework.document.sections.map(section=>[section.id,section]));
+assert.equal(courseworkSections.size,coursework.document.sections.length);
+for(const q of coursework.questions){
+  const section=courseworkSections.get(q.coursework);
+  assert.ok(q.id.startsWith('coursework-') && section && q.ref,q.id);
+  assert.equal(q.source.file,coursework.document.file,q.id);
+  assert.ok(q.source.page>=section.from && q.source.page<=section.to,q.id);
+  assert.ok(!q.guide || Object.hasOwn(knowledge,q.guide),q.id);
+}
+for(const section of courseworkSections.values())
+  assert.ok(coursework.questions.some(q=>q.coursework===section.id),section.id);
 const historicalIds=new Set(historical.topics.map(t=>t.id));
 assert.equal(historicalIds.size,240);
 assert.equal(historical.topics.length,240);
@@ -93,9 +106,9 @@ for(const [code,items] of Object.entries(junior)){
 const files = read('offline-files.json');
 assert.ok(files.includes('./data/sanji-bank.json'),'三基题库未纳入离线清单');
 const app=readFileSync(new URL('app.js',path),'utf8');
-for(const name of ['junior-206','junior-104','junior-outline','references']){
+for(const name of ['junior-206','junior-104','junior-outline','references','coursework-bank']){
   const file=files.find(item=>item.startsWith('./data/'+name+'.json?v='));
-  assert.ok(file && app.includes("'" + file + "'"),'初级资料和离线清单版本不一致 '+name);
+  assert.ok(file && app.includes("'" + file + "'"),'题库资料和离线清单版本不一致 '+name);
 }
 assert.equal(new Set(files).size,files.length);
 for (const file of files) assert.ok(existsSync(new URL(file,path)),`缺少离线文件 ${file}`);
@@ -112,6 +125,10 @@ console.log(JSON.stringify({
   total: bank.length,
   pdfDocuments:pdfDocuments.size,
   pdfPages:[...pdfDocuments.values()].reduce((total,n)=>total+n,0),
+  courseworkQuestions:coursework.questions.length,
+  courseworkSections:[...courseworkSections.values()].map(section=>({
+    name:section.title,count:coursework.questions.filter(q=>q.coursework===section.id).length
+  })),
   historicalTopics:historical.topics.length,
   historicalQuestions:historical.questions.length,
   historicalWithPDF:historical.topics.filter(t=>t.relatedPdf.length).length,
