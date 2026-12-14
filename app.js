@@ -1,8 +1,8 @@
-import {chapters,types,sources,examModes,juniorSubjects,isWritten,validate,shuffle,stemKey,parseTable,chapterStats} from './model.js?v=20261213-junior-2';
+import {chapters,types,sources,examModes,juniorSubjects,isWritten,validate,shuffle,stemKey,parseTable,chapterStats} from './model.js?v=20261214-refresh-1';
 import {historyCoverage,normalizeHistory,priorities,suggestHistory} from './history.js';
 import {createStudyStore} from './study-store.js';
-import {encodeBackup,parseBackup,mergeBackup} from './backup.js?v=20261213-junior-2';
-import {monitorOffline,downloadOffline} from './offline.js?v=20261213-junior-2';
+import {encodeBackup,parseBackup,mergeBackup} from './backup.js?v=20261214-refresh-1';
+import {monitorOffline,downloadOffline} from './offline.js?v=20261214-refresh-1';
 const view = document.querySelector('#view');
 const nav = document.querySelector('#nav');
 const esc = x => String(x ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -122,6 +122,7 @@ function updateOfflineUI(next){
     failed:'下载未完成，可重试',
     missing:'尚未下载完整',
     pending:'等待离线缓存',
+    'update-ready':'新版已就绪，请刷新',
     downloading:total?`正在下载 ${Math.round(done*100/total)}%`:'正在准备下载'
   }[phase];
   label.textContent=text;
@@ -131,6 +132,7 @@ function updateOfflineUI(next){
   const progress=query('#offline-progress');
   const button=query('[data-action="offline-download"]');
   button.disabled=phase==='unsupported'||phase==='downloading';
+  button.textContent=phase==='update-ready'?'打开新版题库':'下载全部离线题库';
   const percent=total?Math.round(done*100/total):0;
   detail.textContent=`${bank.length} 道内置题 · ${text}${total?` · ${done}/${total} 项资源`:''}`;
   progress.max=100;
@@ -752,7 +754,10 @@ view.addEventListener('click',e=>{
   if(!action) return;
   const q=quiz&&byId(quiz.ids[quiz.i]);
   switch(action){
-    case 'offline-download': void downloadOffline();break;
+    case 'offline-download':
+      if(offlineState.phase==='update-ready')location.reload();
+      else void downloadOffline();
+      break;
     case 'sanji-exam':
       selectedExamMode=sanjiExamMode;examReview=false;go('exam');break;
     case 'select-exam':
@@ -848,8 +853,8 @@ async function setup(){
     const [core,pdf,historical,sanji,junior206,junior104,outline,references,tables,knowledge,steps,saved]=await Promise.all([
       get('./data/questions.json'),get('./data/pdf-bank.json'),get('./data/history-bank.json'),
       get('./data/sanji-bank.json'),
-      get('./data/junior-206.json?v=20261213-junior-2'),get('./data/junior-104.json?v=20261213-junior-2'),
-      get('./data/junior-outline.json?v=20261213-junior-2'),get('./data/references.json?v=20261213-junior-2'),
+      get('./data/junior-206.json?v=20261214-refresh-1'),get('./data/junior-104.json?v=20261214-refresh-1'),
+      get('./data/junior-outline.json?v=20261214-refresh-1'),get('./data/references.json?v=20261214-refresh-1'),
       get('./data/review.json'),get('./data/knowledge.json'),
       get('./data/calculation-steps.json'),studyStore.load(state)
     ]);
