@@ -1,4 +1,4 @@
-const RELEASE='20261214-refresh-1';
+const RELEASE='20261214-coursework-1';
 let registration;
 let connecting;
 let callback;

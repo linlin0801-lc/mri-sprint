@@ -1,8 +1,8 @@
-import {chapters,types,sources,examModes,juniorSubjects,isWritten,validate,shuffle,stemKey,parseTable,chapterStats} from './model.js?v=20261214-refresh-1';
+import {chapters,types,sources,examModes,juniorSubjects,isWritten,validate,shuffle,stemKey,parseTable,chapterStats} from './model.js?v=20261214-coursework-1';
 import {historyCoverage,normalizeHistory,priorities,suggestHistory} from './history.js';
 import {createStudyStore} from './study-store.js';
-import {encodeBackup,parseBackup,mergeBackup} from './backup.js?v=20261214-refresh-1';
-import {monitorOffline,downloadOffline} from './offline.js?v=20261214-refresh-1';
+import {encodeBackup,parseBackup,mergeBackup} from './backup.js?v=20261214-coursework-1';
+import {monitorOffline,downloadOffline} from './offline.js?v=20261214-coursework-1';
 const view = document.querySelector('#view');
 const nav = document.querySelector('#nav');
 const esc = x => String(x ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -28,6 +28,7 @@ const sessions=[
  {id:'sanji',title:'三基三严专项题库',icon:'cross',desc:'基本理论、基本知识、基本技能',filter:q=>!!q.sanji},
  {id:'mri',title:'MRI专项训练',icon:'mr',desc:'原理、临床与安全',filter:q=>q.chapter<2},
  {id:'pdf',title:'PDF资料专项训练',icon:'file',desc:'按文件和页码复习',filter:q=>q.source.label==='PDF改编题'},
+ {id:'coursework',title:'本科课后习题',icon:'file',desc:'X 线、CT、DSA、MRI 与核医学',filter:q=>!!q.coursework},
  {id:'history',title:'我的历史提问',icon:'target',desc:'逐题训练与个人薄弱点',filter:q=>!!q.historyId},
  {id:'history-classic',title:'原版个人考点练习',icon:'target',desc:'首版整理的个人复习重点',filter:q=>q.history && !q.historyId,secondary:true},
  {id:'ct',title:'CT与放射综合',icon:'layers',desc:'CT、DR、解剖与质控',filter:q=>q.chapter>=2},
@@ -64,6 +65,7 @@ let offlineState={phase:'pending',done:0,total:0};
 let knowledgeFilters={search:'',chapter:'',page:1};
 let sanjiSections=[];
 let juniorOutline=[];
+let courseworkDocument;
 let selectedExamMode=juniorExamModes[206];
 const dateCN = (now=Date.now()) => new Date(now+8*3600*1000).toISOString().slice(0,10);
 const get = url => fetch(url).then(r=>{if(!r.ok) throw Error(url); return r.json();});
@@ -167,13 +169,17 @@ function browse(id) {
   const empty={wrong:'当前没有待复练的错题。',stars:'答题时点击收藏，题目会出现在这里。',pdf:'当前没有已入库的 PDF 改编题。可以先导入 PDF 检查逐页提取结果，再添加带文件名和页码的题目。'};
   const fileCounts=new Map();
   if(id==='pdf') for(const q of items) fileCounts.set(q.source.file,(fileCounts.get(q.source.file)||0)+1);
-  const pdfSource=id==='pdf' && pdfDocuments.length ? `${pdfDocuments.length} 份资料 · ${pdfDocuments.reduce((total,d)=>total+d.pages,0)} 页已核对` : '';
+  const pdfSource=id==='pdf' && pdfDocuments.length ? `${pdfDocuments.length} 份资料 · ${pdfDocuments.reduce((total,d)=>total+d.pages,0)} 页来源资料` : '';
+  const courseworkSections=id==='coursework'?courseworkDocument.sections.map(section=>({
+    ...section,count:items.filter(q=>q.coursework===section.id).length
+  })):[];
   return heading(title,code?`已收录 ${items.length} 题 · 目标 ${juniorTargets[code]} 题`:`${items.length} 题 · ${s?.desc || '当天复习范围'}`) +
-  (code?`<div class="actions">${btn('初级模拟卷','select-exam:'+juniorExamModes[code],true)}${link('初级考前必背','#junior-review')}${link('查看大纲覆盖','#junior-outline/'+code)}</div>`:'')+
+  (code?`<div class="actions">${btn('初级模拟卷','select-exam:'+juniorExamModes[code],true)}${link('初级考前必背','#junior-review')}${link('查看大纲覆盖','#junior-outline/'+code)}${link('本科课后习题','#coursework')}</div>`:'')+
   (id==='sanji'?`<div class="actions">${link('三基考前必背','#sanji-review',true)}${btn('三基专项模拟卷','sanji-exam')}</div>`:'')+
   (items.length?`<section class="panel"><form id="practice-form" class="form" data-pool="${id}">
     ${fileCounts.size?`<label>来源文件<select name="sourceFile"><option value="">全部 PDF</option>${[...fileCounts].map(([file,count])=>`<option value="${esc(file)}">${esc(file)}（${count} 题）</option>`).join('')}</select></label>`:''}
     ${code?`<label>选择考试科目<select name="subject"><option value="">全部科目</option>${juniorSubjects.map(subject=>`<option value="${esc(subject)}">${esc(subject)}（${items.filter(q=>q.subject===subject).length} 题）</option>`).join('')}</select></label>`:
+    courseworkSections.length?`<label>选择资料章节<select name="coursework"><option value="">全部章节</option>${courseworkSections.map(section=>`<option value="${esc(section.id)}">${esc(section.title)}（${section.count} 题）</option>`).join('')}</select></label>`:
     id==='sanji'? `<label>选择专题<select name="sanji"><option value="">全部专题</option>${sanjiSections.map(s=>`<option value="${esc(s.key)}">${esc(s.name)}（${items.filter(q=>q.sanji===s.key).length} 题）</option>`).join('')}</select></label>`:
     `<label>选择章节<select name="chapter"><option value="">全部章节</option>${chapters.map((c,i)=>items.some(q=>q.chapter===i)?`<option value="${i}">${c}（${items.filter(q=>q.chapter===i).length}）</option>`:'').join('')}</select></label>`}
     <label>题型<select name="type"><option value="">全部题型</option>${types.filter(t=>items.some(q=>q.type===t)).map(t=>`<option>${t}</option>`).join('')}</select></label>
@@ -181,7 +187,8 @@ function browse(id) {
     <div class="actions"><button class="btn primary" type="submit" name="order" value="random">随机抽题</button><button class="btn" type="submit" name="order" value="ordered">顺序练习</button></div></form></section>`
     :`<section class="panel"><p>${empty[id] || '暂无匹配题目。'}</p></section>`) +
     (id==='pdf'?`${pdfSource?`<details class="panel"><summary>${pdfSource}</summary>${rows(['文件','页数','改编题'],pdfDocuments.map(d=>[d.file,d.pages,fileCounts.get(d.file)||0]))}</details>`:''}<div class="actions">${link('导入资料','#manage')}</div>`:'')+
-    (['wrong','stars','history','pdf'].includes(id)&&items.length?`<details class="panel"><summary>浏览题目及对应知识点</summary>${items.map(q=>`<div class="section-head"><span>${esc(q.topic)} · ${esc(q.stem)}</span>${btn('练习','single:'+q.id)}</div>`).join('')}</details>`:'');
+    (courseworkSections.length?`<details class="panel"><summary>来源与章节覆盖</summary><p>${esc(courseworkDocument.file)} · ${courseworkDocument.pages} 页</p>${rows(['章节','PDF 页码','已入库'],courseworkSections.map(section=>[section.title,`${section.from}–${section.to}`,section.count]))}<p>已入库题目按所选考点改写。解析附具体页码和核对资料。</p></details>`:'')+
+    (['wrong','stars','history','pdf','coursework'].includes(id)&&items.length?`<details class="panel"><summary>浏览题目及对应知识点</summary>${items.map(q=>`<div class="section-head"><span>${esc(q.topic)} · ${esc(q.stem)}</span>${btn('练习','single:'+q.id)}</div>`).join('')}</details>`:'');
 }
 const historical = () => historyCoverage(historyTopics,questions(),state.records);
 const rate = t => t.done ? `${Math.round(t.right*100/t.done)}%` : '—';
@@ -310,6 +317,7 @@ const diagramAlt={
   ct:'空气约为负一千 HU，脂肪通常为负，水约为零，皮质骨通常为较高正值。'
 };
 function guideFor(q){
+  if(q.coursework && Object.hasOwn(guides,q.guide))return guides[q.guide];
   if(Object.hasOwn(guides,q.topic))return guides[q.topic];
   const id=/^H(\d{3})$/.exec(q.historyId);
   const topic=id&&guideRanges.find(([last])=>Number(id[1])<=last)?.[1];
@@ -334,7 +342,7 @@ function feedback(q,correct){
   ${guide?`<details open><summary>易混淆对照</summary>${rows(['概念','区别与用法'],guide.rows,'compare')}</details>`:''}
   ${diagram?`<details><summary>查看原理示意图</summary><img class="diagram" src="./diagrams/${diagram}.png" alt="${esc(diagramAlt[diagram])}" width="900" height="345"></details>`:''}
   ${caseText?`<h4>临床实例</h4><p>${esc(caseText)}</p>`:''}
-  <h4>${q.sanji||q.junior?'考点总结':'记忆方法'}</h4><p>${esc(q.memory)}</p><p><strong>知识点</strong>　${esc(q.topic)}</p>
+  <h4>${q.sanji||q.junior||q.coursework?'考点总结':'记忆方法'}</h4><p>${esc(q.memory)}</p><p><strong>知识点</strong>　${esc(q.topic)}</p>
   <p><strong>来源</strong>　${esc(q.source.label)} · ${esc(q.source.title)}${q.source.file?` · ${esc(q.source.file)} 第 ${esc(q.source.page)} 页`:''}${q.source.note?` · ${esc(q.source.note)}`:''}${sourceLink}${referenceLink?`<br><strong>参考资料</strong>${referenceLink}`:''}</p>${related}</div>`;
 }
 function knowledgeLibrary(){
@@ -439,7 +447,7 @@ function examPool(mode) {
   if(mode===juniorExamModes.mri) return bank.filter(isJuniorMRI);
   const items=questions().filter(q=>!isWritten(q) && (!q.historyId || mode===4) && q.source.title!=='个人新增练习 · 已手动核对');
   if(mode===4) return items.filter(q=>topicStat(q).wrong);
-  const regular=items.filter(q=>!q.sanji&&!q.junior);
+  const regular=items.filter(q=>!q.sanji&&!q.junior&&!q.coursework);
   if(mode===0) return regular.filter(q=>q.chapter<2);
   if(mode===2) return regular.filter(q=>q.difficulty!=='基础');
   if(mode===3) return regular.filter(q=>q.high || state.records[q.id]?.wrong);
@@ -701,7 +709,10 @@ view.addEventListener('submit',e=>{
       historyDraft=null;
       go('history/'+historyId);
     }else if(form.id==='practice-form'){
-      const list=pool(form.dataset.pool).filter(q=>(!data.chapter||q.chapter===Number(data.chapter))&&(!data.type||q.type===data.type)&&(!data.sourceFile||q.source.file===data.sourceFile)&&(!data.sanji||q.sanji===data.sanji)&&(!data.subject||q.subject===data.subject));
+      const list=pool(form.dataset.pool).filter(q=>
+        (!data.chapter||q.chapter===Number(data.chapter))&&(!data.type||q.type===data.type)&&
+        (!data.sourceFile||q.source.file===data.sourceFile)&&(!data.sanji||q.sanji===data.sanji)&&
+        (!data.subject||q.subject===data.subject)&&(!data.coursework||q.coursework===data.coursework));
       if(!list.length) throw Error('这些筛选条件没有匹配题目。');
       startQuiz((e.submitter?.value==='ordered'?list:shuffle(list)).slice(0,Number(data.count)),form.dataset.pool);
     }else if(form.id==='exam-form'){
@@ -850,19 +861,21 @@ view.addEventListener('click',e=>{
 
 async function setup(){
   try{
-    const [core,pdf,historical,sanji,junior206,junior104,outline,references,tables,knowledge,steps,saved]=await Promise.all([
+    const [core,pdf,historical,sanji,junior206,junior104,coursework,outline,references,tables,knowledge,steps,saved]=await Promise.all([
       get('./data/questions.json'),get('./data/pdf-bank.json'),get('./data/history-bank.json'),
       get('./data/sanji-bank.json'),
-      get('./data/junior-206.json?v=20261214-refresh-1'),get('./data/junior-104.json?v=20261214-refresh-1'),
-      get('./data/junior-outline.json?v=20261214-refresh-1'),get('./data/references.json?v=20261214-refresh-1'),
+      get('./data/junior-206.json?v=20261214-coursework-1'),get('./data/junior-104.json?v=20261214-coursework-1'),
+      get('./data/coursework-bank.json?v=20261214-coursework-1'),
+      get('./data/junior-outline.json?v=20261214-coursework-1'),get('./data/references.json?v=20261214-coursework-1'),
       get('./data/review.json'),get('./data/knowledge.json'),
       get('./data/calculation-steps.json'),studyStore.load(state)
     ]);
     state=saved;
-    bank=[...core,...pdf.questions,...historical.questions,...sanji.questions,...junior206,...junior104];
+    bank=[...core,...pdf.questions,...historical.questions,...sanji.questions,...junior206,...junior104,...coursework.questions];
     sanjiSections=sanji.sections;
     juniorOutline=outline;
-    historyTopics=historical.topics;pdfDocuments=pdf.documents;refs=references;review=tables;
+    courseworkDocument=coursework.document;
+    historyTopics=historical.topics;pdfDocuments=[...pdf.documents,courseworkDocument];refs=references;review=tables;
     guides=knowledge;calculationSteps=steps;
     historyCases=new Map(historical.questions.filter(q=>q.historyMode==='临床应用'&&isWritten(q)).map(q=>[q.historyId,q]));
     const released=new Set(bank.map(q=>q.id));
